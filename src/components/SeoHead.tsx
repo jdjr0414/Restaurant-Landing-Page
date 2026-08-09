@@ -91,7 +91,9 @@ export function SeoHead({
     }
 
     if (noindex) {
-      setMeta('robots', 'noindex, nofollow');
+      // `follow`, not `nofollow` — these pages are kept reachable on purpose, so
+      // their outbound links should still pass signals. Mirrors scripts/prerender.mjs.
+      setMeta('robots', 'noindex, follow');
     } else {
       const robots = document.querySelector('meta[name="robots"]');
       if (robots) robots.remove();
