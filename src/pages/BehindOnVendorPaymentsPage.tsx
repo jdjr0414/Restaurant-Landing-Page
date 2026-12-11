@@ -83,7 +83,7 @@ export function BehindOnVendorPaymentsPage() {
               Vendors remember who communicated and who disappeared. Even when you cannot pay in full, staying in contact and honoring any agreement you make goes a long way. Once you are current, consider asking for slightly better terms (e.g., net 14 instead of COD) in exchange for consistency—many suppliers will work with you if they see a plan and follow-through.
             </p>
             <p>
-              If you had to make hard choices about who got paid first, do not leave the others in the dark. A brief “we are catching up and you are next on our list” can prevent a good relationship from turning into a collections call. Long-term, the goal is to get back to a rhythm where you pay on time without relying on crisis funding. That may mean building a small reserve during strong months, tightening <Link to="/restaurant-cash-flow-guide">menu and labor</Link> to improve margin, or using a line of credit or working capital only for planned gaps (e.g., pre-holiday inventory) rather than catch-up.
+              If you had to make hard choices about who got paid first, do not leave the others in the dark. A brief “we are catching up and you are next on our list” can prevent a good relationship from turning into a collections call. Long-term, the goal is to get back to a rhythm where you pay on time without relying on crisis funding. That may mean building a small reserve during strong months, tightening <Link to="/restaurant-cash-flow-guide">menu and labor</Link> to improve margin, or using a line of credit or working capital only for planned gaps (e.g., <Link to="/restaurant-inventory-financing-fast">pre-holiday inventory</Link>) rather than catch-up.
             </p>
           </section>
 
