@@ -30,7 +30,7 @@ export function RestaurantWorkingCapitalPage() {
 
           <section className="prose-block">
             <h2>What Is Restaurant Working Capital?</h2>
-            <p>Working capital is the money you use to operate your business from one day to the next. For restaurants, that means paying staff, buying food and beverage inventory, covering utilities, and handling repairs and maintenance. When your cash flow doesn’t match your expenses—because of seasonality, a slow month, or a big opportunity—you need access to capital. A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or other working capital product can provide that access quickly, often with repayment tied to your sales so that slower periods mean smaller payments.</p>
+            <p>Working capital is the money you use to operate your business from one day to the next. For restaurants, that means paying staff, buying <Link to="/restaurant-inventory-financing-fast">food and beverage inventory</Link>, covering utilities, and handling repairs and maintenance. When your cash flow doesn’t match your expenses—because of seasonality, a slow month, or a big opportunity—you need access to capital. A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or other working capital product can provide that access quickly, often with repayment tied to your sales so that slower periods mean smaller payments.</p>
           </section>
 
           <section className="prose-block">
