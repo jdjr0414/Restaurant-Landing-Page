@@ -218,7 +218,7 @@ export function WarImpactRestaurantFinancingPage() {
               Many restaurant owners choose to compare options through a marketplace-style process so they can review
               potential fits without guessing which program type is realistic for their profile. You can review available
               options directly through{' '}
-              <a href="https://axiantpartners.com" target="_blank" rel={AXIANT_LINK_REL}>
+              <a href="https://axiantpartners.com/?utm_source=therestaurantownersguide.com&utm_medium=referral&utm_campaign=landing_sites" target="_blank" rel={AXIANT_LINK_REL}>
                 Axiant Partners
               </a>{' '}
               and then align the structure to your operating timeline.
