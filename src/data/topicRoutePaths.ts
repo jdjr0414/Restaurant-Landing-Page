@@ -19,7 +19,6 @@ export const TOPIC_ROUTE_PATHS: string[] = [
   '/why-restaurants-run-out-of-cash',
   '/restaurant-cash-advance-vs-loan',
   '/restaurant-financing-options',
-  '/restaurant-startup-funding',
   '/restaurant-expansion-funding',
   '/how-much-can-you-qualify-for',
   '/restaurant-revenue-based-financing',

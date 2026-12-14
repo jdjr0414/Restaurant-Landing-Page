@@ -110,3 +110,7 @@
 /blog/restaurant-funding-new-jersey /restaurant-funding 301
 /blog/restaurant-inventory-financing-guide /restaurant-working-capital 301
 /blog/restaurant-online-ordering-investment /restaurant-delivery-app-funding 301
+
+# ROG-P001 (2026-12-13): thin duplicate stubs merged into the stronger page on the same topic
+/restaurant-startup-funding /funding-for-new-restaurants 301
+/restaurant-working-capital-guide /restaurant-working-capital 301

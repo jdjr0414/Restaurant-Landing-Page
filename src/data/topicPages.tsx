@@ -1221,7 +1221,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         content: (
           <>
             <p>Loans deliver a lump sum you repay in fixed installments, and they are usually the lowest-cost way to fund a large, planned expense.</p>
-            <p>An <Link to="/sba-loans-for-restaurants">SBA loan</Link> offers among the lowest rates and the longest repayment for qualified borrowers, which makes it a strong fit for buying a restaurant, opening a new location, or a major renovation. The trade-off is paperwork and time — SBA underwriting takes weeks. A conventional <Link to="/restaurant-term-loans">term loan</Link> closes faster with less documentation when your credit and financials are strong, and suits one-time projects that do not justify the SBA process. Both reward established restaurants with steady revenue and clean books; brand-new owners often lean on <Link to="/restaurant-startup-funding">startup funding</Link> instead.</p>
+            <p>An <Link to="/sba-loans-for-restaurants">SBA loan</Link> offers among the lowest rates and the longest repayment for qualified borrowers, which makes it a strong fit for buying a restaurant, opening a new location, or a major renovation. The trade-off is paperwork and time — SBA underwriting takes weeks. A conventional <Link to="/restaurant-term-loans">term loan</Link> closes faster with less documentation when your credit and financials are strong, and suits one-time projects that do not justify the SBA process. Both reward established restaurants with steady revenue and clean books; brand-new owners often lean on <Link to="/funding-for-new-restaurants">startup funding</Link> instead.</p>
           </>
         ),
       },
@@ -1291,25 +1291,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
       { q: 'How do you choose the right restaurant financing?', a: 'Start with two questions: what are you funding, and how fast do you need it? Use an SBA or term loan for buying or building, equipment financing for specific gear, a line of credit for recurring gaps, and a cash advance or working capital for urgent one-time needs. Match the repayment term to the life of what you are buying.' },
       { q: 'How do you compare restaurant financing costs?', a: 'Convert every offer to total dollars repaid over the same period, since products quote differently — loans use an interest rate, cash advances often use a factor rate, and equipment financing bundles cost into a monthly payment. Then weigh the non-price terms: funding speed, how repayment flexes when sales dip, and prepayment treatment.' },
       { q: 'What do you need to qualify for restaurant financing?', a: 'Lenders look at your card sales and bank deposits, time in business, and credit — with revenue-based products leaning on steady sales more than credit score. Having bank statements, a voided business check, and basic business details ready is the biggest factor in how quickly you get funded.' },
-    ],
-  },
-  {
-    path: '/restaurant-startup-funding',
-    title: 'Restaurant Startup Funding | Build-Out & Early Operations | The Restaurant Owners Guide',
-    description: "Restaurant startup funding for build-out, equipment, and early operations. What new owners can access when opening or just opened.",
-    h1: 'Restaurant Startup Funding',
-    lead: "New restaurants often need capital for build-out, equipment, and early operations. Restaurant startup funding options vary by stage and revenue. This guide covers what's typically available for new restaurant owners.",
-    sections: [
-      {
-        h2: 'Funding Options for Restaurant Startups',
-        content: (
-          <>
-            <p>Once you have sales, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and <Link to="/funding-for-new-restaurants">funding for new restaurants</Link> may be options. <Link to="/restaurant-equipment-financing-guide">Equipment financing</Link> and build-out financing exist too. See <Link to="/restaurant-funding-options">restaurant funding options</Link> for a full comparison. Food trucks, bars, or franchises? <Link to="/restaurant-funding-by-business-type">Restaurant funding by business type</Link>. <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link> explains typical ranges.</p>
-            <p>Before opening, <Link to="/blog/restaurant-pre-opening-costs">restaurant pre-opening costs</Link> and <Link to="/blog/restaurant-opening-costs-breakdown">restaurant opening costs breakdown</Link> help you plan. For <Link to="/blog/restaurant-soft-opening">soft openings</Link> and <Link to="/blog/restaurant-opening-delayed">construction delays</Link>, those guides cover common early-stage challenges. <Link to="/blog/restaurant-kitchen-remodel">Restaurant kitchen remodel</Link> funding applies when you&apos;re upgrading an existing space.</p>
-            <CtaParagraph />
-          </>
-        ),
-      },
     ],
   },
   {
@@ -1910,7 +1891,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Requirements and Qualification',
         content: (
           <>
-            <p>Outdoor dining funding uses the same qualification criteria as other <Link to="/restaurant-working-capital">restaurant working capital</Link> products. Providers typically look at 3–12 months of revenue history, bank statements, and card processing volume. Time in business matters—many require at least 3–6 months of operation. New restaurants may have fewer options; see <Link to="/restaurant-startup-funding">restaurant startup funding</Link>. Seasonal concepts (e.g., summer-only patios) may qualify based on prior-season revenue. Not all applicants qualify; terms vary by provider.</p>
+            <p>Outdoor dining funding uses the same qualification criteria as other <Link to="/restaurant-working-capital">restaurant working capital</Link> products. Providers typically look at 3–12 months of revenue history, bank statements, and card processing volume. Time in business matters—many require at least 3–6 months of operation. New restaurants may have fewer options; see <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. Seasonal concepts (e.g., summer-only patios) may qualify based on prior-season revenue. Not all applicants qualify; terms vary by provider.</p>
           </>
         ),
       },
@@ -2683,7 +2664,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'When Working Capital Fits for Franchisees',
         content: (
           <>
-            <p>Working capital fits when you have a franchise unit with revenue history and face a short-term gap—royalties due before a busy period, build-out overrun, or seasonal dip. It also fits when you own multiple units and need to bridge cash flow across locations. Working capital may not fit for the initial franchise fee—that amount and timeline typically require SBA or bank financing. New franchisees with no revenue yet have fewer options; see <Link to="/restaurant-startup-funding">restaurant startup funding</Link>. See <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link> for typical ranges.</p>
+            <p>Working capital fits when you have a franchise unit with revenue history and face a short-term gap—royalties due before a busy period, build-out overrun, or seasonal dip. It also fits when you own multiple units and need to bridge cash flow across locations. Working capital may not fit for the initial franchise fee—that amount and timeline typically require SBA or bank financing. New franchisees with no revenue yet have fewer options; see <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. See <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link> for typical ranges.</p>
           </>
         ),
       },
@@ -3141,7 +3122,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>Documentation ready.</strong> Bank statements, a voided business check, and basic business details. Having these prepared is the most common factor in how fast you get funded.</li>
             </ol>
             <h3>How much can a food truck qualify for?</h3>
-            <p>Revenue-based amounts are typically a percentage or multiple of average monthly sales, so a truck doing high, consistent volume can qualify for more. Equipment financing is sized to the cost of the truck or equipment being purchased. Exact caps vary by provider and state. New owners with no revenue yet should look at <Link to="/restaurant-startup-funding">restaurant startup funding</Link> and <Link to="/funding-for-new-restaurants">funding for new restaurants</Link>.</p>
+            <p>Revenue-based amounts are typically a percentage or multiple of average monthly sales, so a truck doing high, consistent volume can qualify for more. Equipment financing is sized to the cost of the truck or equipment being purchased. Exact caps vary by provider and state. New owners with no revenue yet should look at <Link to="/funding-for-new-restaurants">funding for new restaurants</Link>.</p>
             <CtaParagraph />
           </>
         ),
@@ -3169,7 +3150,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>A new, custom-built truck</strong> ($120,000–$175,000) is a large, single purchase. Equipment financing or an SBA loan spreads it over years so the payment fits your monthly revenue. Build time matters too — many builders want deposits months before delivery, which financing can cover.</li>
               <li><strong>A used truck</strong> ($50,000–$95,000) is cheaper and faster to finance, but lenders weigh its age, mileage, and kitchen condition. A well-maintained truck with service records finances more easily than a bargain that needs work.</li>
             </ul>
-            <p>Either way, brand-new operators without a sales history usually lean on equipment financing (secured by the truck) or an SBA startup loan, because revenue-based products want a few months of card sales first. Once the truck is earning, you can layer in <Link to="/restaurant-working-capital">working capital</Link> for the day-to-day. New owners should also review <Link to="/restaurant-startup-funding">restaurant startup funding</Link>.</p>
+            <p>Either way, brand-new operators without a sales history usually lean on equipment financing (secured by the truck) or an SBA startup loan, because revenue-based products want a few months of card sales first. Once the truck is earning, you can layer in <Link to="/restaurant-working-capital">working capital</Link> for the day-to-day. New owners should also review <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>.</p>
           </>
         ),
       },
@@ -3334,7 +3315,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
             <p>Because the equipment secures the loan, qualifying is often more accessible than for unsecured funding. Lenders generally look at:</p>
             <ol>
               <li><strong>The equipment itself.</strong> New, standard, resaleable gear is easiest to finance because it holds value as collateral.</li>
-              <li><strong>Time in business and revenue.</strong> Established restaurants with steady card sales get the best terms; newer owners can still qualify, sometimes with a down payment or by leaning on <Link to="/restaurant-startup-funding">startup funding</Link>.</li>
+              <li><strong>Time in business and revenue.</strong> Established restaurants with steady card sales get the best terms; newer owners can still qualify, sometimes with a down payment or by leaning on <Link to="/funding-for-new-restaurants">startup funding</Link>.</li>
               <li><strong>Credit.</strong> Equipment financing weighs credit more than a revenue-based cash advance does, but the collateral makes approval more forgiving than an unsecured loan.</li>
               <li><strong>Documentation.</strong> The equipment quote or invoice, recent bank statements, and basic business details. Having these ready is the biggest factor in how fast you fund.</li>
             </ol>
@@ -3447,7 +3428,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
             <p>Bars are seen as higher-risk than many restaurants, so lenders look closely at:</p>
             <ol>
               <li><strong>Revenue and card sales.</strong> Consistent processing volume is the biggest factor for revenue-based funding. Steady sales matter more than perfect credit.</li>
-              <li><strong>Time in business.</strong> An established bar with a track record gets the best terms; a brand-new concept usually leans on an SBA startup loan or <Link to="/restaurant-startup-funding">startup funding</Link>.</li>
+              <li><strong>Time in business.</strong> An established bar with a track record gets the best terms; a brand-new concept usually leans on an SBA startup loan or <Link to="/funding-for-new-restaurants">startup funding</Link>.</li>
               <li><strong>Licensing and compliance.</strong> A current liquor license and clean compliance history reassure lenders that the doors stay open.</li>
               <li><strong>The concept and location.</strong> A neighborhood bar, a brewery taproom, and a late-night club have different risk profiles and cash-flow patterns.</li>
             </ol>
@@ -3577,7 +3558,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>An SBA or term loan</strong> covers the $20,000 build-out on a longer schedule.</li>
               <li><strong>A working-capital cushion</strong> covers the opening inventory and the first slow weeks until morning regulars build up.</li>
             </ul>
-            <p>Splitting the raise this way keeps each payment matched to what it funds, and preserves cash for the ramp-up period every new cafe goes through. New owners should also review <Link to="/restaurant-startup-funding">restaurant startup funding</Link>.</p>
+            <p>Splitting the raise this way keeps each payment matched to what it funds, and preserves cash for the ramp-up period every new cafe goes through. New owners should also review <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>.</p>
           </>
         ),
       },
@@ -3784,7 +3765,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>An SBA loan</strong> — the lowest rates and longest terms for qualified buyers, better for a larger purchase or a startup that can wait weeks to close.</li>
               <li><strong>Working capital</strong> — once the truck is earning, a short-term line covers inventory and slow-season gaps, separate from the purchase loan.</li>
             </ul>
-            <p>For the full breakdown of rates, terms, and how to qualify, see our guide to <Link to="/food-truck-funding">food truck financing and loans</Link>. A brand-new truck with no sales history usually leans on equipment financing or an SBA startup loan; check <Link to="/restaurant-startup-funding">restaurant startup funding</Link> if you are just getting going.</p>
+            <p>For the full breakdown of rates, terms, and how to qualify, see our guide to <Link to="/food-truck-funding">food truck financing and loans</Link>. A brand-new truck with no sales history usually leans on equipment financing or an SBA startup loan; check <Link to="/funding-for-new-restaurants">restaurant startup funding</Link> if you are just getting going.</p>
             <div className="callout"><p>Compare food truck financing options across lenders from one application, and see the monthly payment before you buy with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.</p></div>
           </>
         ),
@@ -3929,7 +3910,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Restaurant Funding & Working Capital',
         content: (
           <>
-            <p>What is restaurant working capital? Money for day-to-day operations. <Link to="/restaurant-working-capital-guide">Restaurant working capital guide</Link>. <Link to="/restaurant-working-capital">Working capital when you need it</Link>. <Link to="/restaurant-working-capital">Working capital for restaurants</Link> gives a focused overview. What options exist? <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> explained. <Link to="/restaurant-financing-options">Restaurant financing options</Link> compared. New owners: <Link to="/restaurant-startup-funding">restaurant startup funding</Link>. <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link>?</p>
+            <p>What is restaurant working capital? Money for day-to-day operations. <Link to="/restaurant-working-capital">Working capital when you need it</Link>. <Link to="/restaurant-working-capital">Working capital for restaurants</Link> gives a focused overview. What options exist? <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> explained. <Link to="/restaurant-financing-options">Restaurant financing options</Link> compared. New owners: <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link>?</p>
           </>
         ),
       },

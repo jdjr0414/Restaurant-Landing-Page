@@ -97,11 +97,6 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Complete comparison of restaurant funding options: cash advance vs working capital vs loans vs equipment financing. Speed, cost, qualification, and when each fits.',
   },
-  '/restaurant-working-capital-guide': {
-    title: 'Restaurant Working Capital Guide | When You Need It',
-    description:
-      'Restaurant working capital guide: what it is, when you need it, and what options exist for payroll, inventory, and operations.',
-  },
   '/restaurant-loan-alternatives': {
     title: 'Restaurant Loan Alternatives | When Banks Say No',
     description:
