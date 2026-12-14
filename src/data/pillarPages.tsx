@@ -144,7 +144,7 @@ export const pillarPagesConfig: PillarPageConfig[] = [
         content: (
           <>
             <p>
-              When better operations and reserves still aren&apos;t enough, <Link to="/restaurant-funding">restaurant funding</Link> options can bridge the gap. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> products tend to weigh revenue history over credit, approve and fund fast (often 24–48 hours), and tie repayment to daily sales, so your payment flexes when business is slow. Compare <Link to="/restaurant-financing-options">restaurant financing options</Link> in detail. For day-to-day operating capital, see <Link to="/restaurant-working-capital">working capital for restaurants</Link>. Just opening? <Link to="/restaurant-startup-funding">Restaurant startup funding</Link> covers what&apos;s out there. Wondering about amounts? <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link> explains the typical ranges.
+              When better operations and reserves still aren&apos;t enough, <Link to="/restaurant-funding">restaurant funding</Link> options can bridge the gap. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> products tend to weigh revenue history over credit, approve and fund fast (often 24–48 hours), and tie repayment to daily sales, so your payment flexes when business is slow. Compare <Link to="/restaurant-financing-options">restaurant financing options</Link> in detail. For day-to-day operating capital, see <Link to="/restaurant-working-capital">working capital for restaurants</Link>. Just opening? <Link to="/funding-for-new-restaurants">Restaurant startup funding</Link> covers what&apos;s out there. Wondering about amounts? <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link> explains the typical ranges.
             </p>
             <p>
               These options aren&apos;t right for everyone. Terms and costs swing from provider to provider. Still, when you have to make payroll, cover an emergency repair, pay vendors, or stock up before a busy season, knowing your options puts you in a far better spot to act. Don&apos;t wait until the day before payday. Funding that takes 24–48 hours won&apos;t save you if you start too late. Plan ahead when you can. See <Link to="/restaurant-funding-options">restaurant funding options</Link> for a full comparison.
@@ -433,7 +433,7 @@ export const pillarPagesConfig: PillarPageConfig[] = [
         content: (
           <>
             <p>
-              Working capital is money for daily operations—payroll, inventory, supplies, repairs. <Link to="/restaurant-working-capital-guide">Restaurant working capital</Link> products can include cash advances, lines of credit, or short-term loans. Repayment is often tied to daily sales, so your payment flexes with revenue. Many providers offer flexible-use funds you can put toward any need.
+              Working capital is money for daily operations—payroll, inventory, supplies, repairs. <Link to="/restaurant-working-capital">Restaurant working capital</Link> products can include cash advances, lines of credit, or short-term loans. Repayment is often tied to daily sales, so your payment flexes with revenue. Many providers offer flexible-use funds you can put toward any need.
             </p>
           </>
         ),
@@ -453,50 +453,7 @@ export const pillarPagesConfig: PillarPageConfig[] = [
         content: (
           <>
             <p>
-              Consider speed, qualification, repayment structure, and cost. When payday is days away, speed matters. When your revenue is uneven, repayment that flexes with sales can be easier to manage. There&apos;s no single best option—only the one that fits your needs. <Link to="/restaurant-funding">Restaurant funding</Link> and <Link to="/restaurant-cash-flow-guide">restaurant cash flow</Link> guides provide more context. For concept-specific options, see <Link to="/restaurant-funding-by-business-type">restaurant funding by business type</Link>; for location, <Link to="/restaurant-funding">restaurant funding by state</Link>. New restaurants? <Link to="/restaurant-startup-funding">Restaurant startup funding</Link> covers what&apos;s available. Wondering <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link>? Amounts vary by provider and revenue history.
-            </p>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-  },
-  {
-    path: '/restaurant-working-capital-guide',
-    title: 'Restaurant Working Capital Guide | When You Need It',
-    description:
-      'Restaurant working capital guide: what it is, when you need it, and what options exist for payroll, inventory, and operations.',
-    h1: 'Restaurant Working Capital Guide',
-    sections: [
-      {
-        h2: 'What Is Restaurant Working Capital?',
-        content: (
-          <>
-            <p>
-              Working capital is the money you use to run daily operations—payroll, inventory, supplies, repairs. It&apos;s the difference between what you have on hand and what you need to pay out. When you need more than you have, <Link to="/restaurant-working-capital">restaurant working capital</Link> funding can help. See <Link to="/restaurant-funding">restaurant funding options</Link> for more.
-            </p>
-            <p>
-              Restaurants need working capital because revenue comes in unevenly—daily sales, weekly catering—while expenses are often fixed or predictable. Payroll is due every week or two. Vendors expect payment on delivery or net-30. Equipment breaks down unexpectedly. <Link to="/restaurant-cash-flow-guide">Restaurant cash flow</Link> explains why this timing mismatch creates the need for working capital. For a focused overview of <Link to="/restaurant-working-capital">working capital for restaurants</Link>, see that guide.
-            </p>
-          </>
-        ),
-      },
-      {
-        h2: 'When You Need Working Capital',
-        content: (
-          <>
-            <p>
-              Common situations: payroll gaps when sales slow, <Link to="/restaurant-payroll-funding">restaurant payroll funding</Link>; inventory purchases before a busy period, <Link to="/restaurant-inventory-funding">restaurant inventory funding</Link>; equipment repairs or replacement, <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link>; seasonal slow periods, <Link to="/restaurant-seasonal-cash-flow">restaurant seasonal cash flow</Link>; and emergency expenses, <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link>.
-            </p>
-          </>
-        ),
-      },
-      {
-        h2: 'Restaurant Working Capital Options',
-        content: (
-          <>
-            <p>
-              Options include cash advance (repayment tied to daily card sales), short-term loans (fixed payments), and lines of credit (draw as needed). Each has different speed, cost, and repayment structure. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> can help you compare.
+              Consider speed, qualification, repayment structure, and cost. When payday is days away, speed matters. When your revenue is uneven, repayment that flexes with sales can be easier to manage. There&apos;s no single best option—only the one that fits your needs. <Link to="/restaurant-funding">Restaurant funding</Link> and <Link to="/restaurant-cash-flow-guide">restaurant cash flow</Link> guides provide more context. For concept-specific options, see <Link to="/restaurant-funding-by-business-type">restaurant funding by business type</Link>; for location, <Link to="/restaurant-funding">restaurant funding by state</Link>. New restaurants? <Link to="/funding-for-new-restaurants">Restaurant startup funding</Link> covers what&apos;s available. Wondering <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link>? Amounts vary by provider and revenue history.
             </p>
             <CtaParagraph />
           </>
@@ -542,7 +499,7 @@ export const pillarPagesConfig: PillarPageConfig[] = [
               A <Link to="/restaurant-cash-advance-vs-loan">restaurant cash advance vs loan</Link> comparison shows key differences. Cash advance: repayment tied to daily card sales, qualification based on revenue history, often faster approval. Traditional loans: fixed monthly payments, lower rates for qualified borrowers, longer application process. Choose based on your timeline, how you prefer to repay, and what you qualify for.
             </p>
             <p>
-              <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-working-capital-guide">restaurant working capital</Link> guides provide more context on comparing options.
+              <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> guides provide more context on comparing options.
             </p>
             <CtaParagraph />
           </>
@@ -582,7 +539,7 @@ export const pillarPagesConfig: PillarPageConfig[] = [
         content: (
           <>
             <p>
-              <strong>This page is your hub for restaurant funding by concept.</strong> Food truck, pizzeria, bar, bakery, full-service, franchise, pop-up. Whatever you run, the same core products apply: <Link to="/restaurant-cash-advance">cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link>. What changes is the rest. Each concept has its own cash flow patterns, seasonal swings, and capital needs. Find yours in the sections below and jump to the guides that fit. For the bigger picture on why restaurants need funding, see <Link to="/restaurant-cash-flow-problems">restaurant cash flow problems</Link>. Funding by location? <Link to="/restaurant-funding">Restaurant funding by state</Link>. New to the industry? <Link to="/restaurant-startup-funding">Restaurant startup funding</Link> and <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link>.
+              <strong>This page is your hub for restaurant funding by concept.</strong> Food truck, pizzeria, bar, bakery, full-service, franchise, pop-up. Whatever you run, the same core products apply: <Link to="/restaurant-cash-advance">cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link>. What changes is the rest. Each concept has its own cash flow patterns, seasonal swings, and capital needs. Find yours in the sections below and jump to the guides that fit. For the bigger picture on why restaurants need funding, see <Link to="/restaurant-cash-flow-problems">restaurant cash flow problems</Link>. Funding by location? <Link to="/restaurant-funding">Restaurant funding by state</Link>. New to the industry? <Link to="/funding-for-new-restaurants">Restaurant startup funding</Link> and <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link>.
             </p>
             <p>
               Full-service restaurants carry higher labor costs and trickier inventory. Food trucks juggle permits, fuel, and equipment repairs. Bars and breweries deal with beverage inventory and licensing. Pizzerias and bakeries have predictable ingredient costs but lean hard on expensive equipment. Any of them can qualify for the same core products. What differs is how you use the funding and when you need it. This page walks through funding by business type and points to detailed guides for each.

@@ -167,7 +167,7 @@ export function RestaurantMcaVsLineOfCreditPage() {
             </ul>
             <p>
               For broader context, review <Link to="/restaurant-funding-options">restaurant funding options</Link> and{' '}
-              <Link to="/restaurant-working-capital-guide">restaurant working capital guide</Link>.
+              <Link to="/restaurant-working-capital">restaurant working capital guide</Link>.
             </p>
             <p>
               As a rule, if the need is immediate and operationally defensive, owners often prioritize speed and flexible
