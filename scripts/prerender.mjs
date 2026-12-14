@@ -43,9 +43,12 @@ function injectMeta(template, meta, path, blogTotalPages = 1) {
   // 2b. Robots meta: noindex for generated-content blog posts AND blog pagination
   // (page 2+), which are navigational and should stay out of the index + sitemap;
   // index,follow for indexable pages.
+  // Pair noindex with `follow`, never `nofollow`: these pages stay reachable on
+  // purpose. Pagination is the only crawl path to posts not linked from a hub, and
+  // pruned posts still link out to the money pages — `nofollow` strands both.
   const isBlogPagination = /^\/blog\/page\/\d+$/.test(path);
   const robotsTag = (meta.noindex || isBlogPagination)
-    ? '<meta name="robots" content="noindex, nofollow" />'
+    ? '<meta name="robots" content="noindex, follow" />'
     : '<meta name="robots" content="index, follow" />';
   if (out.includes('name="robots"')) {
     out = out.replace(/<meta\s+name="robots"\s+content="[^"]*"\s*\/?>/i, robotsTag);
