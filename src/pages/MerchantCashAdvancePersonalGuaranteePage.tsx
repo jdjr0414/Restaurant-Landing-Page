@@ -3,6 +3,7 @@ import { SeoHead } from '../components/SeoHead';
 import { AllIndustriesNote } from '../components/AllIndustriesNote';
 import { BreadcrumbSchema } from '../components/BreadcrumbSchema';
 import { BlogFaqSchema } from '../components/BlogFaqSchema';
+import { WebPageSchema } from '../components/WebPageSchema';
 import { PageHero } from '../components/PageHero';
 import { LeadCaptureForm } from '../components/LeadCaptureForm';
 import { getMeta } from '../staticMeta';
@@ -56,6 +57,7 @@ export function MerchantCashAdvancePersonalGuaranteePage() {
           { name: 'MCA Personal Guarantee', path: '/merchant-cash-advance-personal-guarantee' },
         ]}
       />
+      <WebPageSchema name="Merchant Cash Advance Personal Guarantee: What It Means for Your Assets" description={meta.description} urlPath="/merchant-cash-advance-personal-guarantee" dateModified="2026-12-15" />
       <BlogFaqSchema items={faqItems} urlPath="/merchant-cash-advance-personal-guarantee" />
       <PageHero />
       <main className="page-main supporting-page">
@@ -64,9 +66,10 @@ export function MerchantCashAdvancePersonalGuaranteePage() {
           <p className="page-lead">
             Most restaurant owners who signed an MCA agreement also signed a personal guarantee, usually without grasping that it puts them on the hook for the debt the moment the business can't pay. This guide lays out which assets are actually at risk, how homestead laws protect you (or leave you exposed), and what becomes of a personal guarantee once you reach settlement or bankruptcy.
           </p>
+          <div className="quick-answer" role="note" aria-label="Quick answer"><p><strong>Quick answer:</strong> An MCA personal guarantee makes you personally liable for the advance if the business can't pay, and your LLC does not shield you from it. A judgment creditor can reach personal bank accounts, real estate beyond your state's homestead exemption, and other personal assets. Texas and Florida protect a primary residence without limit; most states cap the exemption. The guarantee survives if the business closes, so any settlement should include a written release of it.</p></div>
           <AllIndustriesNote />
           <div className="article__meta">
-            <time className="article__date" dateTime="2026-04-22">Updated: April 22, 2026</time>
+            <time className="article__date" dateTime="2026-12-15">Updated: December 15, 2026</time>
           </div>
 
           <section className="prose-block">
@@ -86,7 +89,7 @@ export function MerchantCashAdvancePersonalGuaranteePage() {
           </section>
 
           <section className="prose-block">
-            <h2>What Assets a Personal Guarantee Actually Puts at Risk</h2>
+            <h2>What Assets Does a Personal Guarantee Actually Put at Risk?</h2>
             <p>
               A personal guarantee opens the door for a judgment creditor to go after your personal assets, not only the business's. What is genuinely at risk turns on your state's exemption laws, but the personal assets a creditor can reach include:
             </p>
@@ -175,8 +178,8 @@ export function MerchantCashAdvancePersonalGuaranteePage() {
               <li>Search the document for the words "guarantee," "guaranty," "personal guarantee," or "guarantor."</li>
               <li>Look for a separate signature page at the end of the agreement with your personal name (not your business name).</li>
               <li>Check whether the guaranty is described as "limited" (capped at an amount) or "unlimited" (full balance plus costs).</li>
-              <li>Look for "joint and several" language — if there are multiple business owners and the guarantee is joint and several, each guarantor can be pursued for the full amount independently.</li>
-              <li>Check whether the guarantee is "continuing" — meaning it applies to any future advances under the same agreement, not just the initial advance.</li>
+              <li>Look for "joint and several" language. If there are multiple business owners and the guarantee is joint and several, each guarantor can be pursued for the full amount independently.</li>
+              <li>Check whether the guarantee is "continuing," meaning it applies to any future advances under the same agreement, not just the initial advance.</li>
             </ul>
             <p>
               <Link to="/consultation">Schedule a free consultation</Link> or call <a href={PHONE_HREF}>{PHONE_NUMBER}</a> to have your MCA contracts reviewed. Understanding your personal exposure is the first step in building a resolution strategy.

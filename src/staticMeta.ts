@@ -35,7 +35,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/restaurant-cash-advance': {
     title: 'Restaurant Cash Advance | How It Works & When to Use It',
     description:
-      "Restaurant cash advance explained: how it works, 24–48 hour funding, repayment tied to sales. When to use it for payroll, inventory, or equipment. Compare with working capital and loans.",
+      "Restaurant cash advance explained: how it works, 24–48 hour funding, and repayment tied to sales. When to use it for payroll, inventory, or equipment.",
   },
   '/restaurant-working-capital': {
     title: 'Restaurant Working Capital | Payroll, Inventory & Busy Season',
@@ -113,7 +113,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
       'Restaurant funding options by business type: food trucks, pizzerias, bars and breweries, bakeries, QSR, full-service, franchises, and pop-ups. Find funding that fits your concept.',
   },
   '/busy-but-broke-restaurant': {
-    title: "Busy Restaurant, No Money in the Bank | Why It Happens & What to Do",
+    title: "Busy Restaurant but No Money? Why It Happens & What to Do",
     description:
       "Dining room full but still broke? Understand why a busy restaurant can still struggle with cash, the hidden money drains behind it, and what to do next.",
   },
@@ -155,12 +155,12 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/restaurant-bookkeeping-bad-news': {
     title: "What to Do When Your Bookkeeper Hands You Bad News",
     description:
-      "Restaurant bookkeeping problems or sudden losses? How to triage the numbers, fix what's fixable, and when to consider short-term funding.",
+      "Restaurant bookkeeping problems or sudden losses? How to triage the numbers, fix what's fixable, and when to consider short-term funding to bridge it.",
   },
   '/restaurant-bar-profitable-restaurant-not': {
     title: "Why Your Bar Sales Aren't Saving Your Restaurant",
     description:
-      "Bar doing well but restaurant still struggling? How bar vs kitchen costs and allocation affect cash flow—and what to fix first.",
+      "Bar doing well but restaurant still struggling? How bar vs kitchen costs and allocation affect cash flow, where the leaks are, and what to fix first.",
   },
   '/restaurant-tax-bill-cant-pay': {
     title: "Restaurant Tax Bill You Can't Pay? What to Do Next",
@@ -170,7 +170,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/opening-second-restaurant-cash-flow': {
     title: "The Cash Flow Risk of Opening a Second Restaurant Too Fast",
     description:
-      "Opening a second restaurant? How expansion stretches cash, starves the first location, and how to fund growth without overextending.",
+      "Opening a second restaurant? How expansion stretches cash, starves the first location, and how to fund growth without overextending your business.",
   },
   '/restaurant-mca-debt-help': {
     title: "Restaurant MCA Debt Relief | Restructuring, Settlement & Help",
@@ -180,12 +180,12 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/cant-pay-restaurant-mca': {
     title: "Can't Pay Merchant Cash Advance? What Happens & What to Do",
     description:
-      "Can't pay your merchant cash advance? Steps to take in the next 72 hours, how lenders use Confessions of Judgment, and when professional help changes the outcome.",
+      "Can't pay your merchant cash advance? Steps for the next 72 hours, how lenders use Confessions of Judgment, and when professional help changes the outcome.",
   },
   '/restaurant-mca-default': {
     title: "Merchant Cash Advance Default: Frozen Account, COJ & Recovery",
     description:
-      "Defaulted on an MCA or bank account frozen? The exact timeline from missed payment to frozen account, what a COJ means, and the recovery steps that actually work.",
+      "Defaulted on an MCA or bank account frozen? The timeline from missed payment to frozen account, what a COJ means, and the recovery steps that work.",
   },
   '/restaurant-mca-payments-too-high': {
     title: "MCA Payments Too High? Lower Your Restaurant Holdback Rate",
@@ -195,7 +195,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/restaurant-mca-stacking': {
     title: "MCA Stacking: Multiple Merchant Cash Advances & How to Exit",
     description:
-      "Stacked multiple MCAs and now paying 30–50% of daily revenue before operations? How stacking compounds cash drain, how lenders target stacked businesses, and how to get out.",
+      "Paying 30–50% of daily revenue to stacked MCAs? How stacking compounds cash drain, how lenders target stacked businesses, and how to get out.",
   },
   '/restaurant-mca-calculator': {
     title: "Restaurant MCA Calculator: Free Holdback Rate & Payment Tool",
@@ -203,9 +203,9 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
       "Free restaurant MCA calculator. Enter your daily or weekly deductions and card revenue to instantly see your holdback rate, monthly MCA cost, and how much restructuring could save you.",
   },
   '/restaurant-occupancy-cost-calculator': {
-    title: "Restaurant Occupancy Cost Ratio Calculator | What % of Sales Is Your Rent?",
+    title: "Restaurant Occupancy Cost Ratio Calculator | What % Is Rent?",
     description:
-      "Free restaurant occupancy cost calculator. Enter your monthly sales, rent, and occupancy costs to see your occupancy cost ratio, whether it's in the healthy range, and the maximum rent your sales can support.",
+      "Free restaurant occupancy cost calculator: enter monthly sales, rent, and other occupancy costs to see your ratio and the most rent your sales can support.",
   },
   '/restaurant-loan-calculator': {
     title: "Restaurant Loan Calculator | Monthly Payment & Affordability",
@@ -223,9 +223,9 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
       "Every exit path from a merchant cash advance explained: self-negotiation, professional restructuring, consolidation, and legal defense. Which one fits your situation and how long each takes.",
   },
   '/merchant-cash-advance-settlement': {
-    title: "Merchant Cash Advance Settlement | What to Expect & How to Negotiate",
+    title: "Merchant Cash Advance Settlement | How to Negotiate It",
     description:
-      "MCA settlement explained: what settlement percentages look like (40–70% reductions), lump sum vs. structured settlement, when lenders will negotiate, and red flags to avoid.",
+      "MCA settlement explained: typical 40–70% reductions, lump sum vs. structured deals, when lenders will negotiate, and red flags to avoid in an offer.",
   },
   '/restaurant-mca-debt-relief': {
     title: "Restaurant MCA Debt Relief | Who Qualifies and How It Works",
@@ -235,12 +235,12 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/mca-bank-account-frozen': {
     title: "MCA Froze My Bank Account | Emergency Steps in the Next 24 Hours",
     description:
-      "MCA bank account frozen by a restraining notice? Open a new account, redirect your processor, and contact a mediator within hours. This guide covers the exact priority order.",
+      "MCA froze your bank account? Open a new account, redirect your processor, and contact a mediator within hours. The exact priority order, step by step.",
   },
   '/merchant-cash-advance-personal-guarantee': {
-    title: "Merchant Cash Advance Personal Guarantee | What Assets Are at Risk",
+    title: "Merchant Cash Advance Personal Guarantee | Assets at Risk",
     description:
-      "Does an MCA personal guarantee put your home at risk? What assets are reachable, homestead exemptions by state, and how to get a PG released as part of settlement.",
+      "Does an MCA personal guarantee put your home at risk? Which assets are reachable, homestead exemptions by state, and getting a PG released in settlement.",
   },
   '/restaurant-mca-debt-after-closing': {
     title: "MCA Debt After Restaurant Closes | What Survives and What to Do",
@@ -260,7 +260,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/restaurant-mca-debt-help-texas': {
     title: "Texas Restaurant MCA Debt Help | Homestead & Wage Protections",
     description:
-      "Texas restaurant owners with MCA debt have stronger protections than most states: unlimited homestead exemption, no wage garnishment for commercial debt, and a slower COJ enforcement timeline.",
+      "Texas restaurant owners with MCA debt get strong protections: unlimited homestead exemption, no wage garnishment for commercial debt, slower COJ timeline.",
   },
   '/restaurant-mca-debt-help-california': {
     title: "California Restaurant MCA Debt Help | COJ Ban, SB 1235 & More",
@@ -275,7 +275,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/merchant-cash-advance-attorney': {
     title: "Merchant Cash Advance Attorney | When You Need One vs. a Mediator",
     description:
-      "5 specific situations that require an MCA attorney vs. when professional mediation is faster and cheaper. COJ vacatur, usury arguments, UEFJA defense, and what MCA attorneys charge.",
+      "When you need an MCA attorney vs. when mediation is faster and cheaper: COJ vacatur, usury arguments, UEFJA defense, and what MCA attorneys charge.",
   },
   '/merchant-cash-advance-factor-rate': {
     title: "MCA Factor Rate Explained | True Cost, APR & Early Payoff Math",

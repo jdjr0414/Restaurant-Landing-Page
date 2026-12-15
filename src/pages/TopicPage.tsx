@@ -43,6 +43,11 @@ export function TopicPage() {
         <div className="page-content" {...(pathname === '/faq' && { 'data-speakable-faq': '' })}>
           <h1 className="page-title">{page.h1}</h1>
           <p className="page-lead">{page.lead}</p>
+          {page.quickAnswer ? (
+            <div className="quick-answer" role="note" aria-label="Quick answer">
+              <p><strong>Quick answer:</strong> {page.quickAnswer}</p>
+            </div>
+          ) : null}
           {page.sections.map((section) => (
             <section key={section.h2} className="prose-block">
               <h2>{section.h2}</h2>

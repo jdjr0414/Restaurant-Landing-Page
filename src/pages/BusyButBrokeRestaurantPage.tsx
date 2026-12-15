@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
 import { SeoHead } from '../components/SeoHead';
 import { BreadcrumbSchema } from '../components/BreadcrumbSchema';
+import { WebPageSchema } from '../components/WebPageSchema';
+import { BlogFaqSchema } from '../components/BlogFaqSchema';
 import { CTA } from '../components/CTA';
 import { PageHero } from '../components/PageHero';
 import MidPageCTA from '../components/MidPageCTA';
@@ -10,6 +12,25 @@ import '../styles/globals.css';
 import '../styles/landing.css';
 import '../styles/layout.css';
 import '../styles/blog.css';
+
+const faqItems = [
+  {
+    q: 'Why is my restaurant busy but always short on cash?',
+    a: 'Usually it is margin, timing, or both. Discounts, high food and labor costs, delivery app commissions, and a lease that is too expensive can eat away at every sale. At the same time, card deposits can take days to arrive, while payroll, vendors, and taxes come due on their own schedule.',
+  },
+  {
+    q: 'What are the warning signs that a busy-but-broke problem is getting worse?',
+    a: 'Common red flags include using credit cards to cover recurring bills like payroll or utilities, paying vendors late more than once, skipping your own paycheck for weeks at a time, delaying equipment repairs, and having no cushion at all for slow weeks or emergencies.',
+  },
+  {
+    q: 'Will working longer hours fix a busy-but-broke restaurant?',
+    a: 'Usually not. If the problem is margin or timing, working harder often burns you out without fixing the bank balance. The fix is usually structural: change what you sell, how you schedule, or how you capture and hold cash.',
+  },
+  {
+    q: 'When does short-term funding make sense for a busy restaurant?',
+    a: 'When you already see a gap between upcoming bills and expected cash. Working capital or a restaurant cash advance can provide funds, often in 24–48 hours, with repayment tied to your sales. Before you borrow, be clear on how much you need, how you will repay it, and what you will change with the breathing room it buys.',
+  },
+];
 
 export function BusyButBrokeRestaurantPage() {
   const meta = getMeta('/busy-but-broke-restaurant')!;
@@ -27,6 +48,13 @@ export function BusyButBrokeRestaurantPage() {
           { name: 'Busy but Broke', path: '/busy-but-broke-restaurant' },
         ]}
       />
+      <WebPageSchema
+        name="Why Your Busy Restaurant Still Feels Broke"
+        description={meta.description}
+        urlPath="/busy-but-broke-restaurant"
+        dateModified="2026-12-15"
+      />
+      <BlogFaqSchema items={faqItems} urlPath="/busy-but-broke-restaurant" />
       <PageHero />
       <main className="page-main supporting-page">
         <div className="page-content">
@@ -36,14 +64,15 @@ export function BusyButBrokeRestaurantPage() {
             nonstop, see strong sales, and still feel like there is never enough cash for payroll, vendors, or
             equipment. This guide breaks down why that happens, where the money is really going, and what to do next.
           </p>
+          <div className="quick-answer" role="note" aria-label="Quick answer"><p><strong>Quick answer:</strong> A busy restaurant can still feel broke because what pays the bills is what is left after expenses, and when that cash actually hits your account. Food cost creep, labor that does not match demand, deep discounts, delivery commissions, and high rent quietly eat each sale, while card deposits lag and payroll, vendors, and taxes arrive on their own schedule. Check margins on best-sellers, match labor to sales by daypart, and run a simple weekly cash forecast for the next four weeks.</p></div>
 
           <section className="prose-block">
-            <h2>Busy Does Not Always Mean Profitable</h2>
+            <h2>Why Can a Busy Restaurant Still Lose Money?</h2>
             <p>
               It is easy to assume that a packed dining room means a healthy business. In reality, a busy restaurant can
               still lose money every night. Discounts, high food and labor costs, delivery app commissions, and a lease
               that is too expensive can quietly eat away at every sale. On paper, the top-line revenue looks great.
-              What matters for your ability to pay bills is what is left after expenses—and when that cash actually hits
+              What matters for your ability to pay bills is what is left after expenses, and when that cash actually hits
               your account.
             </p>
             <p>
@@ -61,23 +90,23 @@ export function BusyButBrokeRestaurantPage() {
             </p>
             <ul>
               <li>
-                <strong>Food cost creep</strong> — Ingredient prices rise, portions grow, and waste increases over time.
+                <strong>Food cost creep.</strong> Ingredient prices rise, portions grow, and waste increases over time.
                 If menu prices do not move with costs, your margins shrink quietly each month.
               </li>
               <li>
-                <strong>Labor that does not match demand</strong> — Being slightly overstaffed on most shifts can eat as
+                <strong>Labor that does not match demand.</strong> Being slightly overstaffed on most shifts can eat as
                 much cash as being badly overstaffed once in a while. A few extra hours here and there add up.
               </li>
               <li>
-                <strong>Discounts that go too far</strong> — Coupons, happy hours, and delivery promotions can drive
+                <strong>Discounts that go too far.</strong> Coupons, happy hours, and delivery promotions can drive
                 traffic but sometimes turn profitable orders into break-even or money-losing tickets.
               </li>
               <li>
-                <strong>Delivery and third-party fees</strong> — Online orders feel like “found money,” but after
+                <strong>Delivery and third-party fees.</strong> Online orders feel like “found money,” but after
                 commissions and packaging costs, the profit may be far lower than dine-in sales.
               </li>
               <li>
-                <strong>Lease and fixed costs that are too high</strong> — A great location can also mean rent that
+                <strong>Lease and fixed costs that are too high.</strong> A great location can also mean rent that
                 swallows the profit from each table before you see it as cash.
               </li>
             </ul>
@@ -90,7 +119,7 @@ export function BusyButBrokeRestaurantPage() {
           <MidPageCTA />
 
           <section className="prose-block">
-            <h2>Why the Bank Account Is Always Behind the Dining Room</h2>
+            <h2>Why Is the Bank Account Always Behind the Dining Room?</h2>
             <p>
               Even when your restaurant is profitable on paper, cash can lag far behind sales. Credit card processors
               may take days to deposit funds. Vendors want payment on delivery or within a week. Payroll hits every one
@@ -135,20 +164,20 @@ export function BusyButBrokeRestaurantPage() {
             </p>
             <ul>
               <li>
-                <strong>Checking contribution margin on best-sellers</strong> — Identify which menu items truly carry
+                <strong>Checking contribution margin on best-sellers.</strong> Identify which menu items truly carry
                 the restaurant after food and labor. Feature those items and reconsider low-margin favorites that crowd
                 the line.
               </li>
               <li>
-                <strong>Looking at labor by daypart</strong> — Compare staffing levels to sales by hour. Often, trimming
+                <strong>Looking at labor by daypart.</strong> Compare staffing levels to sales by hour. Often, trimming
                 or shifting a few hours across the week frees up cash without hurting service.
               </li>
               <li>
-                <strong>Running a simple weekly cash forecast</strong> — Map out expected deposits, payroll, rent, and
+                <strong>Running a simple weekly cash forecast.</strong> Map out expected deposits, payroll, rent, and
                 vendor payments for the next four weeks so you can spot gaps early.
               </li>
               <li>
-                <strong>Re-evaluating discounts and delivery</strong> — If certain promotions or channels lose money,
+                <strong>Re-evaluating discounts and delivery.</strong> If certain promotions or channels lose money,
                 adjust pricing or limit them to times when you truly need traffic.
               </li>
             </ul>
@@ -167,7 +196,7 @@ export function BusyButBrokeRestaurantPage() {
           </section>
 
           <section className="prose-block">
-            <h2>When Short-Term Funding Can Help</h2>
+            <h2>When Can Short-Term Funding Help?</h2>
             <p>
               If you already see a gap between upcoming bills and expected cash, you may need more than adjustments to
               menu mix and scheduling. That is where short-term{' '}
@@ -177,7 +206,7 @@ export function BusyButBrokeRestaurantPage() {
             </p>
             <p>
               Used carefully, working capital can give you time to fix the underlying issues without missing payroll or
-              losing key vendors. The goal is not to mask a broken model forever—it is to create the breathing room you
+              losing key vendors. The goal is not to mask a broken model forever. It is to create the breathing room you
               need to get your margins and timing under control.
             </p>
           </section>
@@ -199,6 +228,16 @@ export function BusyButBrokeRestaurantPage() {
               </a>{' '}
               based on your situation.
             </p>
+          </section>
+
+          <section className="prose-block" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            {faqItems.map((item) => (
+              <div key={item.q}>
+                <h3>{item.q}</h3>
+                <p>{item.a}</p>
+              </div>
+            ))}
           </section>
 
           <section className="prose-block">
