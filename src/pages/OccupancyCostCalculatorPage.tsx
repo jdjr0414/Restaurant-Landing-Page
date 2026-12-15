@@ -1,6 +1,8 @@
 import { useState, type FormEvent } from 'react';
 import { SeoHead } from '../components/SeoHead';
 import { BreadcrumbSchema } from '../components/BreadcrumbSchema';
+import { WebPageSchema } from '../components/WebPageSchema';
+import { BlogFaqSchema } from '../components/BlogFaqSchema';
 import { LeadCaptureForm } from '../components/LeadCaptureForm';
 import { FIND_MATCH_URL, AXIANT_LINK_REL } from '../config';
 import '../styles/globals.css';
@@ -8,6 +10,25 @@ import '../styles/landing.css';
 import '../styles/layout.css';
 import '../styles/blog.css';
 import '../styles/occupancy-calculator.css';
+
+const faqItems = [
+  {
+    q: 'How do I calculate my restaurant occupancy cost ratio?',
+    a: 'Add up your total occupancy cost (base rent plus CAM, property insurance, property taxes, and common-area charges) and divide it by sales. Enter your monthly sales, base rent, and other occupancy costs in the calculator above to see the ratio.',
+  },
+  {
+    q: 'What is a healthy occupancy cost ratio for a restaurant?',
+    a: 'Under 6% is healthy and leaves room in the P&L for labor, food cost, and profit. 6%–10% is the typical range: workable, but with less cushion when sales dip. Over 10% is high, and rent is squeezing margins. Healthy ratios vary by concept, market, and service model.',
+  },
+  {
+    q: 'Why can a busy restaurant still run short on cash if rent is high?',
+    a: 'Fixed rent does not flex when a slow month hits. A high occupancy cost ratio is one of the structural reasons restaurants run short on cash even with strong sales.',
+  },
+  {
+    q: 'What can I do if my occupancy cost ratio is too high?',
+    a: 'The fix is usually growing sales per square foot, renegotiating the lease, or bridging seasonal gaps with the right funding rather than a high-cost cash advance. The calculator also shows the most rent your sales can support at your target ratio.',
+  },
+];
 
 const usd = (n: number) => '$' + Math.round(n).toLocaleString('en-US');
 const num = (v: string) => parseFloat(String(v).replace(/[^0-9.\-]/g, '')) || 0;
@@ -58,8 +79,8 @@ export function OccupancyCostCalculatorPage() {
   return (
     <>
       <SeoHead
-        title="Restaurant Occupancy Cost Ratio Calculator | What % of Sales Is Your Rent?"
-        description="Free restaurant occupancy cost calculator. Enter your monthly sales, rent, and occupancy costs to see your occupancy cost ratio, whether it's in the healthy range, and the maximum rent your sales can support."
+        title="Restaurant Occupancy Cost Ratio Calculator | What % Is Rent?"
+        description="Free restaurant occupancy cost calculator: enter monthly sales, rent, and other occupancy costs to see your ratio and the most rent your sales can support."
         canonicalPath="/restaurant-occupancy-cost-calculator"
       />
       <BreadcrumbSchema
@@ -68,6 +89,13 @@ export function OccupancyCostCalculatorPage() {
           { name: 'Occupancy Cost Calculator', path: '/restaurant-occupancy-cost-calculator' },
         ]}
       />
+      <WebPageSchema
+        name="Restaurant Occupancy Cost Ratio Calculator"
+        description="Free restaurant occupancy cost calculator: enter monthly sales, rent, and other occupancy costs to see your ratio and the most rent your sales can support."
+        urlPath="/restaurant-occupancy-cost-calculator"
+        dateModified="2026-12-15"
+      />
+      <BlogFaqSchema items={faqItems} urlPath="/restaurant-occupancy-cost-calculator" />
       <main className="page-main">
         <div className="page-content">
           <section className="occ-hero">
@@ -75,9 +103,10 @@ export function OccupancyCostCalculatorPage() {
             <h1>Restaurant Occupancy Cost Ratio Calculator</h1>
             <p className="occ-lede">
               Rent is one of a restaurant&apos;s biggest fixed costs. The occupancy cost ratio tells you what share of
-              sales goes to rent and occupancy — and whether it&apos;s sustainable. Enter your numbers to see your ratio,
+              sales goes to rent and occupancy, and whether it&apos;s sustainable. Enter your numbers to see your ratio,
               how it compares to the healthy range, and the most rent your sales can support.
             </p>
+            <div className="quick-answer" role="note" aria-label="Quick answer"><p><strong>Quick answer:</strong> A restaurant occupancy cost ratio is your total occupancy cost (base rent plus CAM, property insurance, property taxes, and common-area charges) divided by sales. Under 6% is healthy, 6%–10% is the typical range, and over 10% is high, meaning rent is squeezing margins. Enter your monthly sales, rent, and other occupancy costs below to see your ratio and the most rent your sales can support. Healthy ratios vary by concept, market, and service model.</p></div>
           </section>
 
           <section className="occ-section">
@@ -129,19 +158,28 @@ export function OccupancyCostCalculatorPage() {
               financially sustainable:
             </p>
             <ul>
-              <li><strong>Under 6%</strong> — healthy. You have room in the P&amp;L for labor, food cost, and profit.</li>
-              <li><strong>6%–10%</strong> — typical range. Workable, but leaves less cushion when sales dip.</li>
-              <li><strong>Over 10%</strong> — high. Rent is squeezing margins; it&apos;s a common reason a busy restaurant still struggles to profit.</li>
+              <li><strong>Under 6%</strong>: healthy. You have room in the P&amp;L for labor, food cost, and profit.</li>
+              <li><strong>6%–10%</strong>: typical range. Workable, but leaves less cushion when sales dip.</li>
+              <li><strong>Over 10%</strong>: high. Rent is squeezing margins; it&apos;s a common reason a busy restaurant still struggles to profit.</li>
             </ul>
             <h2>Why it matters for cash flow and funding</h2>
             <p>
               A high occupancy cost ratio is one of the structural reasons restaurants run short on cash even with strong
-              sales — fixed rent doesn&apos;t flex when a slow month hits. If your ratio is high, the fix is usually growing
+              sales, because fixed rent doesn&apos;t flex when a slow month hits. If your ratio is high, the fix is usually growing
               sales per square foot, renegotiating the lease, or bridging seasonal gaps with the right funding rather than a
               high-cost cash advance. See our guides on{' '}
               <a href="/blog/restaurant-occupancy-cost-ratio">restaurant occupancy cost</a> and{' '}
               <a href="/restaurant-working-capital">restaurant working capital</a>.
             </p>
+            <div id="faq">
+              <h2>Frequently Asked Questions</h2>
+              {faqItems.map((item) => (
+                <div key={item.q}>
+                  <h3>{item.q}</h3>
+                  <p>{item.a}</p>
+                </div>
+              ))}
+            </div>
             <p className="occ-disclaim">
               This calculator provides estimates for educational purposes only and is not financial advice. Healthy ratios
               vary by concept, market, and service model. Use it as a directional check, not a lending decision.
@@ -151,7 +189,7 @@ export function OccupancyCostCalculatorPage() {
           <section className="occ-cta">
             <h2>Tight on cash between strong months?</h2>
             <p>
-              If rent and seasonality are squeezing your cash flow, we can help you find funding that fits — without locking
+              If rent and seasonality are squeezing your cash flow, we can help you find funding that fits, without locking
               you into an expensive cash advance.
             </p>
             <LeadCaptureForm source="occupancy-calculator" />

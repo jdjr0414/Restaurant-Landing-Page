@@ -147,3 +147,15 @@ button {
     padding: var(--space-md) var(--space-xl);
   }
 }
+
+/* ROG-Q002: Quick Answer box (rendered only where a page sets one) */
+.quick-answer {
+  margin: var(--space-lg) 0 var(--space-xl);
+  padding: var(--space-md) var(--space-lg);
+  background: var(--color-trust-soft);
+  border-left: 4px solid var(--color-trust);
+  border-radius: 6px;
+  color: var(--color-ink);
+}
+.quick-answer p { margin: 0; line-height: 1.6; }
+.quick-answer strong { color: var(--color-trust); }
