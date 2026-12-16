@@ -41,6 +41,13 @@ for (const block of blogPostsSrc.split(/\{\s*slug:\s*['"]/).slice(1)) {
   if (slug && pub) blogLastmod[slug] = mod || pub;
 }
 
+// Per-route lastmod from git history (scripts/build-route-lastmod.mjs). Route pages used to get the
+// build date, which re-dated ~94 unchanged pages on every deploy.
+const routeLastmodFile = join(root, 'scripts', 'route-lastmod.json');
+const routeLastmod = existsSync(routeLastmodFile) ? JSON.parse(readFileSync(routeLastmodFile, 'utf8')) : {};
+const newestBlog = Object.values(blogLastmod).sort().pop();
+const later = (a, b) => (!a ? b : !b ? a : a > b ? a : b);
+
 // Walk dist for prerendered pages = the definitive live URL set.
 function walk(dir) {
   let out = [];
@@ -66,6 +73,13 @@ for (const file of walk(outDir)) {
   if (path.startsWith('/blog/') && !path.includes('/page/')) {
     const slug = path.replace(/^\/blog\//, '');
     if (blogLastmod[slug]) lastmod = blogLastmod[slug];
+  } else {
+    // Route pages: later of the page's JSON-LD dateModified and its git edit date; the blog index
+    // also counts its newest post. Build date only if neither is known.
+    const dm = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})/)?.[1];
+    let known = later(dm, routeLastmod[path]);
+    if (path === '/blog') known = later(known, newestBlog);
+    if (known) lastmod = known;
   }
   const priority = path === '/' ? '1.0' : path.startsWith('/blog/') ? '0.8' : '0.9';
   urlEntries.push({ path, lastmod, priority });
