@@ -116,6 +116,13 @@ export function SitemapPage() {
           </section>
 
           <section className="sitemap-section">
+            <h2>Licensing &amp; Cost Guides</h2>
+            <ul className="sitemap-list">
+              <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
+            </ul>
+          </section>
+
+          <section className="sitemap-section">
             <h2>MCA Debt Guides</h2>
             <p className="sitemap-section__intro">
               Guides for restaurant owners dealing with merchant cash advance debt, unmanageable payments, stacking, or default.

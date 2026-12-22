@@ -347,6 +347,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Restaurant partnership money problems: how ownership disputes, unequal capital contributions, and financial disagreements threaten operations — and steps to resolve them before they close the business.",
   },
+  '/florida-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in Florida? 2026 Fees & Costs',
+    description:
+      'Florida liquor license costs for 2026: $168 to $392 a year for beer and wine, $624 to $1,820 for full liquor, and why quota licenses sell for six figures.',
+  },
   '/restaurant-menu-engineering-cash-flow': {
     title: "Menu Engineering for Restaurant Cash Flow | Pricing Your Way to Profit",
     description:
@@ -421,6 +426,7 @@ export function getAllPaths(): string[] {
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
     '/restaurant-menu-engineering-cash-flow',
+    '/florida-liquor-license-cost',
     ...pillarPaths,
     ...topicPaths,
     ...blogPaths,
