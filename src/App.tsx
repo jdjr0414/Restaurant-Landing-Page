@@ -139,6 +139,9 @@ const SameDayRestaurantFundingPage = lazy(() =>
 const BadCreditRestaurantFundingPage = lazy(() =>
   import('./pages/BadCreditRestaurantFundingPage').then((m) => ({ default: m.BadCreditRestaurantFundingPage }))
 );
+const FloridaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/FloridaLiquorLicenseCostPage').then((m) => ({ default: m.FloridaLiquorLicenseCostPage }))
+);
 const RestaurantInventoryFinancingFastPage = lazy(() =>
   import('./pages/RestaurantInventoryFinancingFastPage').then((m) => ({
     default: m.RestaurantInventoryFinancingFastPage,
@@ -194,6 +197,9 @@ const RestaurantLaborScheduleMoneyDrainsPage = lazy(() =>
   import('./pages/RestaurantLaborScheduleMoneyDrainsPage').then((m) => ({
     default: m.RestaurantLaborScheduleMoneyDrainsPage,
   }))
+);
+const CostToOpenACoffeeShopPage = lazy(() =>
+  import('./pages/CostToOpenACoffeeShopPage').then((m) => ({ default: m.CostToOpenACoffeeShopPage }))
 );
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
@@ -254,6 +260,7 @@ function App() {
             <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
+            <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
             <Route path="/behind-on-restaurant-vendor-payments" element={<BehindOnVendorPaymentsPage />} />
             <Route path="/business-cash-advance" element={<BusinessCashAdvancePage />} />
             <Route path="/small-business-funding" element={<SmallBusinessFundingPage />} />
@@ -266,6 +273,7 @@ function App() {
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
             <Route path="/restaurant-labor-schedule-money-drains" element={<RestaurantLaborScheduleMoneyDrainsPage />} />
             <Route path="/restaurant-partner-money-problems" element={<RestaurantPartnerMoneyProblemsPage />} />
+            <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
             <Route path="/restaurant-menu-engineering-cash-flow" element={<RestaurantMenuEngineeringPage />} />
             {PILLAR_ROUTE_PATHS.map((path) => (
               <Route key={path} path={path} element={<PillarPage />} />

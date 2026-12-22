@@ -347,10 +347,20 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Restaurant partnership money problems: how ownership disputes, unequal capital contributions, and financial disagreements threaten operations — and steps to resolve them before they close the business.",
   },
+  '/florida-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in Florida? 2026 Fees & Costs',
+    description:
+      'Florida liquor license costs for 2026: $168 to $392 a year for beer and wine, $624 to $1,820 for full liquor, and why quota licenses sell for six figures.',
+  },
   '/restaurant-menu-engineering-cash-flow': {
     title: "Menu Engineering for Restaurant Cash Flow | Pricing Your Way to Profit",
     description:
       "How menu engineering improves restaurant cash flow: identifying high-margin items, repositioning slow movers, and using pricing strategy to free up operating cash every week.",
+  },
+  '/cost-to-open-a-coffee-shop': {
+    title: 'How Much Does It Cost to Open a Coffee Shop? 2026 Costs',
+    description:
+      'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
   '/texas-liquor-license-cost': {
     title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
@@ -422,10 +432,12 @@ export function getAllPaths(): string[] {
     '/restaurant-payroll-funding-options',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
+    '/cost-to-open-a-coffee-shop',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
     '/restaurant-menu-engineering-cash-flow',
+    '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
     ...pillarPaths,
     ...topicPaths,

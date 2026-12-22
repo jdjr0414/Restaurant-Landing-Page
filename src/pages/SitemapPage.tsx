@@ -102,6 +102,13 @@ export function SitemapPage() {
           </section>
 
           <section className="sitemap-section">
+            <h2>Opening Cost Guides</h2>
+            <ul className="sitemap-list">
+              <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+            </ul>
+          </section>
+
+          <section className="sitemap-section">
             <h2>Problem-Focused Guides</h2>
             <p className="sitemap-section__intro">
               Guides focused on specific pain points: what&apos;s blocking you, what to do next, and when funding may help.
@@ -118,6 +125,7 @@ export function SitemapPage() {
           <section className="sitemap-section">
             <h2>Licensing &amp; Cost Guides</h2>
             <ul className="sitemap-list">
+              <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
               <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
             </ul>
           </section>
