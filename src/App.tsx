@@ -139,6 +139,9 @@ const SameDayRestaurantFundingPage = lazy(() =>
 const BadCreditRestaurantFundingPage = lazy(() =>
   import('./pages/BadCreditRestaurantFundingPage').then((m) => ({ default: m.BadCreditRestaurantFundingPage }))
 );
+const FloridaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/FloridaLiquorLicenseCostPage').then((m) => ({ default: m.FloridaLiquorLicenseCostPage }))
+);
 const RestaurantInventoryFinancingFastPage = lazy(() =>
   import('./pages/RestaurantInventoryFinancingFastPage').then((m) => ({
     default: m.RestaurantInventoryFinancingFastPage,
@@ -253,6 +256,7 @@ function App() {
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
+            <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
             <Route path="/behind-on-restaurant-vendor-payments" element={<BehindOnVendorPaymentsPage />} />
             <Route path="/business-cash-advance" element={<BusinessCashAdvancePage />} />
             <Route path="/small-business-funding" element={<SmallBusinessFundingPage />} />
