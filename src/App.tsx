@@ -159,6 +159,8 @@ const ConsultationPage = lazy(() =>
 const TopicPage = lazy(() => import('./pages/TopicPage').then((m) => ({ default: m.TopicPage })));
 const PillarPage = lazy(() => import('./pages/PillarPage').then((m) => ({ default: m.PillarPage })));
 const SitemapPage = lazy(() => import('./pages/SitemapPage').then((m) => ({ default: m.SitemapPage })));
+const PrivacyPolicyPage = lazy(() => import('./pages/LegalPage').then((m) => ({ default: m.PrivacyPolicyPage })));
+const TermsPage = lazy(() => import('./pages/LegalPage').then((m) => ({ default: m.TermsPage })));
 const BehindOnVendorPaymentsPage = lazy(() =>
   import('./pages/BehindOnVendorPaymentsPage').then((m) => ({ default: m.BehindOnVendorPaymentsPage }))
 );
@@ -282,6 +284,8 @@ function App() {
               <Route key={path} path={path} element={<TopicPage />} />
             ))}
             <Route path="/sitemap" element={<SitemapPage />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
+            <Route path="/terms-and-conditions" element={<TermsPage />} />
             <Route path="/blog" element={<BlogIndexPage />} />
             <Route path="/blog/page/:page" element={<BlogIndexPage />} />
             <Route path="/blog/page" element={<Navigate to="/blog" replace />} />

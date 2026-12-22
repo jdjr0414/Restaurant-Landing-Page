@@ -1,4 +1,5 @@
 import { FormEvent, useState } from 'react';
+import { LeadConsent } from './LeadConsent';
 
 const FORMSPREE_ACTION = 'https://formspree.io/f/xbdzbqjw';
 
@@ -143,6 +144,8 @@ export function LeadCaptureForm({
           Something went wrong. Please try again or call us directly.
         </p>
       )}
+
+      <LeadConsent idPrefix={source} />
 
       <button type="submit" className="btn btn-primary lead-form__submit" disabled={status === 'submitting'}>
         {status === 'submitting' ? 'Sending…' : submitLabel}
