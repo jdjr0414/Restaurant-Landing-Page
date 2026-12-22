@@ -90,52 +90,52 @@ export function CostToOpenACoffeeShopPage() {
           <section className="prose-block">
             <h2>How Much Does Each Type of Coffee Shop Cost to Open?</h2>
             <p>
-              The format you pick sets most of the budget. We compared four guides that publish a range for each format. They do not agree, so the table shows each one and then the full spread.
+              The format you pick sets most of the budget. We compared four guides that publish a range for each format. They do not agree, so the table shows the full spread first and then each guide.
             </p>
             <div className="comparison__table-wrap">
               <table className="comparison__table">
                 <thead>
                   <tr>
                     <th>Shop type</th>
+                    <th>Range across all four guides</th>
                     <th>Joe Coffee</th>
                     <th>Bellwether Coffee</th>
                     <th>Crimson Cup</th>
                     <th>7shifts</th>
-                    <th>Range across sources</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
                     <td>Kiosk, cart or stand</td>
+                    <td>$25,000 to $150,000</td>
                     <td>$25,000 to $75,000</td>
                     <td>$50,000 to $100,000</td>
                     <td>$90,000 to $150,000</td>
                     <td>$60,000 to $125,000</td>
-                    <td>$25,000 to $150,000</td>
                   </tr>
                   <tr>
                     <td>Drive-thru only</td>
+                    <td>$80,000 to $250,000</td>
                     <td>$80,000 to $200,000</td>
                     <td>Not listed</td>
                     <td>$100,000 to $250,000</td>
                     <td>$80,000 to $230,000</td>
-                    <td>$80,000 to $250,000</td>
                   </tr>
                   <tr>
                     <td>Small sit-down cafe</td>
+                    <td>$80,000 to $350,000</td>
                     <td>$80,000 to $200,000</td>
                     <td>$100,000 to $200,000 (500 to 1,000 sq ft)</td>
                     <td>$100,000 to $350,000 (seating only)</td>
                     <td>$80,000 to $300,000 (sit-down shop)</td>
-                    <td>$80,000 to $350,000</td>
                   </tr>
                   <tr>
                     <td>Full cafe (bigger room, kitchen or drive-thru)</td>
+                    <td>$80,000 to $400,000+</td>
                     <td>$150,000 to $350,000 (medium cafe)</td>
                     <td>$150,000 to $300,000 (1,000 to 2,000 sq ft); $200,000 to $400,000+ with a kitchen</td>
                     <td>$120,000 to $400,000 (seating plus drive-thru)</td>
                     <td>$80,000 to $400,000 (drive-thru with seating)</td>
-                    <td>$80,000 to $400,000+</td>
                   </tr>
                 </tbody>
               </table>
