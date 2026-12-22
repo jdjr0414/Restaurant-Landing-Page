@@ -105,6 +105,7 @@ export function SitemapPage() {
             <h2>Opening Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+              <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
             </ul>
           </section>
 

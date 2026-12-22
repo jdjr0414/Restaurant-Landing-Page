@@ -212,6 +212,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant loan calculator. Enter loan amount, APR, and term to see your monthly payment, total interest, and total cost — plus how much of your sales the payment uses.",
   },
+  '/mcdonalds-franchise-cost': {
+    title: "McDonald's Franchise Cost 2026: $1.47M to $2.81M (FDD)",
+    description:
+      "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
+  },
   '/restaurant-mca-confession-of-judgment': {
     title: "Confession of Judgment in MCAs: What It Means by State",
     description:
@@ -408,6 +413,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-calculator',
     '/restaurant-occupancy-cost-calculator',
     '/restaurant-loan-calculator',
+    '/mcdonalds-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
     '/how-to-get-out-of-merchant-cash-advance',
