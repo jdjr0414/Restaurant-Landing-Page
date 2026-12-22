@@ -201,6 +201,9 @@ const RestaurantLaborScheduleMoneyDrainsPage = lazy(() =>
 const CostToOpenACoffeeShopPage = lazy(() =>
   import('./pages/CostToOpenACoffeeShopPage').then((m) => ({ default: m.CostToOpenACoffeeShopPage }))
 );
+const FloridaTippedMinimumWagePage = lazy(() =>
+  import('./pages/FloridaTippedMinimumWagePage').then((m) => ({ default: m.FloridaTippedMinimumWagePage }))
+);
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
 );
@@ -268,6 +271,7 @@ function App() {
             <Route path="/restaurant-profitable-on-paper-no-cash" element={<RestaurantProfitableOnPaperNoCashPage />} />
             <Route path="/merchant-cash-advance-for-restaurants" element={<MerchantCashAdvanceForRestaurantsPage />} />
             <Route path="/restaurant-payroll-funding-options" element={<RestaurantPayrollFundingOptionsPage />} />
+            <Route path="/florida-tipped-minimum-wage" element={<FloridaTippedMinimumWagePage />} />
             <Route path="/war-impact-restaurant-financing" element={<WarImpactRestaurantFinancingPage />} />
             <Route path="/restaurant-first-year-cash-flow-surprises" element={<FirstYearCashFlowSurprisesPage />} />
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
