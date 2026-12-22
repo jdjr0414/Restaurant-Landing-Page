@@ -352,6 +352,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "How menu engineering improves restaurant cash flow: identifying high-margin items, repositioning slow movers, and using pricing strategy to free up operating cash every week.",
   },
+  '/cost-to-open-a-coffee-shop': {
+    title: 'How Much Does It Cost to Open a Coffee Shop? 2026 Costs',
+    description:
+      'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
+  },
 };
 
 export function getAllPaths(): string[] {
@@ -417,6 +422,7 @@ export function getAllPaths(): string[] {
     '/restaurant-payroll-funding-options',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
+    '/cost-to-open-a-coffee-shop',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',

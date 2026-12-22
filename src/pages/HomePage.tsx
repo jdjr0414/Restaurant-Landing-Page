@@ -151,6 +151,10 @@ export function HomePage() {
                 <span className="home-links__title">MCA Settlement Guide</span>
                 <span className="home-links__desc">What MCA settlement looks like in real numbers — typical 40–70% balance reductions, lump sum vs. structured settlement, when lenders negotiate, and red flags to avoid.</span>
               </Link>
+              <Link to="/cost-to-open-a-coffee-shop" className="home-links__card">
+                <span className="home-links__title">Cost to Open a Coffee Shop</span>
+                <span className="home-links__desc">What a kiosk, drive-thru or sit-down cafe costs to open, line by line, with sourced ranges for build-out, equipment, permits and working capital.</span>
+              </Link>
               <Link to="/blog" className="home-links__card">
                 <span className="home-links__title">Blog: Cash Flow, Payroll &amp; More</span>
                 <span className="home-links__desc">Articles on restaurant cash flow problems, payroll stress, seasonal slumps, equipment funding, and what other restaurant owners are asking.</span>
