@@ -1,8 +1,14 @@
 {
   "name": "restaurant-landing-page",
   "compatibility_date": "2024-12-01",
+  // wrangler.jsonc wins over wrangler.toml, so the old worker.js named there is not
+  // deployed (the workers.dev host answers 200, not its 301). This entry is new and
+  // runs only for /api/* (lead relay to the Axiant CRM, worker/lead-handler.js).
+  "main": "worker/index.js",
   "assets": {
     "directory": "./dist",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"],
     // Serve pages at their non-trailing-slash canonical URL (e.g. /foo returns 200,
     // /foo/ 308-redirects to /foo). Matches the canonical tags + sitemap, which use
     // the non-slash form; the prior default 307-redirected /foo -> /foo/.
