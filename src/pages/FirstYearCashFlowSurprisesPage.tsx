@@ -125,6 +125,11 @@ export function FirstYearCashFlowSurprisesPage() {
               <Link to="/restaurant-discounting-hurting-profits">discounting that hurts profits</Link> explains how to
               protect your margins while still generating traffic.
             </p>
+            <p>
+              Franchisees often have this cost set for them. 7 Brew&apos;s 2026 disclosure document budgets $20,000 to
+              $75,000 for start-up marketing, on top of a 2% weekly brand fund contribution. The{' '}
+              <Link to="/7-brew-franchise-cost">7 Brew franchise cost</Link> breakdown lists the rest of the opening budget.
+            </p>
           </section>
 
           <section className="prose-block">
