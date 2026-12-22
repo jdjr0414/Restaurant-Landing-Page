@@ -126,6 +126,7 @@ export function SitemapPage() {
             <h2>Licensing &amp; Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
+              <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
             </ul>
           </section>
 

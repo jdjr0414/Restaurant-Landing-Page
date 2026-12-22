@@ -362,6 +362,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
+  '/texas-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
+    description:
+      'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
+  },
 };
 
 export function getAllPaths(): string[] {
@@ -433,6 +438,7 @@ export function getAllPaths(): string[] {
     '/restaurant-partner-money-problems',
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
+    '/texas-liquor-license-cost',
     ...pillarPaths,
     ...topicPaths,
     ...blogPaths,

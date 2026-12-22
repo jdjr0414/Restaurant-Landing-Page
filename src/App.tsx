@@ -147,6 +147,9 @@ const RestaurantInventoryFinancingFastPage = lazy(() =>
     default: m.RestaurantInventoryFinancingFastPage,
   }))
 );
+const TexasLiquorLicenseCostPage = lazy(() =>
+  import('./pages/TexasLiquorLicenseCostPage').then((m) => ({ default: m.TexasLiquorLicenseCostPage }))
+);
 const BlogIndexPage = lazy(() => import('./pages/BlogIndexPage').then((m) => ({ default: m.BlogIndexPage })));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage').then((m) => ({ default: m.BlogPostPage })));
 const HomePage = lazy(() => import('./pages/HomePage').then((m) => ({ default: m.HomePage })));
@@ -254,6 +257,7 @@ function App() {
             <Route path="/merchant-cash-advance-attorney" element={<MerchantCashAdvanceAttorneyPage />} />
             <Route path="/merchant-cash-advance-factor-rate" element={<MerchantCashAdvanceFactorRatePage />} />
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
+            <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
             <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
