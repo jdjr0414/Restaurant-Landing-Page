@@ -195,6 +195,9 @@ const RestaurantLaborScheduleMoneyDrainsPage = lazy(() =>
     default: m.RestaurantLaborScheduleMoneyDrainsPage,
   }))
 );
+const CostToOpenACoffeeShopPage = lazy(() =>
+  import('./pages/CostToOpenACoffeeShopPage').then((m) => ({ default: m.CostToOpenACoffeeShopPage }))
+);
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
 );
@@ -266,6 +269,7 @@ function App() {
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
             <Route path="/restaurant-labor-schedule-money-drains" element={<RestaurantLaborScheduleMoneyDrainsPage />} />
             <Route path="/restaurant-partner-money-problems" element={<RestaurantPartnerMoneyProblemsPage />} />
+            <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
             <Route path="/restaurant-menu-engineering-cash-flow" element={<RestaurantMenuEngineeringPage />} />
             {PILLAR_ROUTE_PATHS.map((path) => (
               <Route key={path} path={path} element={<PillarPage />} />
