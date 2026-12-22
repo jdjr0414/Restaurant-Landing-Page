@@ -352,6 +352,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "How menu engineering improves restaurant cash flow: identifying high-margin items, repositioning slow movers, and using pricing strategy to free up operating cash every week.",
   },
+  '/texas-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
+    description:
+      'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
+  },
 };
 
 export function getAllPaths(): string[] {
@@ -421,6 +426,7 @@ export function getAllPaths(): string[] {
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
     '/restaurant-menu-engineering-cash-flow',
+    '/texas-liquor-license-cost',
     ...pillarPaths,
     ...topicPaths,
     ...blogPaths,
