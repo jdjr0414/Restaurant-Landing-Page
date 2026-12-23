@@ -387,6 +387,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
   },
+  '/california-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in California? 2026 ABC Fees',
+    description:
+      'California liquor license cost in 2026: $1,700 in ABC fees for a new Type 41 beer and wine license, $21,385 for a new Type 47, and what buying one adds.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -468,6 +473,7 @@ export function getAllPaths(): string[] {
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/california-liquor-license-cost',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,
