@@ -153,6 +153,18 @@ const RestaurantInventoryFinancingFastPage = lazy(() =>
 const TexasLiquorLicenseCostPage = lazy(() =>
   import('./pages/TexasLiquorLicenseCostPage').then((m) => ({ default: m.TexasLiquorLicenseCostPage }))
 );
+const CaliforniaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/CaliforniaLiquorLicenseCostPage').then((m) => ({ default: m.CaliforniaLiquorLicenseCostPage }))
+);
+const NewJerseyLiquorLicenseCostPage = lazy(() =>
+  import('./pages/NewJerseyLiquorLicenseCostPage').then((m) => ({ default: m.NewJerseyLiquorLicenseCostPage }))
+);
+const PennsylvaniaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/PennsylvaniaLiquorLicenseCostPage').then((m) => ({ default: m.PennsylvaniaLiquorLicenseCostPage }))
+);
+const NewYorkLiquorLicenseCostPage = lazy(() =>
+  import('./pages/NewYorkLiquorLicenseCostPage').then((m) => ({ default: m.NewYorkLiquorLicenseCostPage }))
+);
 const MichiganTippedMinimumWagePage = lazy(() =>
   import('./pages/MichiganTippedMinimumWagePage').then((m) => ({ default: m.MichiganTippedMinimumWagePage }))
 );
@@ -276,6 +288,10 @@ function App() {
             <Route path="/merchant-cash-advance-factor-rate" element={<MerchantCashAdvanceFactorRatePage />} />
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
             <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
+            <Route path="/california-liquor-license-cost" element={<CaliforniaLiquorLicenseCostPage />} />
+            <Route path="/new-jersey-liquor-license-cost" element={<NewJerseyLiquorLicenseCostPage />} />
+            <Route path="/pennsylvania-liquor-license-cost" element={<PennsylvaniaLiquorLicenseCostPage />} />
+            <Route path="/new-york-liquor-license-cost" element={<NewYorkLiquorLicenseCostPage />} />
             <Route path="/michigan-tipped-minimum-wage" element={<MichiganTippedMinimumWagePage />} />
             <Route path="/chick-fil-a-franchise-cost" element={<ChickFilAFranchiseCostPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />

@@ -387,6 +387,26 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
   },
+  '/california-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in California? 2026 ABC Fees',
+    description:
+      'California liquor license cost in 2026: $1,700 in ABC fees for a new Type 41 beer and wine license, $21,385 for a new Type 47, and what buying one adds.',
+  },
+  '/new-jersey-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in New Jersey? 2026 Costs',
+    description:
+      'New Jersey liquor license cost: town fees of $250 to $2,500 a year plus a $200 state fee, and why bar and restaurant licenses sell privately or at auction.',
+  },
+  '/pennsylvania-liquor-license-cost': {
+    title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
+    description:
+      'How much is a PA liquor license: PLCB fees of $700 to file plus $250 to $700 a year, and October 2026 auction prices of $30,000 to $350,000.',
+  },
+  '/new-york-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in New York? 2026 SLA Fees',
+    description:
+      'New York liquor license cost: $4,352 for a 2-year on-premises liquor license in NYC plus a $200 filing fee, $1,792 in most of the state, and beer and wine fees.',
+  },
   '/michigan-tipped-minimum-wage': {
     title: 'Michigan Tipped Minimum Wage 2026: $5.49, Then $6.30 in 2027',
     description:
@@ -473,6 +493,10 @@ export function getAllPaths(): string[] {
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/california-liquor-license-cost',
+    '/new-jersey-liquor-license-cost',
+    '/pennsylvania-liquor-license-cost',
+    '/new-york-liquor-license-cost',
     '/michigan-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
