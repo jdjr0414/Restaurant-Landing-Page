@@ -57,6 +57,12 @@ export function RestaurantPayrollFundingOptionsPage() {
               still miss timing if deposits clear after payroll processing. Understanding this mismatch is the first step
               toward selecting the right bridge and avoiding emergency decisions.
             </p>
+            <p>
+              Scheduled wage increases add to the squeeze. In Florida, the tipped cash wage went from $10.98 to $11.98 an
+              hour on September 30, 2026, which is $1,560 a year more for one server working 30 hours a week. The{' '}
+              <Link to="/florida-tipped-minimum-wage">Florida tipped minimum wage</Link> guide covers the current rate and
+              the next change.
+            </p>
           </section>
 
           <section className="prose-block">
