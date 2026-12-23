@@ -45,6 +45,12 @@ export function FirstYearCashFlowSurprisesPage() {
               the money is always leaving faster than it comes in.
             </p>
             <p>
+              Franchises shift that load in different ways. At Chick-fil-A, the 2026 disclosure document says the $10,000
+              franchise fee is the only initial out-of-pocket investment the Operator must make, and rent, equipment rental and the first three months of
+              expenses are paid from the restaurant&apos;s sales after it opens. The{' '}
+              <Link to="/chick-fil-a-franchise-cost">Chick-fil-A franchise cost</Link> breakdown shows how that works.
+            </p>
+            <p>
               The <Link to="/restaurant-cash-flow-guide">restaurant cash flow guide</Link> explains how timing
               mismatches between bills and revenue cause ongoing pressure. Here, we focus on first-year owners who were
               never shown what was coming. Seeing these surprises clearly can help you act before they become a crisis.
@@ -124,6 +130,11 @@ export function FirstYearCashFlowSurprisesPage() {
               keep per guest? The guide on{' '}
               <Link to="/restaurant-discounting-hurting-profits">discounting that hurts profits</Link> explains how to
               protect your margins while still generating traffic.
+            </p>
+            <p>
+              Franchisees often have this cost set for them. 7 Brew&apos;s 2026 disclosure document budgets $20,000 to
+              $75,000 for start-up marketing, on top of a 2% weekly brand fund contribution. The{' '}
+              <Link to="/7-brew-franchise-cost">7 Brew franchise cost</Link> breakdown lists the rest of the opening budget.
             </p>
           </section>
 

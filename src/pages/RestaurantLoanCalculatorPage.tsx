@@ -172,6 +172,12 @@ export function RestaurantLoanCalculatorPage() {
               math and then divides the payment by your monthly sales so you can see the cash-flow impact, not just the
               number.
             </p>
+            <p>
+              Sizing a franchise loan? Start with the franchisor&apos;s disclosure document. McDonald&apos;s 2026 FDD, for
+              example, puts a new traditional restaurant at $1,472,000 to $2,807,000, with $1,100,000 to $1,850,000 of
+              that in equipment, signs, seating and decor. The{' '}
+              <Link to="/mcdonalds-franchise-cost">McDonald&apos;s franchise cost</Link> breakdown lists each line.
+            </p>
             <h2>What payment-to-sales tells you</h2>
             <p>
               Restaurants carry food cost (often 28–35% of sales), labor (25–35%), and occupancy cost (frequently 8–12%)
