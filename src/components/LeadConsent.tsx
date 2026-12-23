@@ -1,4 +1,4 @@
-import { LEAD_CONSENT_PARTNER_HTML, LEAD_CONSENT_SMS_HTML, LEAD_CONSENT_TERMS_HTML } from '../data/legalContent';
+import { LEAD_CONSENT_SMS_HTML, LEAD_CONSENT_TERMS_HTML } from '../data/legalContent';
 
 interface LeadConsentProps {
   idPrefix: string;
@@ -18,10 +18,6 @@ export function LeadConsent({ idPrefix }: LeadConsentProps) {
       <label className="lead-form__consent-item" htmlFor={`${idPrefix}-sms-consent`}>
         <input id={`${idPrefix}-sms-consent`} name="smsConsent" type="checkbox" value="yes" />
         <span dangerouslySetInnerHTML={{ __html: LEAD_CONSENT_SMS_HTML }} />
-      </label>
-      <label className="lead-form__consent-item" htmlFor={`${idPrefix}-partner-consent`}>
-        <input id={`${idPrefix}-partner-consent`} name="partnerConsent" type="checkbox" value="yes" />
-        <span dangerouslySetInnerHTML={{ __html: LEAD_CONSENT_PARTNER_HTML }} />
       </label>
     </div>
   );
