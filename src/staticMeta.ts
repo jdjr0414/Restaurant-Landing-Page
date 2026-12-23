@@ -407,6 +407,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'New York liquor license cost: $4,352 for a 2-year on-premises liquor license in NYC plus a $200 filing fee, $1,792 in most of the state, and beer and wine fees.',
   },
+  '/michigan-tipped-minimum-wage': {
+    title: 'Michigan Tipped Minimum Wage 2026: $5.49, Then $6.30 in 2027',
+    description:
+      'Michigan\'s tipped minimum wage is $5.49 an hour in 2026 (40% of $13.73) and $6.30 from Jan. 1, 2027 (42% of $15.00). Rules, schedule and payroll math.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -492,6 +497,7 @@ export function getAllPaths(): string[] {
     '/new-jersey-liquor-license-cost',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
+    '/michigan-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,

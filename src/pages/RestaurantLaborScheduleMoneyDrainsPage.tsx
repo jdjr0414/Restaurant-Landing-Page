@@ -84,6 +84,9 @@ export function RestaurantLaborScheduleMoneyDrainsPage() {
             <p>
               A simple labor model ties hours to revenue: for example, target 25–30% of sales as labor cost, then back into how many hours you can afford at your average wage. Compare that to your actual schedule. If you are consistently over that target, you have room to trim—but do it by shift and daypart, not across the board. Some shifts may be overstaffed while others are tight. Use your POS or sales data to see which dayparts drive revenue and which are slow; align staffing so that busy periods are covered and slow periods are lean. Revisit the model every few months as wages or sales mix change.
             </p>
+            <p>
+              State wage changes belong in that model too. In Michigan, for example, the tipped cash wage rises from $5.49 to $6.30 an hour on January 1, 2027, and the full minimum wage from $13.73 to $15.00. See the <Link to="/michigan-tipped-minimum-wage">Michigan tipped minimum wage</Link> guide for the schedule and the per-server math.
+            </p>
           </section>
 
           <section className="prose-block">
