@@ -212,6 +212,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant loan calculator. Enter loan amount, APR, and term to see your monthly payment, total interest, and total cost — plus how much of your sales the payment uses.",
   },
+  '/mcdonalds-franchise-cost': {
+    title: "McDonald's Franchise Cost 2026: $1.47M to $2.81M (FDD)",
+    description:
+      "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
+  },
   '/restaurant-mca-confession-of-judgment': {
     title: "Confession of Judgment in MCAs: What It Means by State",
     description:
@@ -322,6 +327,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Restaurant payroll funding options when cash runs short before payday: how to bridge gaps fast, what lenders look for, and which options get money in your account in 24–48 hours.",
   },
+  '/florida-tipped-minimum-wage': {
+    title: 'Florida Tipped Minimum Wage 2026: $11.98 an Hour',
+    description:
+      'The Florida tipped minimum wage is $11.98 an hour from Sept. 30, 2026 through Dec. 31, 2027 ($15.00 minus a $3.02 tip credit). Next change: Jan. 1, 2028.',
+  },
   '/war-impact-restaurant-financing': {
     title: "Global Economic Uncertainty and Restaurant Financing | What Changed",
     description:
@@ -372,6 +382,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
   },
+  '/chick-fil-a-franchise-cost': {
+    title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
+    description:
+      'Chick-fil-A franchise cost from the 2026 FDD: a $10,000 fee, a $317,521 to $3,463,155 total estimate, and the monthly fees and 50/50 profit split.',
+  },
 };
 
 export function getAllPaths(): string[] {
@@ -413,6 +428,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-calculator',
     '/restaurant-occupancy-cost-calculator',
     '/restaurant-loan-calculator',
+    '/mcdonalds-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
     '/how-to-get-out-of-merchant-cash-advance',
@@ -435,6 +451,7 @@ export function getAllPaths(): string[] {
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',
     '/restaurant-payroll-funding-options',
+    '/florida-tipped-minimum-wage',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
@@ -445,6 +462,7 @@ export function getAllPaths(): string[] {
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,
     ...blogPaths,

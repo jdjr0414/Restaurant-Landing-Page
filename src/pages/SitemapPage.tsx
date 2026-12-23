@@ -105,6 +105,8 @@ export function SitemapPage() {
             <h2>Opening Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+              <li><Link to="/chick-fil-a-franchise-cost">How Much Does a Chick-fil-A Franchise Cost?</Link></li>
+              <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
               <li><Link to="/7-brew-franchise-cost">How Much Does a 7 Brew Franchise Cost?</Link></li>
             </ul>
           </section>
@@ -128,6 +130,7 @@ export function SitemapPage() {
             <ul className="sitemap-list">
               <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
               <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
+              <li><Link to="/florida-tipped-minimum-wage">Florida Tipped Minimum Wage in 2026</Link></li>
             </ul>
           </section>
 
