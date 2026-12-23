@@ -135,6 +135,7 @@ export function SitemapPage() {
               <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California?</Link></li>
               <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey?</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
+              <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>
             </ul>
           </section>
 

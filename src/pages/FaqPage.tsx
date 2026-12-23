@@ -95,6 +95,7 @@ export function FaqPage() {
               <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California? ABC Fees</Link></li>
               <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey? Fees and Prices</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License? PLCB Fees and Auction Prices</Link></li>
+              <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York? SLA Fees and NYC Rules</Link></li>
             </ul>
           </section>
         </div>
