@@ -372,6 +372,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
+  '/7-brew-franchise-cost': {
+    title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
+    description:
+      '7 Brew franchise cost from the 2026 FDD: $940,500 to $2,283,500 for a first store, a $125,000 fee for the required 10-store deal, and a 4.5% to 7% royalty.',
+  },
   '/texas-liquor-license-cost': {
     title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
     description:
@@ -450,6 +455,7 @@ export function getAllPaths(): string[] {
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
+    '/7-brew-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
