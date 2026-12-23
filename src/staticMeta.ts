@@ -307,6 +307,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Small business funding beyond bank loans: merchant cash advances, working capital, revenue-based financing, and equipment funding. How each works and who qualifies.",
   },
+  '/dunkin-franchise-cost': {
+    title: "Dunkin' Franchise Cost 2026: $532,400 to $1.83M (FDD)",
+    description:
+      "Dunkin' franchise cost from the 2026 FDD: $532,400 to $1,832,500 freestanding, from $216,400 at a gas station, a $40,000 to $90,000 fee and a 5.9% royalty.",
+  },
   '/restaurant-manager-quit-now-what': {
     title: "Your Restaurant Manager Quit Without Notice | What to Do Now",
     description:
@@ -447,6 +452,7 @@ export function getAllPaths(): string[] {
     '/behind-on-restaurant-vendor-payments',
     '/business-cash-advance',
     '/small-business-funding',
+    '/dunkin-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',

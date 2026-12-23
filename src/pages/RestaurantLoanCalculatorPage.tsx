@@ -206,6 +206,12 @@ export function RestaurantLoanCalculatorPage() {
               <Link to="/restaurant-term-loans">restaurant term loans</Link> and{' '}
               <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> for the lower-cost paths.
             </p>
+            <p>
+              Franchise build-outs are a common reason to run this calculator. A freestanding Dunkin&apos;, for example, is
+              estimated at $532,400 to $1,832,500 in Dunkin&apos;s 2026 disclosure document, before real estate. The{' '}
+              <Link to="/dunkin-franchise-cost">Dunkin&apos; franchise cost</Link> breakdown shows the fee by market and the
+              weekly royalty.
+            </p>
             <p className="occ-disclaim">
               This calculator provides estimates for educational purposes only and is not financial advice or a loan
               offer. Actual rates, terms, and approval vary by lender and by business. Not all applicants qualify.
