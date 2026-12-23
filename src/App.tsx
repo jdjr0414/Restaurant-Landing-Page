@@ -156,6 +156,9 @@ const TexasLiquorLicenseCostPage = lazy(() =>
 const CaliforniaLiquorLicenseCostPage = lazy(() =>
   import('./pages/CaliforniaLiquorLicenseCostPage').then((m) => ({ default: m.CaliforniaLiquorLicenseCostPage }))
 );
+const NewJerseyLiquorLicenseCostPage = lazy(() =>
+  import('./pages/NewJerseyLiquorLicenseCostPage').then((m) => ({ default: m.NewJerseyLiquorLicenseCostPage }))
+);
 const ChickFilAFranchiseCostPage = lazy(() =>
   import('./pages/ChickFilAFranchiseCostPage').then((m) => ({ default: m.ChickFilAFranchiseCostPage }))
 );
@@ -277,6 +280,7 @@ function App() {
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
             <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
             <Route path="/california-liquor-license-cost" element={<CaliforniaLiquorLicenseCostPage />} />
+            <Route path="/new-jersey-liquor-license-cost" element={<NewJerseyLiquorLicenseCostPage />} />
             <Route path="/chick-fil-a-franchise-cost" element={<ChickFilAFranchiseCostPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
