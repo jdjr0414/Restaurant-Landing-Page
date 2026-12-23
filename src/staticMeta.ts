@@ -212,6 +212,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant loan calculator. Enter loan amount, APR, and term to see your monthly payment, total interest, and total cost — plus how much of your sales the payment uses.",
   },
+  '/mcdonalds-franchise-cost': {
+    title: "McDonald's Franchise Cost 2026: $1.47M to $2.81M (FDD)",
+    description:
+      "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
+  },
   '/restaurant-mca-confession-of-judgment': {
     title: "Confession of Judgment in MCAs: What It Means by State",
     description:
@@ -302,6 +307,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Small business funding beyond bank loans: merchant cash advances, working capital, revenue-based financing, and equipment funding. How each works and who qualifies.",
   },
+  '/dunkin-franchise-cost': {
+    title: "Dunkin' Franchise Cost 2026: $532,400 to $1.83M (FDD)",
+    description:
+      "Dunkin' franchise cost from the 2026 FDD: $532,400 to $1,832,500 freestanding, from $216,400 at a gas station, a $40,000 to $90,000 fee and a 5.9% royalty.",
+  },
   '/restaurant-manager-quit-now-what': {
     title: "Your Restaurant Manager Quit Without Notice | What to Do Now",
     description:
@@ -321,6 +331,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     title: "Restaurant Payroll Funding Options | When Payday Is Short",
     description:
       "Restaurant payroll funding options when cash runs short before payday: how to bridge gaps fast, what lenders look for, and which options get money in your account in 24–48 hours.",
+  },
+  '/florida-tipped-minimum-wage': {
+    title: 'Florida Tipped Minimum Wage 2026: $11.98 an Hour',
+    description:
+      'The Florida tipped minimum wage is $11.98 an hour from Sept. 30, 2026 through Dec. 31, 2027 ($15.00 minus a $3.02 tip credit). Next change: Jan. 1, 2028.',
   },
   '/war-impact-restaurant-financing': {
     title: "Global Economic Uncertainty and Restaurant Financing | What Changed",
@@ -362,6 +377,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
+  '/7-brew-franchise-cost': {
+    title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
+    description:
+      '7 Brew franchise cost from the 2026 FDD: $940,500 to $2,283,500 for a first store, a $125,000 fee for the required 10-store deal, and a 4.5% to 7% royalty.',
+  },
   '/privacy-policy': {
     title: 'Privacy Policy | The Restaurant Owners Guide',
     description:
@@ -376,6 +396,36 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
+  },
+  '/california-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in California? 2026 ABC Fees',
+    description:
+      'California liquor license cost in 2026: $1,700 in ABC fees for a new Type 41 beer and wine license, $21,385 for a new Type 47, and what buying one adds.',
+  },
+  '/new-jersey-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in New Jersey? 2026 Costs',
+    description:
+      'New Jersey liquor license cost: town fees of $250 to $2,500 a year plus a $200 state fee, and why bar and restaurant licenses sell privately or at auction.',
+  },
+  '/pennsylvania-liquor-license-cost': {
+    title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
+    description:
+      'How much is a PA liquor license: PLCB fees of $700 to file plus $250 to $700 a year, and October 2026 auction prices of $30,000 to $350,000.',
+  },
+  '/new-york-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in New York? 2026 SLA Fees',
+    description:
+      'New York liquor license cost: $4,352 for a 2-year on-premises liquor license in NYC plus a $200 filing fee, $1,792 in most of the state, and beer and wine fees.',
+  },
+  '/michigan-tipped-minimum-wage': {
+    title: 'Michigan Tipped Minimum Wage 2026: $5.49, Then $6.30 in 2027',
+    description:
+      'Michigan\'s tipped minimum wage is $5.49 an hour in 2026 (40% of $13.73) and $6.30 from Jan. 1, 2027 (42% of $15.00). Rules, schedule and payroll math.',
+  },
+  '/chick-fil-a-franchise-cost': {
+    title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
+    description:
+      'Chick-fil-A franchise cost from the 2026 FDD: a $10,000 fee, a $317,521 to $3,463,155 total estimate, and the monthly fees and 50/50 profit split.',
   },
 };
 
@@ -418,6 +468,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-calculator',
     '/restaurant-occupancy-cost-calculator',
     '/restaurant-loan-calculator',
+    '/mcdonalds-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
     '/how-to-get-out-of-merchant-cash-advance',
@@ -436,19 +487,28 @@ export function getAllPaths(): string[] {
     '/behind-on-restaurant-vendor-payments',
     '/business-cash-advance',
     '/small-business-funding',
+    '/dunkin-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',
     '/restaurant-payroll-funding-options',
+    '/florida-tipped-minimum-wage',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
+    '/7-brew-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/california-liquor-license-cost',
+    '/new-jersey-liquor-license-cost',
+    '/pennsylvania-liquor-license-cost',
+    '/new-york-liquor-license-cost',
+    '/michigan-tipped-minimum-wage',
+    '/chick-fil-a-franchise-cost',
     '/privacy-policy',
     '/terms-and-conditions',
     ...pillarPaths,

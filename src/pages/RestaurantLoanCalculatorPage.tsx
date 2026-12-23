@@ -172,6 +172,12 @@ export function RestaurantLoanCalculatorPage() {
               math and then divides the payment by your monthly sales so you can see the cash-flow impact, not just the
               number.
             </p>
+            <p>
+              Sizing a franchise loan? Start with the franchisor&apos;s disclosure document. McDonald&apos;s 2026 FDD, for
+              example, puts a new traditional restaurant at $1,472,000 to $2,807,000, with $1,100,000 to $1,850,000 of
+              that in equipment, signs, seating and decor. The{' '}
+              <Link to="/mcdonalds-franchise-cost">McDonald&apos;s franchise cost</Link> breakdown lists each line.
+            </p>
             <h2>What payment-to-sales tells you</h2>
             <p>
               Restaurants carry food cost (often 28–35% of sales), labor (25–35%), and occupancy cost (frequently 8–12%)
@@ -199,6 +205,12 @@ export function RestaurantLoanCalculatorPage() {
               and the full <Link to="/restaurant-funding-options">restaurant funding options</Link> comparison, plus{' '}
               <Link to="/restaurant-term-loans">restaurant term loans</Link> and{' '}
               <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> for the lower-cost paths.
+            </p>
+            <p>
+              Franchise build-outs are a common reason to run this calculator. A freestanding Dunkin&apos;, for example, is
+              estimated at $532,400 to $1,832,500 in Dunkin&apos;s 2026 disclosure document, before real estate. The{' '}
+              <Link to="/dunkin-franchise-cost">Dunkin&apos; franchise cost</Link> breakdown shows the fee by market and the
+              weekly royalty.
             </p>
             <p className="occ-disclaim">
               This calculator provides estimates for educational purposes only and is not financial advice or a loan

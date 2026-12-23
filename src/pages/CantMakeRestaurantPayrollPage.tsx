@@ -62,6 +62,12 @@ export function CantMakeRestaurantPayrollPage() {
               revenue with them.
             </p>
             <p>
+              Tipped staff are part of this. In a tip-credit state the employer still owes the difference whenever tips
+              fall short of the full minimum wage; in Florida that means tips plus the $11.98 cash wage must reach $15.00
+              an hour. See the <Link to="/florida-tipped-minimum-wage">Florida tipped minimum wage</Link> guide for the
+              math.
+            </p>
+            <p>
               When forced to choose between obligations, payroll, payroll taxes, and essential utilities should be at
               the top of the list. Some vendors and lenders can be negotiated with; workers&apos; pay and tax
               obligations are much harder to “catch up” without damage.

@@ -142,6 +142,9 @@ const BadCreditRestaurantFundingPage = lazy(() =>
 const FloridaLiquorLicenseCostPage = lazy(() =>
   import('./pages/FloridaLiquorLicenseCostPage').then((m) => ({ default: m.FloridaLiquorLicenseCostPage }))
 );
+const McdonaldsFranchiseCostPage = lazy(() =>
+  import('./pages/McdonaldsFranchiseCostPage').then((m) => ({ default: m.McdonaldsFranchiseCostPage }))
+);
 const RestaurantInventoryFinancingFastPage = lazy(() =>
   import('./pages/RestaurantInventoryFinancingFastPage').then((m) => ({
     default: m.RestaurantInventoryFinancingFastPage,
@@ -149,6 +152,24 @@ const RestaurantInventoryFinancingFastPage = lazy(() =>
 );
 const TexasLiquorLicenseCostPage = lazy(() =>
   import('./pages/TexasLiquorLicenseCostPage').then((m) => ({ default: m.TexasLiquorLicenseCostPage }))
+);
+const CaliforniaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/CaliforniaLiquorLicenseCostPage').then((m) => ({ default: m.CaliforniaLiquorLicenseCostPage }))
+);
+const NewJerseyLiquorLicenseCostPage = lazy(() =>
+  import('./pages/NewJerseyLiquorLicenseCostPage').then((m) => ({ default: m.NewJerseyLiquorLicenseCostPage }))
+);
+const PennsylvaniaLiquorLicenseCostPage = lazy(() =>
+  import('./pages/PennsylvaniaLiquorLicenseCostPage').then((m) => ({ default: m.PennsylvaniaLiquorLicenseCostPage }))
+);
+const NewYorkLiquorLicenseCostPage = lazy(() =>
+  import('./pages/NewYorkLiquorLicenseCostPage').then((m) => ({ default: m.NewYorkLiquorLicenseCostPage }))
+);
+const MichiganTippedMinimumWagePage = lazy(() =>
+  import('./pages/MichiganTippedMinimumWagePage').then((m) => ({ default: m.MichiganTippedMinimumWagePage }))
+);
+const ChickFilAFranchiseCostPage = lazy(() =>
+  import('./pages/ChickFilAFranchiseCostPage').then((m) => ({ default: m.ChickFilAFranchiseCostPage }))
 );
 const BlogIndexPage = lazy(() => import('./pages/BlogIndexPage').then((m) => ({ default: m.BlogIndexPage })));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage').then((m) => ({ default: m.BlogPostPage })));
@@ -169,6 +190,9 @@ const BusinessCashAdvancePage = lazy(() =>
 );
 const SmallBusinessFundingPage = lazy(() =>
   import('./pages/SmallBusinessFundingPage').then((m) => ({ default: m.SmallBusinessFundingPage }))
+);
+const DunkinFranchiseCostPage = lazy(() =>
+  import('./pages/DunkinFranchiseCostPage').then((m) => ({ default: m.DunkinFranchiseCostPage }))
 );
 const RestaurantManagerQuitPage = lazy(() =>
   import('./pages/RestaurantManagerQuitPage').then((m) => ({ default: m.RestaurantManagerQuitPage }))
@@ -203,8 +227,14 @@ const RestaurantLaborScheduleMoneyDrainsPage = lazy(() =>
 const CostToOpenACoffeeShopPage = lazy(() =>
   import('./pages/CostToOpenACoffeeShopPage').then((m) => ({ default: m.CostToOpenACoffeeShopPage }))
 );
+const FloridaTippedMinimumWagePage = lazy(() =>
+  import('./pages/FloridaTippedMinimumWagePage').then((m) => ({ default: m.FloridaTippedMinimumWagePage }))
+);
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
+);
+const SevenBrewFranchiseCostPage = lazy(() =>
+  import('./pages/SevenBrewFranchiseCostPage').then((m) => ({ default: m.SevenBrewFranchiseCostPage }))
 );
 const RestaurantMenuEngineeringPage = lazy(() =>
   import('./pages/RestaurantMenuEngineeringPage').then((m) => ({ default: m.RestaurantMenuEngineeringPage }))
@@ -260,22 +290,32 @@ function App() {
             <Route path="/merchant-cash-advance-factor-rate" element={<MerchantCashAdvanceFactorRatePage />} />
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
             <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
+            <Route path="/california-liquor-license-cost" element={<CaliforniaLiquorLicenseCostPage />} />
+            <Route path="/new-jersey-liquor-license-cost" element={<NewJerseyLiquorLicenseCostPage />} />
+            <Route path="/pennsylvania-liquor-license-cost" element={<PennsylvaniaLiquorLicenseCostPage />} />
+            <Route path="/new-york-liquor-license-cost" element={<NewYorkLiquorLicenseCostPage />} />
+            <Route path="/michigan-tipped-minimum-wage" element={<MichiganTippedMinimumWagePage />} />
+            <Route path="/chick-fil-a-franchise-cost" element={<ChickFilAFranchiseCostPage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
             <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
+            <Route path="/mcdonalds-franchise-cost" element={<McdonaldsFranchiseCostPage />} />
             <Route path="/behind-on-restaurant-vendor-payments" element={<BehindOnVendorPaymentsPage />} />
             <Route path="/business-cash-advance" element={<BusinessCashAdvancePage />} />
             <Route path="/small-business-funding" element={<SmallBusinessFundingPage />} />
+            <Route path="/dunkin-franchise-cost" element={<DunkinFranchiseCostPage />} />
             <Route path="/restaurant-manager-quit-now-what" element={<RestaurantManagerQuitPage />} />
             <Route path="/restaurant-profitable-on-paper-no-cash" element={<RestaurantProfitableOnPaperNoCashPage />} />
             <Route path="/merchant-cash-advance-for-restaurants" element={<MerchantCashAdvanceForRestaurantsPage />} />
             <Route path="/restaurant-payroll-funding-options" element={<RestaurantPayrollFundingOptionsPage />} />
+            <Route path="/florida-tipped-minimum-wage" element={<FloridaTippedMinimumWagePage />} />
             <Route path="/war-impact-restaurant-financing" element={<WarImpactRestaurantFinancingPage />} />
             <Route path="/restaurant-first-year-cash-flow-surprises" element={<FirstYearCashFlowSurprisesPage />} />
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
             <Route path="/restaurant-labor-schedule-money-drains" element={<RestaurantLaborScheduleMoneyDrainsPage />} />
             <Route path="/restaurant-partner-money-problems" element={<RestaurantPartnerMoneyProblemsPage />} />
             <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
+            <Route path="/7-brew-franchise-cost" element={<SevenBrewFranchiseCostPage />} />
             <Route path="/restaurant-menu-engineering-cash-flow" element={<RestaurantMenuEngineeringPage />} />
             {PILLAR_ROUTE_PATHS.map((path) => (
               <Route key={path} path={path} element={<PillarPage />} />

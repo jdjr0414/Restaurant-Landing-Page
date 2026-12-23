@@ -105,6 +105,10 @@ export function SitemapPage() {
             <h2>Opening Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+              <li><Link to="/chick-fil-a-franchise-cost">How Much Does a Chick-fil-A Franchise Cost?</Link></li>
+              <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
+              <li><Link to="/7-brew-franchise-cost">How Much Does a 7 Brew Franchise Cost?</Link></li>
+              <li><Link to="/dunkin-franchise-cost">How Much Does a Dunkin&apos; Franchise Cost?</Link></li>
             </ul>
           </section>
 
@@ -127,6 +131,12 @@ export function SitemapPage() {
             <ul className="sitemap-list">
               <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
               <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
+              <li><Link to="/florida-tipped-minimum-wage">Florida Tipped Minimum Wage in 2026</Link></li>
+              <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California?</Link></li>
+              <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey?</Link></li>
+              <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
+              <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>
+              <li><Link to="/michigan-tipped-minimum-wage">Michigan Tipped Minimum Wage in 2026 and 2027</Link></li>
             </ul>
           </section>
 
