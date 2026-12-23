@@ -387,6 +387,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
   },
+  '/pennsylvania-liquor-license-cost': {
+    title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
+    description:
+      'How much is a PA liquor license: PLCB fees of $700 to file plus $250 to $700 a year, and October 2026 auction prices of $30,000 to $350,000.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -468,6 +473,7 @@ export function getAllPaths(): string[] {
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/pennsylvania-liquor-license-cost',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,

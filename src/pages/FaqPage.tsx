@@ -92,6 +92,7 @@ export function FaqPage() {
               <li><Link to="/restaurant-mca-calculator">MCA Holdback Calculator: See Your Burden & Savings</Link></li>
               <li><Link to="/restaurant-cash-flow-problems">Restaurant Cash Flow Problems: Why Restaurants Run Out of Cash</Link></li>
               <li><Link to="/restaurant-funding-options">Restaurant Funding Options: Compare All Your Choices</Link></li>
+              <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License? PLCB Fees and Auction Prices</Link></li>
             </ul>
           </section>
         </div>
