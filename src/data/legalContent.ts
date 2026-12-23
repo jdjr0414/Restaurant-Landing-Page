@@ -10,7 +10,7 @@ export type LegalBlock =
   | { type: 'p'; html: string }
   | { type: 'ul'; items: string[] };
 
-export const LEGAL_LAST_UPDATED = 'December 22, 2026';
+export const LEGAL_LAST_UPDATED = 'December 23, 2026';
 export const LEGAL_DATE_ISO = '2026-12-22';
 export const PRIVACY_PATH = '/privacy-policy';
 export const TERMS_PATH = '/terms-and-conditions';
@@ -113,7 +113,7 @@ export const PRIVACY_BLOCKS: LegalBlock[] = [
   },
   {
     "type": "p",
-    "html": "<strong>Telephone Numbers.</strong> Your telephone number, whether mobile or landline, is contact information that we may share, license, or sell to lenders and other third parties as described in Section 4. They may call you about financing and other products and services, as permitted by applicable law. Sharing your number does not transfer your text-message consent, and does not give anyone else permission to text you on the basis of your opt-in to Axiant Partners. This applies to telephone numbers you provide on or after December 22, 2026; numbers provided earlier remain subject to the Privacy Policy in effect when you provided them."
+    "html": "<strong>Telephone Numbers.</strong> Your telephone number, whether mobile or landline, is contact information that we may share, license, or sell to lenders and other third parties as described in Section 4. They may call you about financing and other products and services, as permitted by applicable law. Sharing your number does not transfer your text-message consent, and does not give anyone else permission to text you on the basis of your opt-in to Axiant Partners. This applies to telephone numbers you provide on or after December 23, 2026; numbers provided earlier remain subject to the Privacy Policy in effect when you provided them."
   },
   {
     "type": "h2",
@@ -286,7 +286,7 @@ export const TERMS_BLOCKS: LegalBlock[] = [
       "<strong>Commercial Use and Monetization:</strong> You acknowledge that we may use, license, sell, or otherwise monetize your information for commercial purposes, including but not limited to revenue generation through data licensing agreements, lead generation services, marketing partnerships, and other business arrangements.",
       "<strong>Multiple Third-Party Sharing:</strong> You understand and agree that your information may be shared with multiple third parties beyond the initial lending matches, including entities that may contact you regarding various financial products, services, and commercial offers.",
       "<strong>Marketing and Communications:</strong> You consent to receiving communications, including but not limited to phone calls, emails, and postal mail, from Axiant Partners, our lending partners, business affiliates, marketing partners, and other third parties with whom we share your information. Text messages are sent only by Axiant Partners and only if you separately opt in to SMS, as described in the SMS/Text Messaging Terms below; your SMS opt-in consent is never shared with or sold to third parties.",
-      "<strong>Telephone Numbers:</strong> The information we may share, license, or sell includes your telephone number, whether mobile or landline. Lenders and other third parties who receive it may call you about financing and other products and services, as permitted by applicable law. This applies to telephone numbers you provide on or after December 22, 2026; numbers provided earlier remain subject to the terms in effect when you provided them.",
+      "<strong>Telephone Numbers:</strong> The information we may share, license, or sell includes your telephone number, whether mobile or landline. Lenders and other third parties who receive it may call you about financing and other products and services, as permitted by applicable law. This applies to telephone numbers you provide on or after December 23, 2026; numbers provided earlier remain subject to the terms in effect when you provided them.",
       "<strong>No Limitation on Sharing:</strong> You acknowledge that we are not limited in the number of third parties with whom we may share your information, and that such sharing may occur for purposes beyond loan matching, including marketing, advertising, analytics, research, and commercial development.",
       "<strong>Irrevocable Consent:</strong> Your consent to information sharing as described herein is irrevocable and continues to apply even after you cease using our services, subject to applicable law.",
       "<strong>Privacy Policy Incorporation:</strong> You agree that our use, sharing, licensing, and potential sale of your information as described in our <a href=\"/privacy-policy\">Privacy Policy</a> is incorporated into these Terms and Conditions by reference."
