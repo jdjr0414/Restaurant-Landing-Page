@@ -387,6 +387,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Texas liquor license cost for 2026: $1,100 to $5,300 in TABC fees per 2-year term, plus the FB certificate, bonds and local fees, with a worked example.',
   },
+  '/michigan-tipped-minimum-wage': {
+    title: 'Michigan Tipped Minimum Wage 2026: $5.49, Then $6.30 in 2027',
+    description:
+      'Michigan\'s tipped minimum wage is $5.49 an hour in 2026 (40% of $13.73) and $6.30 from Jan. 1, 2027 (42% of $15.00). Rules, schedule and payroll math.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -468,6 +473,7 @@ export function getAllPaths(): string[] {
     '/restaurant-menu-engineering-cash-flow',
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
+    '/michigan-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,
