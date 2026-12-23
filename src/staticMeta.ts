@@ -382,6 +382,16 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       '7 Brew franchise cost from the 2026 FDD: $940,500 to $2,283,500 for a first store, a $125,000 fee for the required 10-store deal, and a 4.5% to 7% royalty.',
   },
+  '/privacy-policy': {
+    title: 'Privacy Policy | The Restaurant Owners Guide',
+    description:
+      'Privacy Policy for The Restaurant Owners Guide, operated by Axiant Partners: what we collect, how we use, share, license, and sell it, and SMS opt-in terms.',
+  },
+  '/terms-and-conditions': {
+    title: 'Terms and Conditions | The Restaurant Owners Guide',
+    description:
+      'Terms and Conditions for The Restaurant Owners Guide, operated by Axiant Partners, including information sharing, SMS terms, and governing law.',
+  },
   '/texas-liquor-license-cost': {
     title: 'How Much Is a Liquor License in Texas? 2026 TABC Fees',
     description:
@@ -499,6 +509,8 @@ export function getAllPaths(): string[] {
     '/new-york-liquor-license-cost',
     '/michigan-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
+    '/privacy-policy',
+    '/terms-and-conditions',
     ...pillarPaths,
     ...topicPaths,
     ...blogPaths,

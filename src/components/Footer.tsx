@@ -35,6 +35,8 @@ const MAIN_LINKS = [
   { label: 'FAQ', href: '/faq' },
   { label: 'Blog', href: '/blog' },
   { label: 'All Topics', href: '/sitemap' },
+  { label: 'Privacy Policy', href: '/privacy-policy' },
+  { label: 'Terms', href: '/terms-and-conditions' },
 ];
 
 export function Footer() {
