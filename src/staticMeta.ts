@@ -397,6 +397,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'New Jersey liquor license cost: town fees of $250 to $2,500 a year plus a $200 state fee, and why bar and restaurant licenses sell privately or at auction.',
   },
+  '/pennsylvania-liquor-license-cost': {
+    title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
+    description:
+      'How much is a PA liquor license: PLCB fees of $700 to file plus $250 to $700 a year, and October 2026 auction prices of $30,000 to $350,000.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -480,6 +485,7 @@ export function getAllPaths(): string[] {
     '/texas-liquor-license-cost',
     '/california-liquor-license-cost',
     '/new-jersey-liquor-license-cost',
+    '/pennsylvania-liquor-license-cost',
     '/chick-fil-a-franchise-cost',
     ...pillarPaths,
     ...topicPaths,
