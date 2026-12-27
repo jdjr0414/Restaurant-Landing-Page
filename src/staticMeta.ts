@@ -407,6 +407,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'New Jersey liquor license cost: town fees of $250 to $2,500 a year plus a $200 state fee, and why bar and restaurant licenses sell privately or at auction.',
   },
+  '/colorado-tipped-minimum-wage': {
+    title: 'Colorado Tipped Minimum Wage 2027: $12.69, Denver $16.82',
+    description:
+      'Colorado tipped minimum wage: $12.14 in 2026 and $12.69 from Jan. 1, 2027 ($3.02 tip credit). Denver, Edgewater and Boulder rates, tip rules and payroll math.',
+  },
   '/pennsylvania-liquor-license-cost': {
     title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
     description:
@@ -505,6 +510,7 @@ export function getAllPaths(): string[] {
     '/texas-liquor-license-cost',
     '/california-liquor-license-cost',
     '/new-jersey-liquor-license-cost',
+    '/colorado-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
     '/michigan-tipped-minimum-wage',
