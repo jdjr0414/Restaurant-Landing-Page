@@ -337,6 +337,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'The Florida tipped minimum wage is $11.98 an hour from Sept. 30, 2026 through Dec. 31, 2027 ($15.00 minus a $3.02 tip credit). Next change: Jan. 1, 2028.',
   },
+  '/restaurant-service-charge': {
+    title: 'Service Charge vs Tip: Restaurant Payroll and Tax Rules',
+    description:
+      'A service charge is a fee the restaurant sets and owns; a tip is voluntary and belongs to staff. IRS, DOL and state rules for payroll, tax and the tip credit.',
+  },
   '/war-impact-restaurant-financing': {
     title: "Global Economic Uncertainty and Restaurant Financing | What Changed",
     description:
@@ -493,6 +498,7 @@ export function getAllPaths(): string[] {
     '/merchant-cash-advance-for-restaurants',
     '/restaurant-payroll-funding-options',
     '/florida-tipped-minimum-wage',
+    '/restaurant-service-charge',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',

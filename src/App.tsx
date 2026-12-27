@@ -230,6 +230,9 @@ const CostToOpenACoffeeShopPage = lazy(() =>
 const FloridaTippedMinimumWagePage = lazy(() =>
   import('./pages/FloridaTippedMinimumWagePage').then((m) => ({ default: m.FloridaTippedMinimumWagePage }))
 );
+const RestaurantServiceChargePage = lazy(() =>
+  import('./pages/RestaurantServiceChargePage').then((m) => ({ default: m.RestaurantServiceChargePage }))
+);
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
 );
@@ -309,6 +312,7 @@ function App() {
             <Route path="/merchant-cash-advance-for-restaurants" element={<MerchantCashAdvanceForRestaurantsPage />} />
             <Route path="/restaurant-payroll-funding-options" element={<RestaurantPayrollFundingOptionsPage />} />
             <Route path="/florida-tipped-minimum-wage" element={<FloridaTippedMinimumWagePage />} />
+            <Route path="/restaurant-service-charge" element={<RestaurantServiceChargePage />} />
             <Route path="/war-impact-restaurant-financing" element={<WarImpactRestaurantFinancingPage />} />
             <Route path="/restaurant-first-year-cash-flow-surprises" element={<FirstYearCashFlowSurprisesPage />} />
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
