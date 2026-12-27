@@ -407,6 +407,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'California liquor license cost in 2026: $1,700 in ABC fees for a new Type 41 beer and wine license, $21,385 for a new Type 47, and what buying one adds.',
   },
+  '/california-tipped-minimum-wage': {
+    title: 'California Tipped Minimum Wage 2026: $16.90, Then $17.40',
+    description:
+      'California has no tipped minimum wage: servers get the full $16.90 an hour in 2026 and $17.40 from Jan. 1, 2027. City rates, fast food $20 and payroll math.',
+  },
   '/new-jersey-liquor-license-cost': {
     title: 'How Much Is a Liquor License in New Jersey? 2026 Costs',
     description:
@@ -510,6 +515,7 @@ export function getAllPaths(): string[] {
     '/florida-liquor-license-cost',
     '/texas-liquor-license-cost',
     '/california-liquor-license-cost',
+    '/california-tipped-minimum-wage',
     '/new-jersey-liquor-license-cost',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',

@@ -134,6 +134,7 @@ export function SitemapPage() {
               <li><Link to="/florida-tipped-minimum-wage">Florida Tipped Minimum Wage in 2026</Link></li>
               <li><Link to="/restaurant-service-charge">Service Charge vs. Tip: Rules for Restaurants</Link></li>
               <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California?</Link></li>
+              <li><Link to="/california-tipped-minimum-wage">California Tipped Minimum Wage in 2026 and 2027</Link></li>
               <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey?</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
               <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>

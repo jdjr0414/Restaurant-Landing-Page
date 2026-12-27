@@ -156,6 +156,9 @@ const TexasLiquorLicenseCostPage = lazy(() =>
 const CaliforniaLiquorLicenseCostPage = lazy(() =>
   import('./pages/CaliforniaLiquorLicenseCostPage').then((m) => ({ default: m.CaliforniaLiquorLicenseCostPage }))
 );
+const CaliforniaTippedMinimumWagePage = lazy(() =>
+  import('./pages/CaliforniaTippedMinimumWagePage').then((m) => ({ default: m.CaliforniaTippedMinimumWagePage }))
+);
 const NewJerseyLiquorLicenseCostPage = lazy(() =>
   import('./pages/NewJerseyLiquorLicenseCostPage').then((m) => ({ default: m.NewJerseyLiquorLicenseCostPage }))
 );
@@ -294,6 +297,7 @@ function App() {
             <Route path="/same-day-restaurant-funding" element={<SameDayRestaurantFundingPage />} />
             <Route path="/texas-liquor-license-cost" element={<TexasLiquorLicenseCostPage />} />
             <Route path="/california-liquor-license-cost" element={<CaliforniaLiquorLicenseCostPage />} />
+            <Route path="/california-tipped-minimum-wage" element={<CaliforniaTippedMinimumWagePage />} />
             <Route path="/new-jersey-liquor-license-cost" element={<NewJerseyLiquorLicenseCostPage />} />
             <Route path="/pennsylvania-liquor-license-cost" element={<PennsylvaniaLiquorLicenseCostPage />} />
             <Route path="/new-york-liquor-license-cost" element={<NewYorkLiquorLicenseCostPage />} />
