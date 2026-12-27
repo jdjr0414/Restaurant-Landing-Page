@@ -437,6 +437,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Michigan\'s tipped minimum wage is $5.49 an hour in 2026 (40% of $13.73) and $6.30 from Jan. 1, 2027 (42% of $15.00). Rules, schedule and payroll math.',
   },
+  '/ohio-tipped-minimum-wage': {
+    title: 'Ohio Tipped Minimum Wage 2027: $5.70 an Hour (From $5.50)',
+    description:
+      'Ohio tipped minimum wage is $5.50 an hour in 2026 and $5.70 from Jan. 1, 2027, half the new $11.40 minimum. Small-employer rule, tip credit and payroll math.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -526,6 +531,7 @@ export function getAllPaths(): string[] {
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
     '/michigan-tipped-minimum-wage',
+    '/ohio-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
     '/privacy-policy',
     '/terms-and-conditions',
