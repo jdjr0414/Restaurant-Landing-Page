@@ -207,6 +207,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant occupancy cost calculator: enter monthly sales, rent, and other occupancy costs to see your ratio and the most rent your sales can support.",
   },
+  '/food-cost-calculator': {
+    title: 'Food Cost Calculator: Food Cost Percentage and Plate Cost',
+    description:
+      'Free food cost calculator: find your food cost percentage from inventory, purchases and sales, then cost a plate and price it to a target. Formula and examples.',
+  },
   '/restaurant-loan-calculator': {
     title: "Restaurant Loan Calculator | Monthly Payment & Affordability",
     description:
@@ -467,6 +472,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-stacking',
     '/restaurant-mca-calculator',
     '/restaurant-occupancy-cost-calculator',
+    '/food-cost-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
