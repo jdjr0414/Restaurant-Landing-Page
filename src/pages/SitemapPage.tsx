@@ -118,6 +118,7 @@ export function SitemapPage() {
               <li><Link to="/dutch-bros-franchise-cost">How Much Does a Dutch Bros Franchise Cost?</Link></li>
               <li><Link to="/dunkin-franchise-cost">How Much Does a Dunkin&apos; Franchise Cost?</Link></li>
               <li><Link to="/taco-bell-franchise-cost">How Much Does a Taco Bell Franchise Cost?</Link></li>
+              <li><Link to="/chipotle-franchise-cost">How Much Does a Chipotle Franchise Cost?</Link></li>
               <li><Link to="/subway-franchise-cost">How Much Does a Subway Franchise Cost?</Link></li>
             </ul>
           </section>
