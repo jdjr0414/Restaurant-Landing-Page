@@ -392,6 +392,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Opening a bar costs about $50,000 to $1 million or more. Four cost guides compared by bar type, with line items, equipment, liquor license and working capital.',
   },
+  '/jersey-mikes-franchise-cost': {
+    title: "Jersey Mike's Franchise Cost 2026: $436,176 to $1.16M (FDD)",
+    description:
+      "Jersey Mike's franchise cost from the 2026 FDD: $436,176 to $1,162,228 to open, a $20,000 franchise fee, 6.5% royalty and $1,367,578 average unit volume.",
+  },
   '/7-brew-franchise-cost': {
     title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
     description:
@@ -529,6 +534,7 @@ export function getAllPaths(): string[] {
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
     '/cost-to-open-a-bar',
+    '/jersey-mikes-franchise-cost',
     '/7-brew-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
