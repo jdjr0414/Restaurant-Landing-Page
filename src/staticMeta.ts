@@ -232,6 +232,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
   },
+  '/wingstop-franchise-cost': {
+    title: "Wingstop Franchise Cost 2026: $310,400 to $1.05M (FDD)",
+    description:
+      "Wingstop franchise cost from the 2026 FDD: $310,400 to $1,048,500 to open, $50,000 in fees, a 6% royalty, a 5.5% ad fund and $2,007,626 average sales.",
+  },
   '/little-caesars-franchise-cost': {
     title: 'Little Caesars Franchise Cost: $376,500 to $1.77M to Open',
     description:
@@ -547,6 +552,7 @@ export function getAllPaths(): string[] {
     '/menu-price-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
+    '/wingstop-franchise-cost',
     '/little-caesars-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
