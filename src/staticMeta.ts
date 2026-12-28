@@ -407,6 +407,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
+  '/starbucks-franchise-cost': {
+    title: "Starbucks Franchise Cost: Why You Can't Buy One (2026)",
+    description:
+      "There is no Starbucks franchise to buy in the US. US stores are company-operated or licensed, per the 2026 10-K. What licensing means and your real options.",
+  },
   '/cost-to-open-a-bar': {
     title: 'How Much Does It Cost to Open a Bar? 2026 Cost Ranges',
     description:
@@ -557,6 +562,7 @@ export function getAllPaths(): string[] {
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
+    '/starbucks-franchise-cost',
     '/cost-to-open-a-bar',
     '/7-brew-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
