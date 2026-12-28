@@ -263,6 +263,9 @@ const RestaurantLaborScheduleMoneyDrainsPage = lazy(() =>
 const CostToOpenACoffeeShopPage = lazy(() =>
   import('./pages/CostToOpenACoffeeShopPage').then((m) => ({ default: m.CostToOpenACoffeeShopPage }))
 );
+const CoffeeShopProfitMarginPage = lazy(() =>
+  import('./pages/CoffeeShopProfitMarginPage').then((m) => ({ default: m.CoffeeShopProfitMarginPage }))
+);
 const StarbucksFranchiseCostPage = lazy(() =>
   import('./pages/StarbucksFranchiseCostPage').then((m) => ({ default: m.StarbucksFranchiseCostPage }))
 );
@@ -382,6 +385,7 @@ function App() {
             <Route path="/restaurant-labor-schedule-money-drains" element={<RestaurantLaborScheduleMoneyDrainsPage />} />
             <Route path="/restaurant-partner-money-problems" element={<RestaurantPartnerMoneyProblemsPage />} />
             <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
+            <Route path="/coffee-shop-profit-margin" element={<CoffeeShopProfitMarginPage />} />
             <Route path="/starbucks-franchise-cost" element={<StarbucksFranchiseCostPage />} />
             <Route path="/cost-to-open-a-bar" element={<CostToOpenABarPage />} />
             <Route path="/jersey-mikes-franchise-cost" element={<JerseyMikesFranchiseCostPage />} />
