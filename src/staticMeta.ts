@@ -492,6 +492,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'New York liquor license cost: $4,352 for a 2-year on-premises liquor license in NYC plus a $200 filing fee, $1,792 in most of the state, and beer and wine fees.',
   },
+  '/indiana-liquor-license-cost': {
+    title: 'How to Get a Liquor License in Indiana: 2026 Fees and Steps',
+    description:
+      'How to get a liquor license in Indiana: ATC steps, local board, quota rules and 2026 fees ($1,000 beer, wine and liquor; $750 beer and wine; $500 beer only).',
+  },
   '/liquor-license-cost': {
     title: 'How Much Is a Liquor License? 2026 Costs by State',
     description:
@@ -612,6 +617,7 @@ export function getAllPaths(): string[] {
     '/colorado-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
+    '/indiana-liquor-license-cost',
     '/liquor-license-cost',
     '/michigan-tipped-minimum-wage',
     '/ohio-tipped-minimum-wage',
