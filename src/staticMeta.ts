@@ -437,6 +437,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'How to write a restaurant business plan: the SBA\'s sections, what to put in each, the numbers lenders check, a break-even example and a free template.',
   },
+  '/how-to-open-a-restaurant': {
+    title: "How to Open a Restaurant: 12 Steps and Permits (2026)",
+    description:
+      "How to open a restaurant in 12 steps: concept, business plan, funding, zoning, EIN, licenses and permits, insurance, build-out, hiring and a soft opening.",
+  },
   '/7-brew-franchise-cost': {
     title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
     description:
@@ -598,6 +603,7 @@ export function getAllPaths(): string[] {
     '/cost-to-open-a-bar',
     '/jersey-mikes-franchise-cost',
     '/restaurant-business-plan',
+    '/how-to-open-a-restaurant',
     '/7-brew-franchise-cost',
     '/dutch-bros-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
