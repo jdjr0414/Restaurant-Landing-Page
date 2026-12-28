@@ -18,6 +18,9 @@ const OccupancyCostCalculatorPage = lazy(() =>
 const FoodCostCalculatorPage = lazy(() =>
   import('./pages/FoodCostCalculatorPage').then((m) => ({ default: m.FoodCostCalculatorPage }))
 );
+const MenuPriceCalculatorPage = lazy(() =>
+  import('./pages/MenuPriceCalculatorPage').then((m) => ({ default: m.MenuPriceCalculatorPage }))
+);
 const RestaurantLoanCalculatorPage = lazy(() =>
   import('./pages/RestaurantLoanCalculatorPage').then((m) => ({ default: m.RestaurantLoanCalculatorPage }))
 );
@@ -291,6 +294,7 @@ function App() {
             <Route path="/restaurant-mca-calculator" element={<McaCalculatorPage />} />
             <Route path="/restaurant-occupancy-cost-calculator" element={<OccupancyCostCalculatorPage />} />
             <Route path="/food-cost-calculator" element={<FoodCostCalculatorPage />} />
+            <Route path="/menu-price-calculator" element={<MenuPriceCalculatorPage />} />
             <Route path="/restaurant-loan-calculator" element={<RestaurantLoanCalculatorPage />} />
             <Route path="/restaurant-mca-confession-of-judgment" element={<RestaurantMcaCoJStatePage />} />
             <Route path="/faq" element={<FaqPage />} />
