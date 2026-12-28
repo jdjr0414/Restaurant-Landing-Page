@@ -222,6 +222,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Free menu price calculator: enter plate cost and target food cost to get a menu price, markup factor and rounded price. Formulas, markup table and examples.',
   },
+  '/recipe-cost-calculator': {
+    title: 'Recipe Cost Calculator: Cost per Portion With Yield',
+    description:
+      'Free recipe cost calculator: add ingredients with yield and trim loss to get total recipe cost, cost per portion and food cost %. Formulas and worked examples.',
+  },
   '/restaurant-loan-calculator': {
     title: "Restaurant Loan Calculator | Monthly Payment & Affordability",
     description:
@@ -560,6 +565,7 @@ export function getAllPaths(): string[] {
     '/restaurant-occupancy-cost-calculator',
     '/food-cost-calculator',
     '/menu-price-calculator',
+    '/recipe-cost-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
     '/wingstop-franchise-cost',
