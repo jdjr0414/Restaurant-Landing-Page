@@ -105,6 +105,7 @@ export function SitemapPage() {
             <h2>Opening Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+              <li><Link to="/coffee-shop-profit-margin">How Much Do Coffee Shop Owners Make? Profit Margins and Pay</Link></li>
               <li><Link to="/starbucks-franchise-cost">How Much Does a Starbucks Franchise Cost?</Link></li>
               <li><Link to="/cost-to-open-a-bar">How Much Does It Cost to Open a Bar?</Link></li>
               <li><Link to="/jersey-mikes-franchise-cost">How Much Does a Jersey Mike&apos;s Franchise Cost?</Link></li>
