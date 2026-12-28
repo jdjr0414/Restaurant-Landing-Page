@@ -212,6 +212,9 @@ const SmallBusinessFundingPage = lazy(() =>
 const DunkinFranchiseCostPage = lazy(() =>
   import('./pages/DunkinFranchiseCostPage').then((m) => ({ default: m.DunkinFranchiseCostPage }))
 );
+const SubwayFranchiseCostPage = lazy(() =>
+  import('./pages/SubwayFranchiseCostPage').then((m) => ({ default: m.SubwayFranchiseCostPage }))
+);
 const RestaurantManagerQuitPage = lazy(() =>
   import('./pages/RestaurantManagerQuitPage').then((m) => ({ default: m.RestaurantManagerQuitPage }))
 );
@@ -334,6 +337,7 @@ function App() {
             <Route path="/business-cash-advance" element={<BusinessCashAdvancePage />} />
             <Route path="/small-business-funding" element={<SmallBusinessFundingPage />} />
             <Route path="/dunkin-franchise-cost" element={<DunkinFranchiseCostPage />} />
+            <Route path="/subway-franchise-cost" element={<SubwayFranchiseCostPage />} />
             <Route path="/restaurant-manager-quit-now-what" element={<RestaurantManagerQuitPage />} />
             <Route path="/restaurant-profitable-on-paper-no-cash" element={<RestaurantProfitableOnPaperNoCashPage />} />
             <Route path="/merchant-cash-advance-for-restaurants" element={<MerchantCashAdvanceForRestaurantsPage />} />
