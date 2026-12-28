@@ -482,6 +482,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Colorado tipped minimum wage: $12.14 in 2026 and $12.69 from Jan. 1, 2027 ($3.02 tip credit). Denver, Edgewater and Boulder rates, tip rules and payroll math.',
   },
+  '/arizona-tipped-minimum-wage': {
+    title: 'Arizona Tipped Minimum Wage 2027: $12.65 an Hour (From $12.15)',
+    description:
+      'Arizona tipped minimum wage is $12.15 in 2026 and $12.65 from Jan. 1, 2027 ($15.65 minus a $3.00 tip credit). Flagstaff has no tip credit. Payroll math.',
+  },
   '/pennsylvania-liquor-license-cost': {
     title: 'How Much Is a PA Liquor License? 2026 PLCB Fees and Prices',
     description:
@@ -610,6 +615,7 @@ export function getAllPaths(): string[] {
     '/california-tipped-minimum-wage',
     '/new-jersey-liquor-license-cost',
     '/colorado-tipped-minimum-wage',
+    '/arizona-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
     '/liquor-license-cost',
