@@ -317,6 +317,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Dunkin' franchise cost from the 2026 FDD: $532,400 to $1,832,500 freestanding, from $216,400 at a gas station, a $40,000 to $90,000 fee and a 5.9% royalty.",
   },
+  '/subway-franchise-cost': {
+    title: 'Subway Franchise Cost: $199,135 to $536,745 to Open',
+    description:
+      'Subway franchise cost from Subway\'s franchise site: $199,135 to $536,745 per unit, a $15,000 fee, 8% royalty, 4.5% advertising and a $100,000 liquid minimum.',
+  },
   '/restaurant-manager-quit-now-what': {
     title: "Your Restaurant Manager Quit Without Notice | What to Do Now",
     description:
@@ -519,6 +524,7 @@ export function getAllPaths(): string[] {
     '/business-cash-advance',
     '/small-business-funding',
     '/dunkin-franchise-cost',
+    '/subway-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',
