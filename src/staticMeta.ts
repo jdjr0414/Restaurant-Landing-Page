@@ -427,6 +427,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       '7 Brew franchise cost from the 2026 FDD: $940,500 to $2,283,500 for a first store, a $125,000 fee for the required 10-store deal, and a 4.5% to 7% royalty.',
   },
+  '/dutch-bros-franchise-cost': {
+    title: "Dutch Bros Franchise Cost: Can You Still Buy One? (2026)",
+    description:
+      "Dutch Bros no longer sells franchises, so there is no franchise cost to quote. What the company says, how many shops are franchised, and your real options.",
+  },
   '/privacy-policy': {
     title: 'Privacy Policy | The Restaurant Owners Guide',
     description:
@@ -571,6 +576,7 @@ export function getAllPaths(): string[] {
     '/cost-to-open-a-bar',
     '/restaurant-business-plan',
     '/7-brew-franchise-cost',
+    '/dutch-bros-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
