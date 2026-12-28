@@ -109,6 +109,7 @@ export function SitemapPage() {
               <li><Link to="/cost-to-open-a-bar">How Much Does It Cost to Open a Bar?</Link></li>
               <li><Link to="/jersey-mikes-franchise-cost">How Much Does a Jersey Mike&apos;s Franchise Cost?</Link></li>
               <li><Link to="/restaurant-business-plan">How to Write a Restaurant Business Plan</Link></li>
+              <li><Link to="/how-to-open-a-restaurant">How to Open a Restaurant: 12 Steps to Opening Day</Link></li>
               <li><Link to="/chick-fil-a-franchise-cost">How Much Does a Chick-fil-A Franchise Cost?</Link></li>
               <li><Link to="/raising-canes-franchise">Can You Buy a Raising Cane&apos;s Franchise?</Link></li>
               <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
