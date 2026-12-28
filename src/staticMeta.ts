@@ -212,6 +212,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Free food cost calculator: find your food cost percentage from inventory, purchases and sales, then cost a plate and price it to a target. Formula and examples.',
   },
+  '/menu-price-calculator': {
+    title: 'Menu Price Calculator: How to Price a Menu Item',
+    description:
+      'Free menu price calculator: enter plate cost and target food cost to get a menu price, markup factor and rounded price. Formulas, markup table and examples.',
+  },
   '/restaurant-loan-calculator': {
     title: "Restaurant Loan Calculator | Monthly Payment & Affordability",
     description:
@@ -498,6 +503,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-calculator',
     '/restaurant-occupancy-cost-calculator',
     '/food-cost-calculator',
+    '/menu-price-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
