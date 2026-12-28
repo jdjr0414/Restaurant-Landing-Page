@@ -222,6 +222,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
   },
+  '/little-caesars-franchise-cost': {
+    title: 'Little Caesars Franchise Cost: $376,500 to $1.77M to Open',
+    description:
+      'Little Caesars franchise cost from its franchise site: $376,500 to $1,769,200, a $20,000 fee waived for eligible veterans, a 6% royalty and a 5% marketing fee.',
+  },
   '/restaurant-mca-confession-of-judgment': {
     title: "Confession of Judgment in MCAs: What It Means by State",
     description:
@@ -500,6 +505,7 @@ export function getAllPaths(): string[] {
     '/food-cost-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
+    '/little-caesars-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
     '/how-to-get-out-of-merchant-cash-advance',
