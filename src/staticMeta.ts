@@ -342,6 +342,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Taco Bell franchise cost from the 2026 FDD: $1,859,750 to $4,312,200 freestanding, $934,750 to $1,817,200 in-line, a $45,000 fee and $5M net worth.",
   },
+  '/chipotle-franchise-cost': {
+    title: "Chipotle Franchise Cost: Why You Can't Buy One (2026)",
+    description:
+      "There is no Chipotle franchise to buy. Chipotle owns and operates all its US and Canada restaurants, per its 2025 10-K. Store counts and your real options.",
+  },
   '/subway-franchise-cost': {
     title: 'Subway Franchise Cost: $199,135 to $536,745 to Open',
     description:
@@ -584,6 +589,7 @@ export function getAllPaths(): string[] {
     '/small-business-funding',
     '/dunkin-franchise-cost',
     '/taco-bell-franchise-cost',
+    '/chipotle-franchise-cost',
     '/subway-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
