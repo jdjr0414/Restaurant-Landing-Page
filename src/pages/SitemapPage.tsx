@@ -151,6 +151,7 @@ export function SitemapPage() {
               <li><Link to="/prime-cost">What Is Prime Cost? Restaurant Prime Cost Formula and Calculator</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
               <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>
+              <li><Link to="/indiana-liquor-license-cost">How to Get a Liquor License in Indiana and What It Costs</Link></li>
               <li><Link to="/food-cost-calculator">Food Cost Calculator: Food Cost Percentage and Plate Cost</Link></li>
               <li><Link to="/menu-price-calculator">Menu Price Calculator: How to Price a Menu Item</Link></li>
               <li><Link to="/michigan-tipped-minimum-wage">Michigan Tipped Minimum Wage in 2026 and 2027</Link></li>
