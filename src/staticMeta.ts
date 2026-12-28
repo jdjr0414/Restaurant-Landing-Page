@@ -472,6 +472,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'California has no tipped minimum wage: servers get the full $16.90 an hour in 2026 and $17.40 from Jan. 1, 2027. City rates, fast food $20 and payroll math.',
   },
+  '/new-york-tipped-minimum-wage': {
+    title: 'Tipped Minimum Wage New York 2027: $11.35 NYC, $10.70 Upstate',
+    description:
+      'New York tipped minimum wage: $11.35 an hour in NYC, Long Island and Westchester, $10.70 upstate, unchanged on Jan. 1, 2027. Tip credit limits and payroll math.',
+  },
   '/new-jersey-liquor-license-cost': {
     title: 'How Much Is a Liquor License in New Jersey? 2026 Costs',
     description:
@@ -608,6 +613,7 @@ export function getAllPaths(): string[] {
     '/texas-liquor-license-cost',
     '/california-liquor-license-cost',
     '/california-tipped-minimum-wage',
+    '/new-york-tipped-minimum-wage',
     '/new-jersey-liquor-license-cost',
     '/colorado-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
