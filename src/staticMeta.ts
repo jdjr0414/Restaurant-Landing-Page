@@ -377,6 +377,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'A service charge is a fee the restaurant sets and owns; a tip is voluntary and belongs to staff. IRS, DOL and state rules for payroll, tax and the tip credit.',
   },
+  '/tip-pooling-calculator': {
+    title: 'Tip Pooling Calculator: Split Tips by Hours or Points',
+    description:
+      'Free tip pooling calculator: split pooled tips by hours, points or both, plus the federal tip pool rules on managers, tip credits, payout timing and card fees.',
+  },
   '/war-impact-restaurant-financing': {
     title: "Global Economic Uncertainty and Restaurant Financing | What Changed",
     description:
@@ -591,6 +596,7 @@ export function getAllPaths(): string[] {
     '/restaurant-payroll-funding-options',
     '/florida-tipped-minimum-wage',
     '/restaurant-service-charge',
+    '/tip-pooling-calculator',
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',

@@ -281,6 +281,9 @@ const FloridaTippedMinimumWagePage = lazy(() =>
 const RestaurantServiceChargePage = lazy(() =>
   import('./pages/RestaurantServiceChargePage').then((m) => ({ default: m.RestaurantServiceChargePage }))
 );
+const TipPoolingCalculatorPage = lazy(() =>
+  import('./pages/TipPoolingCalculatorPage').then((m) => ({ default: m.TipPoolingCalculatorPage }))
+);
 const RestaurantPartnerMoneyProblemsPage = lazy(() =>
   import('./pages/RestaurantPartnerMoneyProblemsPage').then((m) => ({ default: m.RestaurantPartnerMoneyProblemsPage }))
 );
@@ -376,6 +379,7 @@ function App() {
             <Route path="/restaurant-payroll-funding-options" element={<RestaurantPayrollFundingOptionsPage />} />
             <Route path="/florida-tipped-minimum-wage" element={<FloridaTippedMinimumWagePage />} />
             <Route path="/restaurant-service-charge" element={<RestaurantServiceChargePage />} />
+            <Route path="/tip-pooling-calculator" element={<TipPoolingCalculatorPage />} />
             <Route path="/war-impact-restaurant-financing" element={<WarImpactRestaurantFinancingPage />} />
             <Route path="/restaurant-first-year-cash-flow-surprises" element={<FirstYearCashFlowSurprisesPage />} />
             <Route path="/maxed-out-credit-cards-restaurant" element={<MaxedOutCreditCardsRestaurantPage />} />
