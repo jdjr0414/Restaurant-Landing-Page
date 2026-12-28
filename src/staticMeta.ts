@@ -457,6 +457,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Chick-fil-A franchise cost from the 2026 FDD: a $10,000 fee, a $317,521 to $3,463,155 total estimate, and the monthly fees and 50/50 profit split.',
   },
+  '/raising-canes-franchise': {
+    title: "Raising Cane's Franchise: Can You Buy One in 2026?",
+    description:
+      "Raising Cane's does not sell franchises, so there is no franchise fee or cost to quote. What we verified, how to check a brand, and chicken franchises to buy.",
+  },
 };
 
 export function getAllPaths(): string[] {
@@ -545,6 +550,7 @@ export function getAllPaths(): string[] {
     '/michigan-tipped-minimum-wage',
     '/ohio-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
+    '/raising-canes-franchise',
     '/privacy-policy',
     '/terms-and-conditions',
     ...pillarPaths,
