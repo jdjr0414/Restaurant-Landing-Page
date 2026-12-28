@@ -392,6 +392,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Opening a bar costs about $50,000 to $1 million or more. Four cost guides compared by bar type, with line items, equipment, liquor license and working capital.',
   },
+  '/restaurant-business-plan': {
+    title: 'Restaurant Business Plan: Sections, Template and Numbers',
+    description:
+      'How to write a restaurant business plan: the SBA\'s sections, what to put in each, the numbers lenders check, a break-even example and a free template.',
+  },
   '/7-brew-franchise-cost': {
     title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
     description:
@@ -529,6 +534,7 @@ export function getAllPaths(): string[] {
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
     '/cost-to-open-a-bar',
+    '/restaurant-business-plan',
     '/7-brew-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
