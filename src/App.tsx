@@ -183,6 +183,9 @@ const ColoradoTippedMinimumWagePage = lazy(() =>
 const PennsylvaniaLiquorLicenseCostPage = lazy(() =>
   import('./pages/PennsylvaniaLiquorLicenseCostPage').then((m) => ({ default: m.PennsylvaniaLiquorLicenseCostPage }))
 );
+const MichiganLiquorLicenseCostPage = lazy(() =>
+  import('./pages/MichiganLiquorLicenseCostPage').then((m) => ({ default: m.MichiganLiquorLicenseCostPage }))
+);
 const NewYorkLiquorLicenseCostPage = lazy(() =>
   import('./pages/NewYorkLiquorLicenseCostPage').then((m) => ({ default: m.NewYorkLiquorLicenseCostPage }))
 );
@@ -352,6 +355,7 @@ function App() {
             <Route path="/new-jersey-liquor-license-cost" element={<NewJerseyLiquorLicenseCostPage />} />
             <Route path="/colorado-tipped-minimum-wage" element={<ColoradoTippedMinimumWagePage />} />
             <Route path="/pennsylvania-liquor-license-cost" element={<PennsylvaniaLiquorLicenseCostPage />} />
+            <Route path="/michigan-liquor-license-cost" element={<MichiganLiquorLicenseCostPage />} />
             <Route path="/new-york-liquor-license-cost" element={<NewYorkLiquorLicenseCostPage />} />
             <Route path="/liquor-license-cost" element={<LiquorLicenseCostPage />} />
             <Route path="/michigan-tipped-minimum-wage" element={<MichiganTippedMinimumWagePage />} />
