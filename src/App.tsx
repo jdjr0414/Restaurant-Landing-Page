@@ -269,6 +269,9 @@ const StarbucksFranchiseCostPage = lazy(() =>
 const CostToOpenABarPage = lazy(() =>
   import('./pages/CostToOpenABarPage').then((m) => ({ default: m.CostToOpenABarPage }))
 );
+const JerseyMikesFranchiseCostPage = lazy(() =>
+  import('./pages/JerseyMikesFranchiseCostPage').then((m) => ({ default: m.JerseyMikesFranchiseCostPage }))
+);
 const RestaurantBusinessPlanPage = lazy(() =>
   import('./pages/RestaurantBusinessPlanPage').then((m) => ({ default: m.RestaurantBusinessPlanPage }))
 );
@@ -381,6 +384,7 @@ function App() {
             <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
             <Route path="/starbucks-franchise-cost" element={<StarbucksFranchiseCostPage />} />
             <Route path="/cost-to-open-a-bar" element={<CostToOpenABarPage />} />
+            <Route path="/jersey-mikes-franchise-cost" element={<JerseyMikesFranchiseCostPage />} />
             <Route path="/restaurant-business-plan" element={<RestaurantBusinessPlanPage />} />
             <Route path="/7-brew-franchise-cost" element={<SevenBrewFranchiseCostPage />} />
             <Route path="/dutch-bros-franchise-cost" element={<DutchBrosFranchiseCostPage />} />
