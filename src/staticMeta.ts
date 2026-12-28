@@ -460,7 +460,7 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
   '/raising-canes-franchise': {
     title: "Raising Cane's Franchise: Can You Buy One in 2026?",
     description:
-      "Raising Cane's does not sell franchises, so there is no franchise fee or cost to quote. What we verified, how to check a brand, and chicken franchises to buy.",
+      "Raising Cane's is not offering new franchises, so there is no franchise fee to quote. What we verified, how to check a brand, and chicken franchises to buy.",
   },
 };
 
