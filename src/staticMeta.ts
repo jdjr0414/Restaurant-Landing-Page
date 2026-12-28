@@ -202,6 +202,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant MCA calculator. Enter your daily or weekly deductions and card revenue to instantly see your holdback rate, monthly MCA cost, and how much restructuring could save you.",
   },
+  '/prime-cost': {
+    title: 'What Is Prime Cost? Restaurant Prime Cost Formula and Calculator',
+    description:
+      'Prime cost is cost of goods sold plus total labor. See the restaurant prime cost formula, a free calculator, what to include and the 55% to 65% typical range.',
+  },
   '/restaurant-occupancy-cost-calculator': {
     title: "Restaurant Occupancy Cost Ratio Calculator | What % Is Rent?",
     description:
@@ -212,6 +217,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Free food cost calculator: find your food cost percentage from inventory, purchases and sales, then cost a plate and price it to a target. Formula and examples.',
   },
+  '/menu-price-calculator': {
+    title: 'Menu Price Calculator: How to Price a Menu Item',
+    description:
+      'Free menu price calculator: enter plate cost and target food cost to get a menu price, markup factor and rounded price. Formulas, markup table and examples.',
+  },
   '/restaurant-loan-calculator': {
     title: "Restaurant Loan Calculator | Monthly Payment & Affordability",
     description:
@@ -221,6 +231,16 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     title: "McDonald's Franchise Cost 2026: $1.47M to $2.81M (FDD)",
     description:
       "McDonald's franchise cost from the 2026 FDD: $1,472,000 to $2,807,000 for a traditional restaurant, a $45,000 fee, 5% royalty, rent and 4% advertising.",
+  },
+  '/wingstop-franchise-cost': {
+    title: "Wingstop Franchise Cost 2026: $310,400 to $1.05M (FDD)",
+    description:
+      "Wingstop franchise cost from the 2026 FDD: $310,400 to $1,048,500 to open, $50,000 in fees, a 6% royalty, a 5.5% ad fund and $2,007,626 average sales.",
+  },
+  '/little-caesars-franchise-cost': {
+    title: 'Little Caesars Franchise Cost: $376,500 to $1.77M to Open',
+    description:
+      'Little Caesars franchise cost from its franchise site: $376,500 to $1,769,200, a $20,000 fee waived for eligible veterans, a 6% royalty and a 5% marketing fee.',
   },
   '/restaurant-mca-confession-of-judgment': {
     title: "Confession of Judgment in MCAs: What It Means by State",
@@ -317,6 +337,16 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Dunkin' franchise cost from the 2026 FDD: $532,400 to $1,832,500 freestanding, from $216,400 at a gas station, a $40,000 to $90,000 fee and a 5.9% royalty.",
   },
+  '/taco-bell-franchise-cost': {
+    title: "Taco Bell Franchise Cost 2026: $1.86M to $4.31M (FDD)",
+    description:
+      "Taco Bell franchise cost from the 2026 FDD: $1,859,750 to $4,312,200 freestanding, $934,750 to $1,817,200 in-line, a $45,000 fee and $5M net worth.",
+  },
+  '/subway-franchise-cost': {
+    title: 'Subway Franchise Cost: $199,135 to $536,745 to Open',
+    description:
+      'Subway franchise cost from Subway\'s franchise site: $199,135 to $536,745 per unit, a $15,000 fee, 8% royalty, 4.5% advertising and a $100,000 liquid minimum.',
+  },
   '/restaurant-manager-quit-now-what': {
     title: "Your Restaurant Manager Quit Without Notice | What to Do Now",
     description:
@@ -387,6 +417,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Coffee shop startup costs for 2026: $25,000 to $150,000 for a kiosk, $80,000 to $250,000 for a drive-thru, and $80,000 to $350,000 for a small cafe.',
   },
+  '/starbucks-franchise-cost': {
+    title: "Starbucks Franchise Cost: Why You Can't Buy One (2026)",
+    description:
+      "There is no Starbucks franchise to buy in the US. US stores are company-operated or licensed, per the 2026 10-K. What licensing means and your real options.",
+  },
   '/cost-to-open-a-bar': {
     title: 'How Much Does It Cost to Open a Bar? 2026 Cost Ranges',
     description:
@@ -397,10 +432,20 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Jersey Mike's franchise cost from the 2026 FDD: $436,176 to $1,162,228 to open, a $20,000 franchise fee, 6.5% royalty and $1,367,578 average unit volume.",
   },
+  '/restaurant-business-plan': {
+    title: 'Restaurant Business Plan: Sections, Template and Numbers',
+    description:
+      'How to write a restaurant business plan: the SBA\'s sections, what to put in each, the numbers lenders check, a break-even example and a free template.',
+  },
   '/7-brew-franchise-cost': {
     title: '7 Brew Franchise Cost 2026: $940,500 to $2.28M (FDD)',
     description:
       '7 Brew franchise cost from the 2026 FDD: $940,500 to $2,283,500 for a first store, a $125,000 fee for the required 10-store deal, and a 4.5% to 7% royalty.',
+  },
+  '/dutch-bros-franchise-cost': {
+    title: "Dutch Bros Franchise Cost: Can You Still Buy One? (2026)",
+    description:
+      "Dutch Bros no longer sells franchises, so there is no franchise cost to quote. What the company says, how many shops are franchised, and your real options.",
   },
   '/privacy-policy': {
     title: 'Privacy Policy | The Restaurant Owners Guide',
@@ -447,6 +492,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'New York liquor license cost: $4,352 for a 2-year on-premises liquor license in NYC plus a $200 filing fee, $1,792 in most of the state, and beer and wine fees.',
   },
+  '/liquor-license-cost': {
+    title: 'How Much Is a Liquor License? 2026 Costs by State',
+    description:
+      'How much is a liquor license? State fees from each alcohol agency for CA, FL, NJ, NY, PA and TX, why quota licenses cost six figures, and beer and wine costs.',
+  },
   '/michigan-tipped-minimum-wage': {
     title: 'Michigan Tipped Minimum Wage 2026: $5.49, Then $6.30 in 2027',
     description:
@@ -461,6 +511,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
       'Chick-fil-A franchise cost from the 2026 FDD: a $10,000 fee, a $317,521 to $3,463,155 total estimate, and the monthly fees and 50/50 profit split.',
+  },
+  '/raising-canes-franchise': {
+    title: "Raising Cane's Franchise: Can You Buy One in 2026?",
+    description:
+      "Raising Cane's is not offering new franchises, so there is no franchise fee to quote. What we verified, how to check a brand, and chicken franchises to buy.",
   },
 };
 
@@ -501,10 +556,14 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-payments-too-high',
     '/restaurant-mca-stacking',
     '/restaurant-mca-calculator',
+    '/prime-cost',
     '/restaurant-occupancy-cost-calculator',
     '/food-cost-calculator',
+    '/menu-price-calculator',
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
+    '/wingstop-franchise-cost',
+    '/little-caesars-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',
     '/how-to-get-out-of-merchant-cash-advance',
@@ -524,6 +583,8 @@ export function getAllPaths(): string[] {
     '/business-cash-advance',
     '/small-business-funding',
     '/dunkin-franchise-cost',
+    '/taco-bell-franchise-cost',
+    '/subway-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',
@@ -533,9 +594,12 @@ export function getAllPaths(): string[] {
     '/war-impact-restaurant-financing',
     '/restaurant-first-year-cash-flow-surprises',
     '/cost-to-open-a-coffee-shop',
+    '/starbucks-franchise-cost',
     '/cost-to-open-a-bar',
     '/jersey-mikes-franchise-cost',
+    '/restaurant-business-plan',
     '/7-brew-franchise-cost',
+    '/dutch-bros-franchise-cost',
     '/maxed-out-credit-cards-restaurant',
     '/restaurant-labor-schedule-money-drains',
     '/restaurant-partner-money-problems',
@@ -548,9 +612,11 @@ export function getAllPaths(): string[] {
     '/colorado-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
     '/new-york-liquor-license-cost',
+    '/liquor-license-cost',
     '/michigan-tipped-minimum-wage',
     '/ohio-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
+    '/raising-canes-franchise',
     '/privacy-policy',
     '/terms-and-conditions',
     ...pillarPaths,

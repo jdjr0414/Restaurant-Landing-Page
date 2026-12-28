@@ -105,12 +105,20 @@ export function SitemapPage() {
             <h2>Opening Cost Guides</h2>
             <ul className="sitemap-list">
               <li><Link to="/cost-to-open-a-coffee-shop">How Much Does It Cost to Open a Coffee Shop?</Link></li>
+              <li><Link to="/starbucks-franchise-cost">How Much Does a Starbucks Franchise Cost?</Link></li>
               <li><Link to="/cost-to-open-a-bar">How Much Does It Cost to Open a Bar?</Link></li>
               <li><Link to="/jersey-mikes-franchise-cost">How Much Does a Jersey Mike&apos;s Franchise Cost?</Link></li>
+              <li><Link to="/restaurant-business-plan">How to Write a Restaurant Business Plan</Link></li>
               <li><Link to="/chick-fil-a-franchise-cost">How Much Does a Chick-fil-A Franchise Cost?</Link></li>
+              <li><Link to="/raising-canes-franchise">Can You Buy a Raising Cane&apos;s Franchise?</Link></li>
               <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
+              <li><Link to="/wingstop-franchise-cost">How Much Does a Wingstop Franchise Cost?</Link></li>
+              <li><Link to="/little-caesars-franchise-cost">How Much Does a Little Caesars Franchise Cost?</Link></li>
               <li><Link to="/7-brew-franchise-cost">How Much Does a 7 Brew Franchise Cost?</Link></li>
+              <li><Link to="/dutch-bros-franchise-cost">How Much Does a Dutch Bros Franchise Cost?</Link></li>
               <li><Link to="/dunkin-franchise-cost">How Much Does a Dunkin&apos; Franchise Cost?</Link></li>
+              <li><Link to="/taco-bell-franchise-cost">How Much Does a Taco Bell Franchise Cost?</Link></li>
+              <li><Link to="/subway-franchise-cost">How Much Does a Subway Franchise Cost?</Link></li>
             </ul>
           </section>
 
@@ -133,15 +141,18 @@ export function SitemapPage() {
             <ul className="sitemap-list">
               <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
               <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
+              <li><Link to="/liquor-license-cost">How Much Is a Liquor License? Costs by State</Link></li>
               <li><Link to="/florida-tipped-minimum-wage">Florida Tipped Minimum Wage in 2026</Link></li>
               <li><Link to="/restaurant-service-charge">Service Charge vs. Tip: Rules for Restaurants</Link></li>
               <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California?</Link></li>
               <li><Link to="/california-tipped-minimum-wage">California Tipped Minimum Wage in 2026 and 2027</Link></li>
               <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey?</Link></li>
               <li><Link to="/colorado-tipped-minimum-wage">Colorado Tipped Minimum Wage in 2026 and 2027</Link></li>
+              <li><Link to="/prime-cost">What Is Prime Cost? Restaurant Prime Cost Formula and Calculator</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
               <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>
               <li><Link to="/food-cost-calculator">Food Cost Calculator: Food Cost Percentage and Plate Cost</Link></li>
+              <li><Link to="/menu-price-calculator">Menu Price Calculator: How to Price a Menu Item</Link></li>
               <li><Link to="/michigan-tipped-minimum-wage">Michigan Tipped Minimum Wage in 2026 and 2027</Link></li>
               <li><Link to="/ohio-tipped-minimum-wage">Ohio Tipped Minimum Wage in 2026 and 2027</Link></li>
             </ul>
