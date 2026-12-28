@@ -132,6 +132,7 @@ export function SitemapPage() {
             <ul className="sitemap-list">
               <li><Link to="/florida-liquor-license-cost">How Much Is a Liquor License in Florida?</Link></li>
               <li><Link to="/texas-liquor-license-cost">How Much Is a Liquor License in Texas?</Link></li>
+              <li><Link to="/liquor-license-cost">How Much Is a Liquor License? Costs by State</Link></li>
               <li><Link to="/florida-tipped-minimum-wage">Florida Tipped Minimum Wage in 2026</Link></li>
               <li><Link to="/restaurant-service-charge">Service Charge vs. Tip: Rules for Restaurants</Link></li>
               <li><Link to="/california-liquor-license-cost">How Much Is a Liquor License in California?</Link></li>
