@@ -507,6 +507,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Ohio tipped minimum wage is $5.50 an hour in 2026 and $5.70 from Jan. 1, 2027, half the new $11.40 minimum. Small-employer rule, tip credit and payroll math.',
   },
+  '/illinois-tipped-minimum-wage': {
+    title: 'Illinois Tipped Minimum Wage 2027: $9.00, Chicago $12.96',
+    description:
+      'Illinois tipped minimum wage is $9.00 an hour (60% of $15.00) in 2026 and 2027. Chicago is $12.96 from July 1, 2026. Tip credit rules and payroll math.',
+  },
   '/chick-fil-a-franchise-cost': {
     title: 'Chick-fil-A Franchise Cost 2026: $10,000 Fee and FDD Totals',
     description:
@@ -615,6 +620,7 @@ export function getAllPaths(): string[] {
     '/liquor-license-cost',
     '/michigan-tipped-minimum-wage',
     '/ohio-tipped-minimum-wage',
+    '/illinois-tipped-minimum-wage',
     '/chick-fil-a-franchise-cost',
     '/raising-canes-franchise',
     '/privacy-policy',

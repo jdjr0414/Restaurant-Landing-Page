@@ -155,6 +155,7 @@ export function SitemapPage() {
               <li><Link to="/menu-price-calculator">Menu Price Calculator: How to Price a Menu Item</Link></li>
               <li><Link to="/michigan-tipped-minimum-wage">Michigan Tipped Minimum Wage in 2026 and 2027</Link></li>
               <li><Link to="/ohio-tipped-minimum-wage">Ohio Tipped Minimum Wage in 2026 and 2027</Link></li>
+              <li><Link to="/illinois-tipped-minimum-wage">Illinois Tipped Minimum Wage in 2026 and 2027</Link></li>
             </ul>
           </section>
 

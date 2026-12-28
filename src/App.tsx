@@ -195,6 +195,9 @@ const MichiganTippedMinimumWagePage = lazy(() =>
 const OhioTippedMinimumWagePage = lazy(() =>
   import('./pages/OhioTippedMinimumWagePage').then((m) => ({ default: m.OhioTippedMinimumWagePage }))
 );
+const IllinoisTippedMinimumWagePage = lazy(() =>
+  import('./pages/IllinoisTippedMinimumWagePage').then((m) => ({ default: m.IllinoisTippedMinimumWagePage }))
+);
 const ChickFilAFranchiseCostPage = lazy(() =>
   import('./pages/ChickFilAFranchiseCostPage').then((m) => ({ default: m.ChickFilAFranchiseCostPage }))
 );
@@ -356,6 +359,7 @@ function App() {
             <Route path="/liquor-license-cost" element={<LiquorLicenseCostPage />} />
             <Route path="/michigan-tipped-minimum-wage" element={<MichiganTippedMinimumWagePage />} />
             <Route path="/ohio-tipped-minimum-wage" element={<OhioTippedMinimumWagePage />} />
+            <Route path="/illinois-tipped-minimum-wage" element={<IllinoisTippedMinimumWagePage />} />
             <Route path="/chick-fil-a-franchise-cost" element={<ChickFilAFranchiseCostPage />} />
             <Route path="/raising-canes-franchise" element={<RaisingCanesFranchisePage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
