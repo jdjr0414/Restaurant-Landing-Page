@@ -192,6 +192,9 @@ const OhioTippedMinimumWagePage = lazy(() =>
 const ChickFilAFranchiseCostPage = lazy(() =>
   import('./pages/ChickFilAFranchiseCostPage').then((m) => ({ default: m.ChickFilAFranchiseCostPage }))
 );
+const RaisingCanesFranchisePage = lazy(() =>
+  import('./pages/RaisingCanesFranchisePage').then((m) => ({ default: m.RaisingCanesFranchisePage }))
+);
 const BlogIndexPage = lazy(() => import('./pages/BlogIndexPage').then((m) => ({ default: m.BlogIndexPage })));
 const BlogPostPage = lazy(() => import('./pages/BlogPostPage').then((m) => ({ default: m.BlogPostPage })));
 const HomePage = lazy(() => import('./pages/HomePage').then((m) => ({ default: m.HomePage })));
@@ -332,6 +335,7 @@ function App() {
             <Route path="/michigan-tipped-minimum-wage" element={<MichiganTippedMinimumWagePage />} />
             <Route path="/ohio-tipped-minimum-wage" element={<OhioTippedMinimumWagePage />} />
             <Route path="/chick-fil-a-franchise-cost" element={<ChickFilAFranchiseCostPage />} />
+            <Route path="/raising-canes-franchise" element={<RaisingCanesFranchisePage />} />
             <Route path="/bad-credit-restaurant-funding" element={<BadCreditRestaurantFundingPage />} />
             <Route path="/restaurant-inventory-financing-fast" element={<RestaurantInventoryFinancingFastPage />} />
             <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
