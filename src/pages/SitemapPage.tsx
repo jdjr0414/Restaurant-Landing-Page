@@ -138,6 +138,7 @@ export function SitemapPage() {
               <li><Link to="/california-tipped-minimum-wage">California Tipped Minimum Wage in 2026 and 2027</Link></li>
               <li><Link to="/new-jersey-liquor-license-cost">How Much Is a Liquor License in New Jersey?</Link></li>
               <li><Link to="/colorado-tipped-minimum-wage">Colorado Tipped Minimum Wage in 2026 and 2027</Link></li>
+              <li><Link to="/prime-cost">What Is Prime Cost? Restaurant Prime Cost Formula and Calculator</Link></li>
               <li><Link to="/pennsylvania-liquor-license-cost">How Much Is a PA Liquor License?</Link></li>
               <li><Link to="/new-york-liquor-license-cost">How Much Is a Liquor License in New York?</Link></li>
               <li><Link to="/food-cost-calculator">Food Cost Calculator: Food Cost Percentage and Plate Cost</Link></li>

@@ -85,6 +85,9 @@ const RestaurantMcaStackingPage = lazy(() =>
 const McaCalculatorPage = lazy(() =>
   import('./pages/McaCalculatorPage').then((m) => ({ default: m.McaCalculatorPage }))
 );
+const PrimeCostPage = lazy(() =>
+  import('./pages/PrimeCostPage').then((m) => ({ default: m.PrimeCostPage }))
+);
 const FaqPage = lazy(() =>
   import('./pages/FaqPage').then((m) => ({ default: m.FaqPage }))
 );
@@ -289,6 +292,7 @@ function App() {
             <Route path="/restaurant-mca-payments-too-high" element={<RestaurantMcaPaymentsTooHighPage />} />
             <Route path="/restaurant-mca-stacking" element={<RestaurantMcaStackingPage />} />
             <Route path="/restaurant-mca-calculator" element={<McaCalculatorPage />} />
+            <Route path="/prime-cost" element={<PrimeCostPage />} />
             <Route path="/restaurant-occupancy-cost-calculator" element={<OccupancyCostCalculatorPage />} />
             <Route path="/food-cost-calculator" element={<FoodCostCalculatorPage />} />
             <Route path="/restaurant-loan-calculator" element={<RestaurantLoanCalculatorPage />} />

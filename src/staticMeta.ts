@@ -202,6 +202,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Free restaurant MCA calculator. Enter your daily or weekly deductions and card revenue to instantly see your holdback rate, monthly MCA cost, and how much restructuring could save you.",
   },
+  '/prime-cost': {
+    title: 'What Is Prime Cost? Restaurant Prime Cost Formula and Calculator',
+    description:
+      'Prime cost is cost of goods sold plus total labor. See the restaurant prime cost formula, a free calculator, what to include and the 55% to 65% typical range.',
+  },
   '/restaurant-occupancy-cost-calculator': {
     title: "Restaurant Occupancy Cost Ratio Calculator | What % Is Rent?",
     description:
@@ -496,6 +501,7 @@ export function getAllPaths(): string[] {
     '/restaurant-mca-payments-too-high',
     '/restaurant-mca-stacking',
     '/restaurant-mca-calculator',
+    '/prime-cost',
     '/restaurant-occupancy-cost-calculator',
     '/food-cost-calculator',
     '/restaurant-loan-calculator',
