@@ -487,6 +487,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'How much is a PA liquor license: PLCB fees of $700 to file plus $250 to $700 a year, and October 2026 auction prices of $30,000 to $350,000.',
   },
+  '/michigan-liquor-license-cost': {
+    title: 'How Much Is a Liquor License in Michigan? $600 Class C Fee',
+    description:
+      'A Michigan Class C liquor license costs $600 a year plus a $70 inspection fee; a Tavern is $250. Quota rules, buying a license, $20,000 redevelopment option.',
+  },
   '/new-york-liquor-license-cost': {
     title: 'How Much Is a Liquor License in New York? 2026 SLA Fees',
     description:
@@ -611,6 +616,7 @@ export function getAllPaths(): string[] {
     '/new-jersey-liquor-license-cost',
     '/colorado-tipped-minimum-wage',
     '/pennsylvania-liquor-license-cost',
+    '/michigan-liquor-license-cost',
     '/new-york-liquor-license-cost',
     '/liquor-license-cost',
     '/michigan-tipped-minimum-wage',
