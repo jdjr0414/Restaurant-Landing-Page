@@ -157,6 +157,9 @@ const McdonaldsFranchiseCostPage = lazy(() =>
 const WingstopFranchiseCostPage = lazy(() =>
   import('./pages/WingstopFranchiseCostPage').then((m) => ({ default: m.WingstopFranchiseCostPage }))
 );
+const PopeyesFranchiseCostPage = lazy(() =>
+  import('./pages/PopeyesFranchiseCostPage').then((m) => ({ default: m.PopeyesFranchiseCostPage }))
+);
 const LittleCaesarsFranchiseCostPage = lazy(() =>
   import('./pages/LittleCaesarsFranchiseCostPage').then((m) => ({ default: m.LittleCaesarsFranchiseCostPage }))
 );
@@ -363,6 +366,7 @@ function App() {
             <Route path="/florida-liquor-license-cost" element={<FloridaLiquorLicenseCostPage />} />
             <Route path="/mcdonalds-franchise-cost" element={<McdonaldsFranchiseCostPage />} />
             <Route path="/wingstop-franchise-cost" element={<WingstopFranchiseCostPage />} />
+            <Route path="/popeyes-franchise-cost" element={<PopeyesFranchiseCostPage />} />
             <Route path="/little-caesars-franchise-cost" element={<LittleCaesarsFranchiseCostPage />} />
             <Route path="/behind-on-restaurant-vendor-payments" element={<BehindOnVendorPaymentsPage />} />
             <Route path="/business-cash-advance" element={<BusinessCashAdvancePage />} />
