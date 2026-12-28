@@ -317,6 +317,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Dunkin' franchise cost from the 2026 FDD: $532,400 to $1,832,500 freestanding, from $216,400 at a gas station, a $40,000 to $90,000 fee and a 5.9% royalty.",
   },
+  '/taco-bell-franchise-cost': {
+    title: "Taco Bell Franchise Cost 2026: $1.86M to $4.31M (FDD)",
+    description:
+      "Taco Bell franchise cost from the 2026 FDD: $1,859,750 to $4,312,200 freestanding, $934,750 to $1,817,200 in-line, a $45,000 fee and $5M net worth.",
+  },
   '/restaurant-manager-quit-now-what': {
     title: "Your Restaurant Manager Quit Without Notice | What to Do Now",
     description:
@@ -519,6 +524,7 @@ export function getAllPaths(): string[] {
     '/business-cash-advance',
     '/small-business-funding',
     '/dunkin-franchise-cost',
+    '/taco-bell-franchise-cost',
     '/restaurant-manager-quit-now-what',
     '/restaurant-profitable-on-paper-no-cash',
     '/merchant-cash-advance-for-restaurants',
