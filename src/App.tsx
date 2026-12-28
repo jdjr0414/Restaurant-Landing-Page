@@ -260,6 +260,9 @@ const StarbucksFranchiseCostPage = lazy(() =>
 const CostToOpenABarPage = lazy(() =>
   import('./pages/CostToOpenABarPage').then((m) => ({ default: m.CostToOpenABarPage }))
 );
+const RestaurantBusinessPlanPage = lazy(() =>
+  import('./pages/RestaurantBusinessPlanPage').then((m) => ({ default: m.RestaurantBusinessPlanPage }))
+);
 const FloridaTippedMinimumWagePage = lazy(() =>
   import('./pages/FloridaTippedMinimumWagePage').then((m) => ({ default: m.FloridaTippedMinimumWagePage }))
 );
@@ -363,6 +366,7 @@ function App() {
             <Route path="/cost-to-open-a-coffee-shop" element={<CostToOpenACoffeeShopPage />} />
             <Route path="/starbucks-franchise-cost" element={<StarbucksFranchiseCostPage />} />
             <Route path="/cost-to-open-a-bar" element={<CostToOpenABarPage />} />
+            <Route path="/restaurant-business-plan" element={<RestaurantBusinessPlanPage />} />
             <Route path="/7-brew-franchise-cost" element={<SevenBrewFranchiseCostPage />} />
             <Route path="/restaurant-menu-engineering-cash-flow" element={<RestaurantMenuEngineeringPage />} />
             {PILLAR_ROUTE_PATHS.map((path) => (
