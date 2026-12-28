@@ -237,6 +237,11 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       "Wingstop franchise cost from the 2026 FDD: $310,400 to $1,048,500 to open, $50,000 in fees, a 6% royalty, a 5.5% ad fund and $2,007,626 average sales.",
   },
+  '/popeyes-franchise-cost': {
+    title: "Popeyes Franchise Cost: $1M Net Worth, $500K Liquid (2026)",
+    description:
+      "Popeyes franchise cost: Popeyes asks for $500,000 liquid and $1 million net worth. What its parent's 10-K says on royalties, terms and how approval works.",
+  },
   '/little-caesars-franchise-cost': {
     title: 'Little Caesars Franchise Cost: $376,500 to $1.77M to Open',
     description:
@@ -563,6 +568,7 @@ export function getAllPaths(): string[] {
     '/restaurant-loan-calculator',
     '/mcdonalds-franchise-cost',
     '/wingstop-franchise-cost',
+    '/popeyes-franchise-cost',
     '/little-caesars-franchise-cost',
     '/restaurant-mca-confession-of-judgment',
     '/faq',

@@ -113,6 +113,7 @@ export function SitemapPage() {
               <li><Link to="/raising-canes-franchise">Can You Buy a Raising Cane&apos;s Franchise?</Link></li>
               <li><Link to="/mcdonalds-franchise-cost">How Much Does a McDonald&apos;s Franchise Cost?</Link></li>
               <li><Link to="/wingstop-franchise-cost">How Much Does a Wingstop Franchise Cost?</Link></li>
+              <li><Link to="/popeyes-franchise-cost">How Much Does a Popeyes Franchise Cost?</Link></li>
               <li><Link to="/little-caesars-franchise-cost">How Much Does a Little Caesars Franchise Cost?</Link></li>
               <li><Link to="/7-brew-franchise-cost">How Much Does a 7 Brew Franchise Cost?</Link></li>
               <li><Link to="/dutch-bros-franchise-cost">How Much Does a Dutch Bros Franchise Cost?</Link></li>
