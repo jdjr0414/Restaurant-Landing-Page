@@ -111,7 +111,7 @@ export function FirstYearCashFlowSurprisesPage() {
             </p>
             <p>
               Having even a small reserve for maintenance, or access to{' '}
-              <Link to="/restaurant-equipment-financing-guide">equipment-focused funding</Link>, can turn a crisis into
+              <Link to="/restaurant-funding">equipment-focused funding</Link>, can turn a crisis into
               an inconvenience. When there is no reserve at all, short-term{' '}
               <Link to="/restaurant-working-capital">working capital</Link> or a{' '}
               <Link to="/restaurant-cash-advance">restaurant cash advance</Link> may be part of the solution.
@@ -163,7 +163,7 @@ export function FirstYearCashFlowSurprisesPage() {
             <p>
               Your work has value. If you are constantly last in line, step back and review your costs, menu pricing,
               and debt obligations. The pages on <Link to="/restaurant-funding-options">funding options</Link> and{' '}
-              <Link to="/restaurant-loan-alternatives">loan alternatives</Link> may help you see whether short-term
+              <Link to="/restaurant-funding">loan alternatives</Link> may help you see whether short-term
               capital can support a reset—or whether it is time to change course more significantly.
             </p>
           </section>

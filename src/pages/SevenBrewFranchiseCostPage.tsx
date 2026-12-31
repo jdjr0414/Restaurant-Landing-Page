@@ -256,7 +256,7 @@ export function SevenBrewFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do 7 Brew Franchisees Pay for the Build-Out?</h2>
             <p>
-              The FDD marks the building, site work, equipment, signs and POS as "lump sum or financed," so most of the investment can be borrowed if you qualify. With a 10-store commitment, lenders will look at both the first store and your plan for the rest. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link>, and test the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
+              The FDD marks the building, site work, equipment, signs and POS as "lump sum or financed," so most of the investment can be borrowed if you qualify. With a 10-store commitment, lenders will look at both the first store and your plan for the rest. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-funding">restaurant equipment financing</Link>, and test the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
             </p>
           </section>
 

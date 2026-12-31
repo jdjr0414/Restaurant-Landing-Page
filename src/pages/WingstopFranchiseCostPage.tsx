@@ -196,7 +196,7 @@ export function WingstopFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do Wingstop Franchisees Pay for the Build-Out?</h2>
             <p>
-              Leasehold improvements and equipment are the two biggest lines, and both are paid on contractor or vendor terms. Most owners use some mix of cash, an SBA or bank loan, and equipment financing. Lenders will want to see your full Item 7 budget, your lease and your operating experience. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link>, and test a payment against expected sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
+              Leasehold improvements and equipment are the two biggest lines, and both are paid on contractor or vendor terms. Most owners use some mix of cash, an SBA or bank loan, and equipment financing. Lenders will want to see your full Item 7 budget, your lease and your operating experience. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-funding">restaurant equipment financing</Link>, and test a payment against expected sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
             </p>
           </section>
 

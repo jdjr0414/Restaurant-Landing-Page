@@ -13,7 +13,6 @@ const FOOTER_TOPIC_LINKS = [
   { to: '/restaurant-seasonal-cash-flow', label: 'Seasonal cash flow' },
   { to: '/food-truck-funding', label: 'Food truck funding' },
   { to: '/faq', label: 'FAQ' },
-  { to: '/restaurant-financing-options', label: 'Financing options' },
 ];
 
 const FOOTER_MCA_LINKS = [

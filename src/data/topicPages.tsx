@@ -114,7 +114,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>Term and SBA loans</strong> weigh credit score, time in business (usually 2+ years), profitability, and often collateral and a personal guarantee. Approval is slower because underwriting is thorough.</li>
               <li><strong>Working capital and cash advance</strong> weigh your monthly card sales and bank deposits over the last 3–6 months. Credit matters less; consistent revenue matters most. This is why owners with strong sales but moderate credit often qualify here when banks say no.</li>
             </ol>
-            <p>If a bank has already turned you down, that does not mean you are out of options. It usually means you were applying for the wrong product. See <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> for the revenue-based paths, and <Link to="/blog/restaurant-funding-declined">what to do if funding is declined</Link>.</p>
+            <p>If a bank has already turned you down, that does not mean you are out of options. It usually means you were applying for the wrong product. See <Link to="/restaurant-funding">restaurant loan alternatives</Link> for the revenue-based paths, and <Link to="/blog/restaurant-funding-declined">what to do if funding is declined</Link>.</p>
             <CtaParagraph />
           </>
         ),
@@ -126,7 +126,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
             <p>A restaurant business loan funds almost any major need beyond day-to-day operating cash. The most common uses:</p>
             <ul>
               <li><strong>Opening or expanding.</strong> Build-out for a first location or a second, funded with an <Link to="/sba-loans-for-restaurants">SBA</Link> or <Link to="/restaurant-term-loans">term loan</Link>. See <Link to="/restaurant-expansion-funding">restaurant expansion funding</Link>.</li>
-              <li><strong>Equipment.</strong> Ovens, refrigeration, and kitchen gear, usually cheaper through <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> where the asset is collateral.</li>
+              <li><strong>Equipment.</strong> Ovens, refrigeration, and kitchen gear, usually cheaper through <Link to="/restaurant-funding">equipment financing</Link> where the asset is collateral.</li>
               <li><strong>Renovation and remodels.</strong> Refreshing the dining room or kitchen to lift revenue.</li>
               <li><strong>Working capital.</strong> Covering payroll, inventory, and seasonal gaps with <Link to="/restaurant-working-capital">working capital</Link> or a <Link to="/restaurant-line-of-credit">line of credit</Link>.</li>
               <li><strong>Refinancing or consolidating debt.</strong> Replacing high-cost advances with a lower-cost loan to free up cash flow.</li>
@@ -519,7 +519,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Examples: When Emergency Funding Helps',
         content: (
           <>
-            <p><strong>Walk-in cooler fails.</strong> You need $10,000–$20,000 for repairs or replacement. Equipment is down; product is at risk. Cash advance or working capital can fund in 24–48 hours. See <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> for equipment-specific options.</p>
+            <p><strong>Walk-in cooler fails.</strong> You need $10,000–$20,000 for repairs or replacement. Equipment is down; product is at risk. Cash advance or working capital can fund in 24–48 hours. See <Link to="/restaurant-funding">restaurant equipment financing</Link> for equipment-specific options.</p>
             <p><strong>Payroll due tomorrow.</strong> A slow week or unexpected expense drained your account. Emergency funding can cover wages before payday.</p>
             <p><strong>Vendor cutoff.</strong> You missed a payment; they&apos;ve paused delivery. Fast funding can restore your account and relationship.</p>
           </>
@@ -784,7 +784,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p><strong>Alternative funding (equipment, cash advance, working capital):</strong> Often available with less history. Faster approval. May focus on revenue over credit. Higher cost than bank loans for qualified borrowers.</p>
             <p><strong>Traditional loan:</strong> Lower rates for qualified borrowers. Typically requires 2+ years of financials, strong credit, collateral. Often not available for new restaurants.</p>
-            <p>See <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> when banks aren&apos;t an option.</p>
+            <p>See <Link to="/restaurant-funding">restaurant loan alternatives</Link> when banks aren&apos;t an option.</p>
           </>
         ),
       },
@@ -1161,7 +1161,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p><strong>Use cash advance when:</strong> You need money quickly. Revenue is uneven. Credit isn&apos;t strong enough for a loan. You prefer repayment that flexes with sales.</p>
             <p><strong>Use a loan when:</strong> You need a large amount for a long-term project. You have strong credit and time to wait. You prefer fixed payments and a clear payoff date.</p>
-            <p>See <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> when banks aren&apos;t an option.</p>
+            <p>See <Link to="/restaurant-funding">restaurant loan alternatives</Link> when banks aren&apos;t an option.</p>
           </>
         ),
       },
@@ -1197,116 +1197,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
     ],
   },
   {
-    path: '/restaurant-financing-options',
-    title: 'Restaurant Financing Options | Loans, Cash Advance & Equipment | The Restaurant Owners Guide',
-    description: 'Restaurant financing options: term loans, cash advance, working capital, equipment financing. Compare speed, cost, and use cases to find what fits.',
-    h1: 'Restaurant Financing Options Compared',
-    lead: 'Restaurant financing comes in several forms — term loans, SBA loans, a cash advance, working capital, a line of credit, and equipment financing — and each differs in speed, cost, and what it is built for. The right choice depends on what you are funding and how fast you need it. This guide compares every option side by side so you can match the product to the need.',
-    datePublished: '2026-03-19',
-    dateModified: '2026-07-13',
-    sections: [
-      {
-        h2: 'The Main Restaurant Financing Options',
-        content: (
-          <>
-            <p>There is no single &ldquo;restaurant loan.&rdquo; Owners choose among a handful of products, each with its own speed, cost, and best use:</p>
-            <div className="comparison__table-wrap">
-              <table className="comparison__table">
-                <thead>
-                  <tr><th>Option</th><th>Best For</th><th>Typical Speed</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td><Link to="/sba-loans-for-restaurants">SBA loan</Link></td><td>Buying, opening, or major expansion; lowest cost for qualified borrowers</td><td>Weeks</td></tr>
-                  <tr><td><Link to="/restaurant-term-loans">Term loan</Link></td><td>One-time projects and larger purchases with fixed payments</td><td>Days to weeks</td></tr>
-                  <tr><td><Link to="/restaurant-line-of-credit">Line of credit</Link></td><td>Recurring, unpredictable gaps; pay only for what you draw</td><td>Days</td></tr>
-                  <tr><td><Link to="/restaurant-cash-advance">Cash advance</Link></td><td>Fast cash repaid as a percentage of daily card sales</td><td>24–48 hours</td></tr>
-                  <tr><td><Link to="/restaurant-working-capital">Working capital</Link></td><td>Inventory, payroll, and short-term operating gaps</td><td>24–48 hours</td></tr>
-                  <tr><td><Link to="/restaurant-equipment-financing-guide">Equipment financing</Link></td><td>Ovens, refrigeration, and kitchen gear (the asset is collateral)</td><td>Days to 2 weeks</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p>The pattern to remember: <strong>the cheaper products are slower and stricter; the faster products cost more and approve on revenue.</strong> Most restaurants end up using a mix — a lower-cost loan for the big planned purchases and a fast, flexible product for the day-to-day.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Loans: SBA and Term Loans',
-        content: (
-          <>
-            <p>Loans deliver a lump sum you repay in fixed installments, and they are usually the lowest-cost way to fund a large, planned expense.</p>
-            <p>An <Link to="/sba-loans-for-restaurants">SBA loan</Link> offers among the lowest rates and the longest repayment for qualified borrowers, which makes it a strong fit for buying a restaurant, opening a new location, or a major renovation. The trade-off is paperwork and time — SBA underwriting takes weeks. A conventional <Link to="/restaurant-term-loans">term loan</Link> closes faster with less documentation when your credit and financials are strong, and suits one-time projects that do not justify the SBA process. Both reward established restaurants with steady revenue and clean books; brand-new owners often lean on <Link to="/funding-for-new-restaurants">startup funding</Link> instead.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Fast, Revenue-Based Options: Cash Advance and Working Capital',
-        content: (
-          <>
-            <p>When speed matters more than the lowest rate, revenue-based products fund in a day or two and approve on your card sales rather than a long credit process.</p>
-            <p>A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> gives you a lump sum repaid as a percentage of daily card sales, so the payment eases when business is slow — useful for uneven restaurant revenue. <Link to="/restaurant-working-capital">Working capital</Link> covers the same short-term needs: inventory before a busy weekend, payroll during a slow stretch, an urgent repair. Both cost more per dollar than a loan, which is the price of speed and flexible qualification. They are built for short-term gaps, not for buying a building or a five-year piece of equipment. To see how the amount is set, review <Link to="/how-much-can-you-qualify-for">how much you can qualify for</Link>.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Flexible and Asset-Based: Line of Credit and Equipment Financing',
-        content: (
-          <>
-            <p>Two products sit between the extremes. A <Link to="/restaurant-line-of-credit">restaurant line of credit</Link> is revolving — you draw what you need, pay interest only on the drawn balance, and the credit replenishes as you repay. That makes it ideal for <em>recurring</em> gaps you cannot predict, without re-applying each time.</p>
-            <p><Link to="/restaurant-equipment-financing-guide">Equipment financing</Link> is tied to a specific purchase, with the equipment itself as collateral. Because the asset secures the loan, it prices lower than unsecured funding and is the natural choice for ovens, walk-ins, and other durable gear. For a quick side-by-side of revolving versus lump-sum products, see <Link to="/restaurant-cash-advance-vs-loan">cash advance vs. loan</Link>.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'How to Choose the Right Restaurant Financing',
-        content: (
-          <>
-            <p>The best option follows from two questions: <strong>what are you funding, and how fast do you need it?</strong></p>
-            <ul>
-              <li><strong>Buying, opening, or a major build-out?</strong> Start with an <Link to="/sba-loans-for-restaurants">SBA</Link> or <Link to="/restaurant-term-loans">term loan</Link> for the lowest cost, if you can wait to close.</li>
-              <li><strong>A specific piece of equipment?</strong> <Link to="/restaurant-equipment-financing-guide">Equipment financing</Link> secured by the gear is usually cheapest.</li>
-              <li><strong>Recurring, unpredictable gaps?</strong> A <Link to="/restaurant-line-of-credit">line of credit</Link> lets you draw and repay without re-applying.</li>
-              <li><strong>An urgent, one-time need — payroll, a repair, inventory?</strong> A <Link to="/restaurant-cash-advance">cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> funds fastest.</li>
-            </ul>
-            <p>Match the term to the life of what you are buying — finance a five-year asset over years, and cover a two-week gap with a short-term product, not the reverse. That single rule prevents the most expensive financing mistakes restaurants make.</p>
-            <CtaParagraph />
-          </>
-        ),
-      },
-      {
-        h2: 'What Restaurant Financing Costs — and How to Compare',
-        content: (
-          <>
-            <p>Costs are quoted differently across products, which makes apples-to-apples comparison the hard part. Loans quote an interest rate and term; a cash advance often quotes a factor rate (a multiple of the amount advanced) rather than an APR; equipment financing bundles the rate into a fixed monthly payment. To compare fairly, convert everything to <strong>total dollars repaid</strong> and the effective cost over the same period, not just the headline number.</p>
-            <p>Also weigh the non-price terms: how fast you get funded, how repayment flexes if sales dip, whether there is a prepayment benefit, and what happens in a slow month. Model any option against your actual sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link> before you commit, and see the full menu on the <Link to="/restaurant-funding-options">restaurant funding options</Link> hub.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'How to Qualify for Restaurant Financing',
-        content: (
-          <>
-            <p>Qualification varies by product, but lenders generally look at the same core factors:</p>
-            <ol>
-              <li><strong>Card sales and bank deposits.</strong> For revenue-based products, your last few months of statements drive both approval and the amount. Steady volume matters more than perfect credit.</li>
-              <li><strong>Time in business.</strong> Loans and lines of credit typically want at least several months to a year of history; newer restaurants often start with a cash advance or working capital.</li>
-              <li><strong>Credit.</strong> Loans and equipment financing weigh credit more; revenue-based products are more forgiving when sales are strong.</li>
-              <li><strong>Documentation ready.</strong> Bank statements, a voided business check, and basic business details — having them prepared is the biggest factor in how fast you fund.</li>
-            </ol>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-    faqItems: [
-      { q: 'What are the main restaurant financing options?', a: 'The main options are SBA loans and term loans (lowest cost, slower to close), a line of credit (revolving, flexible), a cash advance and working capital (fastest, approved on card sales), and equipment financing (secured by the gear). Each differs in speed, cost, and best use, and most restaurants use a mix.' },
-      { q: 'What is the cheapest way to finance a restaurant?', a: 'For a large planned expense like buying or building, an SBA loan usually offers the lowest cost per dollar for qualified borrowers, followed by a conventional term loan. Equipment financing is the cheapest route for buying specific gear because the equipment secures the loan. The trade-off is that the cheapest options are slower and stricter to qualify for.' },
-      { q: 'What is the fastest restaurant financing?', a: 'A restaurant cash advance and working capital are the fastest, often funding within 24 to 48 hours because they approve on your card sales rather than a long credit process. They cost more per dollar than a loan, which is the price of speed and flexible qualification.' },
-      { q: 'How do you choose the right restaurant financing?', a: 'Start with two questions: what are you funding, and how fast do you need it? Use an SBA or term loan for buying or building, equipment financing for specific gear, a line of credit for recurring gaps, and a cash advance or working capital for urgent one-time needs. Match the repayment term to the life of what you are buying.' },
-      { q: 'How do you compare restaurant financing costs?', a: 'Convert every offer to total dollars repaid over the same period, since products quote differently — loans use an interest rate, cash advances often use a factor rate, and equipment financing bundles cost into a monthly payment. Then weigh the non-price terms: funding speed, how repayment flexes when sales dip, and prepayment treatment.' },
-      { q: 'What do you need to qualify for restaurant financing?', a: 'Lenders look at your card sales and bank deposits, time in business, and credit — with revenue-based products leaning on steady sales more than credit score. Having bank statements, a voided business check, and basic business details ready is the biggest factor in how quickly you get funded.' },
-    ],
-  },
-  {
     path: '/restaurant-expansion-funding',
     title: 'Restaurant Expansion Funding | Second Location & Growth',
     description: 'Restaurant expansion funding for second locations, renovations, and growth. Compare working capital, cash advance, and loans, and see what fits.',
@@ -1326,7 +1216,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'How to Fund Restaurant Expansion',
         content: (
           <>
-            <p><Link to="/restaurant-working-capital">Working capital</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can fund short-term expansion needs and bridge the gap while a new location ramps up—repayment is often tied to sales, so payments flex while revenue is still building. Larger, long-horizon projects may be better suited to traditional or SBA loans, which offer lower rates but slower approval and stricter qualification. Many owners use a mix: a loan for the major build-out and flexible working capital for the operating reserve and unexpected costs. See <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> for a full comparison, and <Link to="/opening-second-restaurant-cash-flow">opening a second restaurant cash flow</Link> for the cash-flow risks to plan around.</p>
+            <p><Link to="/restaurant-working-capital">Working capital</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can fund short-term expansion needs and bridge the gap while a new location ramps up—repayment is often tied to sales, so payments flex while revenue is still building. Larger, long-horizon projects may be better suited to traditional or SBA loans, which offer lower rates but slower approval and stricter qualification. Many owners use a mix: a loan for the major build-out and flexible working capital for the operating reserve and unexpected costs. See <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-funding">restaurant loan alternatives</Link> for a full comparison, and <Link to="/opening-second-restaurant-cash-flow">opening a second restaurant cash flow</Link> for the cash-flow risks to plan around.</p>
           </>
         ),
       },
@@ -1587,7 +1477,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p><strong>Grants:</strong> No repayment. Competitive. Amounts often limited. Application process can take weeks or months. Not guaranteed.</p>
             <p><strong>Cash advance / working capital:</strong> Requires repayment. Qualification based on revenue. Fast approval and funding. Flexible use. Available when you have sales history.</p>
-            <p>Many owners pursue both: apply for grants for non-repayment capital, and use <Link to="/restaurant-working-capital">working capital</Link> or <Link to="/restaurant-cash-advance">cash advance</Link> for immediate or larger needs. Grants can reduce how much you need to borrow. See <Link to="/restaurant-loan-alternatives">restaurant loan alternatives</Link> when traditional loans aren&apos;t an option.</p>
+            <p>Many owners pursue both: apply for grants for non-repayment capital, and use <Link to="/restaurant-working-capital">working capital</Link> or <Link to="/restaurant-cash-advance">cash advance</Link> for immediate or larger needs. Grants can reduce how much you need to borrow. See <Link to="/restaurant-funding">restaurant loan alternatives</Link> when traditional loans aren&apos;t an option.</p>
           </>
         ),
       },
@@ -1635,7 +1525,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         content: (
           <>
             <p>Restaurant POS financing is funding used to purchase or upgrade your point-of-sale system: the hardware and software that processes orders, tracks sales, and manages inventory. A modern POS often includes register terminals, kitchen display systems (KDS), handheld devices, and integrated online ordering. Costs can run $5,000–$30,000 or more for a full upgrade. Financing spreads that cost over months or years instead of paying upfront.</p>
-            <p>POS financing can be equipment-specific (tied to the purchase) or flexible-use (a lump sum you put toward the POS). Equipment financing and leases are tied to the purchase; <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> are flexible-use and can fund a POS or other needs. See <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> for the broader picture and <Link to="/blog/restaurant-pos-system-costs">restaurant POS system costs</Link> for typical price ranges.</p>
+            <p>POS financing can be equipment-specific (tied to the purchase) or flexible-use (a lump sum you put toward the POS). Equipment financing and leases are tied to the purchase; <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> are flexible-use and can fund a POS or other needs. See <Link to="/restaurant-funding">restaurant equipment financing</Link> for the broader picture and <Link to="/blog/restaurant-pos-system-costs">restaurant POS system costs</Link> for typical price ranges.</p>
           </>
         ),
       },
@@ -1694,7 +1584,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
                 </tbody>
               </table>
             </div>
-            <p>Not all applicants qualify; terms vary by provider. Equipment financing may offer lower rates for the specific purchase. Flexible-use funding is faster and can cover the POS plus installation, training, or other costs. See <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> for more.</p>
+            <p>Not all applicants qualify; terms vary by provider. Equipment financing may offer lower rates for the specific purchase. Flexible-use funding is faster and can cover the POS plus installation, training, or other costs. See <Link to="/restaurant-funding">restaurant equipment financing</Link> for more.</p>
           </>
         ),
       },
@@ -1854,120 +1744,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
     ],
   },
   {
-    path: '/restaurant-outdoor-dining-financing',
-    title: 'Restaurant Outdoor Dining and Patio Financing | Funding Outdoor Seating',
-    description: 'Restaurant outdoor dining and patio financing: how to fund outdoor seating, heaters, enclosures, and patio build-out. Options when you want to expand seating capacity.',
-    h1: 'Restaurant Outdoor Dining and Patio Financing',
-    lead: 'Restaurant outdoor dining and patio financing helps you pay for outdoor seating, heaters, enclosures, and patio build-out. Outdoor dining can expand capacity and revenue, but it requires upfront investment—furniture, heaters, shade structures, permits, and sometimes fencing or decking. This guide covers what outdoor dining costs, how to fund it, and when it fits your cash flow.',
-    datePublished: '2025-03-07',
-    dateModified: '2025-03-07',
-    sections: [
-      {
-        h2: 'What Outdoor Dining and Patio Financing Covers',
-        content: (
-          <>
-            <p>Outdoor dining financing covers the capital needed to add or upgrade outdoor seating. That includes furniture (tables, chairs, umbrellas), heaters, shade structures, enclosures for year-round use, decking or pavers, fencing, permits, and lighting. There is no dedicated &quot;outdoor dining loan&quot;—restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> (flexible-use) or <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> when the work is tied to build-out. For detailed cost planning, see <Link to="/blog/restaurant-outdoor-dining-investment">outdoor dining investment</Link> and <Link to="/blog/restaurant-garden-outdoor-space">garden and outdoor space</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link> for speed and terms.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Typical Outdoor Dining Costs by Scope',
-        content: (
-          <>
-            <div className="comparison__table-wrap">
-              <table className="comparison__table">
-                <thead>
-                  <tr>
-                    <th>Item</th>
-                    <th>Typical Cost</th>
-                    <th>Notes</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr><td>Furniture (tables, chairs, umbrellas)</td><td>$2,000–$15,000</td><td>Depends on seats and quality</td></tr>
-                  <tr><td>Heaters (propane or electric)</td><td>$500–$5,000</td><td>Extends season into cooler months</td></tr>
-                  <tr><td>Shade structures / enclosures</td><td>$5,000–$30,000+</td><td>Year-round use adds cost</td></tr>
-                  <tr><td>Decking, pavers, fencing</td><td>$3,000–$20,000+</td><td>Often requires permits</td></tr>
-                  <tr><td>Permits and inspections</td><td>$500–$5,000</td><td>Varies by city and scope</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p>A simple patio refresh might run $5,000–$15,000; a full build-out with enclosure can exceed $50,000. Funding lets you invest without draining cash reserves needed for payroll and inventory.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'How Outdoor Dining Financing Works',
-        content: (
-          <>
-            <ol>
-              <li><strong>Get quotes.</strong> Work with contractors or vendors for furniture, heaters, and build-out. Know your total cost and timeline.</li>
-              <li><strong>Apply.</strong> Use working capital or cash advance for flexible-use funds. Provide bank statements and card processing data. No need to specify the use—funding is flexible.</li>
-              <li><strong>Receive funds.</strong> Funds can arrive in 24–48 hours. Use them to pay vendors and contractors.</li>
-              <li><strong>Repay.</strong> Repayment is typically a percentage of daily card sales. You repay as outdoor seating drives revenue—so the investment pays for itself over the season.</li>
-            </ol>
-            <p>Apply before the season starts. Permits and lead times for furniture can take weeks. Having funds ready avoids delays that cost you peak-season revenue.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Requirements and Qualification',
-        content: (
-          <>
-            <p>Outdoor dining funding uses the same qualification criteria as other <Link to="/restaurant-working-capital">restaurant working capital</Link> products. Providers typically look at 3–12 months of revenue history, bank statements, and card processing volume. Time in business matters—many require at least 3–6 months of operation. New restaurants may have fewer options; see <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. Seasonal concepts (e.g., summer-only patios) may qualify based on prior-season revenue. Not all applicants qualify; terms vary by provider.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Examples: When Outdoor Dining Funding Fits',
-        content: (
-          <>
-            <p><strong>Seasonal patio expansion.</strong> You have 20 indoor seats and want to add 30 outdoor seats for summer. Furniture, heaters, and permits run $18,000. You apply in March, receive funds in 48 hours, and complete the build before Memorial Day. Repayment ties to daily sales—busy summer weekends accelerate payoff.</p>
-            <p><strong>Year-round enclosure.</strong> Your patio brings strong revenue in warm months but sits empty November–March. An enclosure with heaters would extend the season. Build-out costs $45,000. Working capital funds the project; you repay from the additional winter revenue.</p>
-            <p><strong>Permit-driven upgrade.</strong> The city requires ADA-compliant access to your patio. A ramp and pathway cost $8,000. You need to comply before renewal. Funding arrives in 48 hours so you can meet the deadline. See <Link to="/restaurant-ada-compliance-funding">restaurant ADA compliance funding</Link> for related needs.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Outdoor Dining Funding vs Paying Cash',
-        content: (
-          <>
-            <p><strong>Funding:</strong> Preserves cash for payroll, inventory, and emergencies. Repayment flexes with sales—slow days mean smaller payments. Qualification required. Cost varies by provider.</p>
-            <p><strong>Paying cash:</strong> No financing cost. Requires cash on hand. May deplete reserves needed for other expenses. Best when you have a strong cushion.</p>
-            <p>When outdoor dining can materially increase revenue, funding the investment often makes sense—you repay from the additional sales. When cash is tight and the project is optional, consider waiting until you have reserves. See <Link to="/restaurant-seasonal-cash-flow">restaurant seasonal cash flow</Link> for planning around seasonal revenue.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Key Facts',
-        content: (
-          <>
-            <ul>
-              <li>Outdoor seating can increase capacity 30–50% or more; revenue impact depends on location and season.</li>
-              <li>Funding is typically flexible-use—no need to specify outdoor dining. Use working capital or cash advance.</li>
-              <li>Apply before the season. Permits and vendor lead times can take 2–6 weeks.</li>
-            </ul>
-          </>
-        ),
-      },
-      {
-        h2: 'Summary',
-        content: (
-          <>
-            <p>Restaurant outdoor dining financing uses flexible-use working capital or cash advance to pay for furniture, heaters, enclosures, and build-out. Costs vary by scope—$5,000–$50,000+ depending on size and features. Apply before the season, receive funds in 24–48 hours, and repay as outdoor seating drives revenue. Compare options and plan for permits and lead times. See <Link to="/restaurant-funding">restaurant funding</Link> for more.</p>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-    faqItems: [
-      { q: 'What does outdoor dining financing cover?', a: 'It can cover furniture, heaters, shade structures, enclosures, decking, fencing, permits, and lighting. Restaurant owners typically use flexible-use working capital or cash advance.' },
-      { q: 'How much does restaurant outdoor dining cost?', a: 'A simple patio refresh can run $5,000–$15,000. A full build-out with enclosure can exceed $50,000. Costs vary by scope and location.' },
-      { q: 'Can I use restaurant funding for outdoor seating?', a: 'Yes. Restaurant cash advance and working capital are flexible-use and can fund outdoor dining investments. No need to specify the use.' },
-      { q: 'When should I apply for outdoor dining funding?', a: 'Before the season starts. Permits and vendor lead times can take 2–6 weeks. Apply early so you can complete the build in time for peak traffic.' },
-    ],
-  },
-  {
     path: '/restaurant-ada-compliance-funding',
     title: "Restaurant ADA Compliance Funding | Pay for Accessibility Work",
     description: 'Restaurant ADA compliance funding: how to fund accessibility upgrades required by law. Ramps, doors, restrooms, and signage when you need to comply.',
@@ -2040,7 +1816,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p><strong>Inspection finding.</strong> A health inspector notes that your restroom lacks grab bars and proper clear floor space. You have 45 days to fix it. A contractor quotes $4,200. You apply for working capital, receive funds in 48 hours, and complete the work before the deadline.</p>
             <p><strong>Lease requirement.</strong> Your landlord requires ADA upgrades before renewing your lease. A ramp and door modifications cost $12,000. You don&apos;t have that cash on hand. Funding bridges the gap so you can renew and stay in business.</p>
-            <p><strong>Larger remodel.</strong> You&apos;re renovating the dining room and decide to address accessibility at the same time. Compliance work adds $18,000 to the project. Working capital or <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> can fund the full scope. See <Link to="/restaurant-outdoor-dining-financing">outdoor dining financing</Link> when patio access is part of the scope.</p>
+            <p><strong>Larger remodel.</strong> You&apos;re renovating the dining room and decide to address accessibility at the same time. Compliance work adds $18,000 to the project. Working capital or <Link to="/restaurant-funding">equipment financing</Link> can fund the full scope. See <Link to="/restaurant-working-capital">outdoor dining financing</Link> when patio access is part of the scope.</p>
           </>
         ),
       },
@@ -2210,7 +1986,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'What Does Restaurant Rent Increase Funding Cover?',
         content: (
           <>
-            <p>Rent increase funding covers the capital needed to pay higher rent when your lease renews or your landlord raises the rate. Rent typically runs 5–10% of restaurant revenue; a 10–20% increase can add hundreds or thousands per month. There is no dedicated &quot;rent loan&quot;. Restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> (flexible-use) to cover the higher payment. For context on rent and revenue, see <Link to="/blog/restaurant-rent-increase">restaurant rent increase</Link> and <Link to="/blog/restaurant-rent-vs-revenue">restaurant rent vs revenue</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
+            <p>Rent increase funding covers the capital needed to pay higher rent when your lease renews or your landlord raises the rate. Rent typically runs 5–10% of restaurant revenue; a 10–20% increase can add hundreds or thousands per month. There is no dedicated &quot;rent loan&quot;. Restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> (flexible-use) to cover the higher payment. For context on rent and revenue, see <Link to="/restaurant-lease-too-expensive">restaurant rent increase</Link> and <Link to="/blog/restaurant-rent-vs-revenue">restaurant rent vs revenue</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
           </>
         ),
       },
@@ -2427,7 +2203,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'What Does Restaurant Refrigeration Financing Cover?',
         content: (
           <>
-            <p>Refrigeration financing covers the capital needed to purchase, replace, or repair walk-in coolers, reach-in refrigerators, and freezers. Refrigeration is essential: when it fails, product spoils and revenue stops. There is no dedicated &quot;refrigeration loan&quot;. Restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link>, <Link to="/restaurant-working-capital">working capital</Link> (flexible-use), or <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> (tied to the purchase). For emergency response steps, see <Link to="/blog/restaurant-refrigeration-emergency">restaurant refrigeration emergency</Link> and <Link to="/blog/restaurant-walk-in-freezer-emergency">restaurant walk-in freezer emergency</Link>. Compare <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link> for urgent needs.</p>
+            <p>Refrigeration financing covers the capital needed to purchase, replace, or repair walk-in coolers, reach-in refrigerators, and freezers. Refrigeration is essential: when it fails, product spoils and revenue stops. There is no dedicated &quot;refrigeration loan&quot;. Restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link>, <Link to="/restaurant-working-capital">working capital</Link> (flexible-use), or <Link to="/restaurant-funding">equipment financing</Link> (tied to the purchase). For emergency response steps, see <Link to="/blog/restaurant-refrigeration-emergency">restaurant refrigeration emergency</Link> and <Link to="/blog/restaurant-walk-in-freezer-emergency">restaurant walk-in freezer emergency</Link>. Compare <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link> for urgent needs.</p>
           </>
         ),
       },
@@ -2469,7 +2245,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>Receive funds.</strong> Flexible-use funds can arrive in 24–48 hours. Equipment financing may take 1–3 days. Speed matters when product is at risk.</li>
               <li><strong>Repay.</strong> Working capital: percentage of daily sales. Equipment financing: fixed monthly payments.</li>
             </ol>
-            <p>See <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> for the full comparison of equipment-specific vs flexible-use options.</p>
+            <p>See <Link to="/restaurant-funding">restaurant equipment financing</Link> for the full comparison of equipment-specific vs flexible-use options.</p>
           </>
         ),
       },
@@ -2544,7 +2320,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'What Does Restaurant Catering Funding Cover?',
         content: (
           <>
-            <p>Catering funding covers the capital needed to fulfill large catering orders and events before payment arrives. That includes inventory (food, supplies), additional staff, rental equipment (tents, tables, chafers), and sometimes deposits or prepayments to vendors. A large catering order might require $10,000–$50,000 or more upfront, and you may not get paid until after the event. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> can fund that gap. For deposit and cash flow strategies, see <Link to="/blog/restaurant-event-catering-capital">restaurant event catering capital</Link>, <Link to="/blog/restaurant-catering-deposit-funding">restaurant catering deposit funding</Link>, and <Link to="/restaurant-cash-flow-guide">restaurant festival and event funding</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
+            <p>Catering funding covers the capital needed to fulfill large catering orders and events before payment arrives. That includes inventory (food, supplies), additional staff, rental equipment (tents, tables, chafers), and sometimes deposits or prepayments to vendors. A large catering order might require $10,000–$50,000 or more upfront, and you may not get paid until after the event. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> can fund that gap. For deposit and cash flow strategies, see <Link to="/blog/restaurant-catering-deposit-funding">restaurant catering deposit funding</Link>, and <Link to="/restaurant-cash-flow-guide">restaurant festival and event funding</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
           </>
         ),
       },
@@ -2864,7 +2640,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'What Does Restaurant Staff Training Funding Cover?',
         content: (
           <>
-            <p>Training funding is just capital you put toward your team: onboarding programs, certifications (ServSafe, TIPS, allergen training), and ongoing development. No bank offers a dedicated &quot;training loan.&quot; Instead, restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> (flexible-use). Want cost breakdowns? See <Link to="/blog/restaurant-staff-training-cost">restaurant staff training cost</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
+            <p>Training funding is just capital you put toward your team: onboarding programs, certifications (ServSafe, TIPS, allergen training), and ongoing development. No bank offers a dedicated &quot;training loan.&quot; Instead, restaurant owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> (flexible-use). Want cost breakdowns? See <Link to="/blog/restaurant-turnover-cost">restaurant staff training cost</Link>. Compare <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
           </>
         ),
       },
@@ -3092,7 +2868,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p>Financing a food truck is rarely one expense. The capital you need depends on the stage you are in:</p>
             <ul>
-              <li><strong>Buying or building the truck.</strong> A used truck with a basic kitchen starts around $50,000; a new, fully wrapped truck with commercial-grade equipment can reach $150,000–$175,000. This is the single largest financing decision most operators make — see <Link to="/how-to-buy-a-food-truck">how to buy a food truck</Link> for the full buying guide.</li>
+              <li><strong>Buying or building the truck.</strong> A used truck with a basic kitchen starts around $50,000; a new, fully wrapped truck with commercial-grade equipment can reach $150,000–$175,000. This is the single largest financing decision most operators make.</li>
               <li><strong>Equipment and build-out.</strong> Griddles, fryers, refrigeration, a generator, POS, and the kitchen vent system can add $20,000–$50,000 if the truck does not already have them.</li>
               <li><strong>Permits, licensing, and commissary rent.</strong> Health permits, fire inspections, parking permits, and a commissary kitchen are recurring costs that hit before revenue is steady.</li>
               <li><strong>Working capital.</strong> Inventory before a big event weekend, payroll during a slow stretch, fuel, and unexpected truck or equipment repairs — the smaller, frequent costs that keep the truck running.</li>
@@ -3139,7 +2915,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
                 </tbody>
               </table>
             </div>
-            <p>For buying the truck itself, equipment financing or an SBA loan usually offers the lowest cost per dollar. For the day-to-day — restocking before a festival, covering a repair, bridging a slow week — <Link to="/restaurant-working-capital">working capital</Link> and <Link to="/restaurant-cash-advance">cash advance</Link> are faster and base approval on revenue rather than a long credit process. See <Link to="/restaurant-financing-options">restaurant financing options</Link> for how these compare in detail.</p>
+            <p>For buying the truck itself, equipment financing or an SBA loan usually offers the lowest cost per dollar. For the day-to-day — restocking before a festival, covering a repair, bridging a slow week — <Link to="/restaurant-working-capital">working capital</Link> and <Link to="/restaurant-cash-advance">cash advance</Link> are faster and base approval on revenue rather than a long credit process. See <Link to="/restaurant-funding">restaurant financing options</Link> for how these compare in detail.</p>
           </>
         ),
       },
@@ -3211,7 +2987,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>Revenue-based and online lenders</strong> — fastest for working capital and cash advance, approved on your sales rather than the truck.</li>
               <li><strong>Banks and credit unions</strong> — competitive for established owners with strong credit and time in business.</li>
             </ul>
-            <p>Rather than apply to each one by one, you can compare food truck financing options across lenders from a single application and see which structure and terms actually fit your truck and your revenue. See <Link to="/restaurant-financing-options">restaurant financing options</Link> for how the products compare.</p>
+            <p>Rather than apply to each one by one, you can compare food truck financing options across lenders from a single application and see which structure and terms actually fit your truck and your revenue. See <Link to="/restaurant-funding">restaurant financing options</Link> for how the products compare.</p>
             <CtaParagraph />
           </>
         ),
@@ -3242,158 +3018,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
     ],
   },
   {
-    path: '/restaurant-equipment-financing-guide',
-    title: 'Restaurant Equipment Financing & Loans | Rates & Terms',
-    description: 'Restaurant equipment financing and loans explained: what you can finance (ovens, walk-ins, fryers, POS), typical rates and terms, financing vs leasing, new vs used, how to qualify, and a worked example.',
-    h1: 'Restaurant Equipment Financing & Loans: Rates, Terms, and How to Qualify',
-    lead: 'A restaurant equipment loan spreads the cost of ovens, refrigeration, fryers, and POS systems over the life of the gear instead of draining your cash all at once — with the equipment itself usually serving as the collateral. This guide covers what you can finance and what it costs, the rates and terms to expect, when to finance versus lease, how lenders decide, and a worked example.',
-    datePublished: '2026-03-19',
-    dateModified: '2026-07-13',
-    sections: [
-      {
-        h2: 'What Restaurant Equipment Financing Is',
-        content: (
-          <>
-            <p><strong>Restaurant equipment financing is a loan or lease used to buy or replace kitchen and front-of-house equipment, where the equipment itself secures the debt.</strong> Because the asset is the collateral, this is usually the lowest-cost way to pay for a big piece of gear — rates run lower than unsecured <Link to="/restaurant-working-capital">working capital</Link>, and terms are matched to how long the equipment lasts.</p>
-            <p>Equipment fails at the worst times. A walk-in cooler going down or an oven dying during a Friday rush means lost revenue and an urgent bill. Financing lets you replace the gear without draining the cash you need for payroll and inventory, spreading a large one-time cost across two to five years of manageable payments.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'What You Can Finance — and What It Costs',
-        content: (
-          <>
-            <p>Almost any durable, revenue-producing equipment in a restaurant can be financed. Typical line items and price ranges:</p>
-            <ul>
-              <li><strong>Cooking equipment</strong> — commercial range or oven ($5,000–$25,000), fryers, griddles, and char-broilers.</li>
-              <li><strong>Refrigeration</strong> — walk-in cooler or freezer ($8,000–$20,000), reach-ins, and prep tables.</li>
-              <li><strong>Dishwashing and ventilation</strong> — commercial dishwasher ($3,000–$15,000) and the hood/exhaust system.</li>
-              <li><strong>POS and technology</strong> — a <Link to="/restaurant-pos-financing">POS system</Link> ($2,000–$8,000 plus monthly fees), kitchen display screens, and online-ordering hardware.</li>
-              <li><strong>Furniture, signage, and build-out</strong> — dining furniture, exterior signage, and bar equipment.</li>
-            </ul>
-            <p>Because the gear is the collateral, financing works for a single large purchase (a new walk-in) or a full kitchen build-out. For repairs and smaller, urgent fixes that are not a clean equipment purchase, a faster <Link to="/restaurant-cash-advance">cash advance</Link> or <Link to="/restaurant-equipment-repair-funding-options">equipment repair funding</Link> is often the better tool.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Equipment Financing vs. Leasing vs. Working Capital',
-        content: (
-          <>
-            <p>There is more than one way to pay for equipment, and the right choice depends on the purchase:</p>
-            <div className="comparison__table-wrap">
-              <table className="comparison__table">
-                <thead>
-                  <tr>
-                    <th>Option</th>
-                    <th>Best For</th>
-                    <th>Trade-off</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <td>Equipment loan (financing)</td>
-                    <td>Buying gear you will keep for years; the asset secures the loan</td>
-                    <td>You own it, but a down payment may be required</td>
-                  </tr>
-                  <tr>
-                    <td>Equipment lease</td>
-                    <td>Gear that dates quickly (POS, tech) or lower upfront cost</td>
-                    <td>Lower payments, but you may not own it at the end</td>
-                  </tr>
-                  <tr>
-                    <td><Link to="/restaurant-working-capital">Working capital</Link></td>
-                    <td>Repairs, mixed costs, or when speed beats lowest rate</td>
-                    <td>Faster and flexible, but costs more per dollar</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <p>The rule of thumb: <strong>finance or lease the asset, and use working capital for everything around it.</strong> Buying a $15,000 walk-in is an equipment-financing decision; covering the repair bill when it fails mid-shift is a working-capital one. See <Link to="/restaurant-financing-options">restaurant financing options</Link> for how the products compare in detail.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Restaurant Equipment Loan Rates and Terms',
-        content: (
-          <>
-            <p>A restaurant equipment loan is priced on the asset and your business profile, so terms track the useful life of the gear:</p>
-            <ul>
-              <li><strong>Term length.</strong> Most equipment loans run 24 to 60 months, matched to how long the equipment will last. A long-lived walk-in can carry a longer term than a POS system that dates in a few years.</li>
-              <li><strong>Collateral.</strong> The equipment usually secures the loan, which keeps the rate lower than unsecured borrowing and can reduce the down payment.</li>
-              <li><strong>Down payment.</strong> Some lenders finance 100% of the cost; others want 10–20% down, especially on used gear or for newer businesses.</li>
-              <li><strong>Speed.</strong> Equipment financing typically funds in a few days to two weeks — slower than a cash advance, but cheaper for a planned purchase.</li>
-            </ul>
-            <p>Match the term to the asset: financing a five-year oven over five years keeps the payment low and predictable, while stretching a short-term product to buy long-lived gear costs far more. Run the numbers on the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link> before you commit.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'New vs. Used Restaurant Equipment Financing',
-        content: (
-          <>
-            <p>Lenders treat new and used equipment differently, and it affects your options:</p>
-            <ul>
-              <li><strong>New equipment</strong> finances most easily — it has a clear value, a warranty, and a predictable useful life, so lenders offer the best terms and often 100% financing.</li>
-              <li><strong>Used equipment</strong> is cheaper up front and still financeable, but lenders weigh its age and condition. Expect a shorter term, a possible down payment, and a value based on the resale market rather than the sticker price.</li>
-            </ul>
-            <p>Used gear from a reputable dealer with service records finances far more smoothly than an as-is auction find. Either way, buying quality used equipment and financing it can be the most cash-efficient path for a newer restaurant — you preserve <Link to="/restaurant-working-capital">working capital</Link> for the day-to-day while still getting the kitchen you need.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'How to Qualify for Restaurant Equipment Financing',
-        content: (
-          <>
-            <p>Because the equipment secures the loan, qualifying is often more accessible than for unsecured funding. Lenders generally look at:</p>
-            <ol>
-              <li><strong>The equipment itself.</strong> New, standard, resaleable gear is easiest to finance because it holds value as collateral.</li>
-              <li><strong>Time in business and revenue.</strong> Established restaurants with steady card sales get the best terms; newer owners can still qualify, sometimes with a down payment or by leaning on <Link to="/funding-for-new-restaurants">startup funding</Link>.</li>
-              <li><strong>Credit.</strong> Equipment financing weighs credit more than a revenue-based cash advance does, but the collateral makes approval more forgiving than an unsecured loan.</li>
-              <li><strong>Documentation.</strong> The equipment quote or invoice, recent bank statements, and basic business details. Having these ready is the biggest factor in how fast you fund.</li>
-            </ol>
-            <CtaParagraph />
-          </>
-        ),
-      },
-      {
-        h2: 'A Real Equipment Financing Example',
-        content: (
-          <>
-            <p>Say your walk-in cooler dies and a replacement plus install runs <strong>$16,000</strong>. A typical equipment-financing structure might look like this:</p>
-            <ul>
-              <li><strong>Amount financed:</strong> $16,000, secured by the new walk-in, little or no money down.</li>
-              <li><strong>Term:</strong> 48 months, matched to the unit&apos;s expected life.</li>
-              <li><strong>Payment:</strong> a fixed monthly amount you can test against your average monthly sales before signing.</li>
-            </ul>
-            <p>Financing the unit instead of paying $16,000 in cash keeps that money available for payroll and inventory through the next slow stretch. If the cooler had failed mid-service and you needed it running that day, a faster <Link to="/restaurant-cash-advance">cash advance</Link> would bridge the gap while the equipment loan is arranged — two products doing two jobs.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'When to Finance vs. Pay Cash or Use a Cash Advance',
-        content: (
-          <>
-            <ul>
-              <li><strong>Finance it</strong> when the purchase is large, planned, and long-lived — an oven, a walk-in, a full build-out. Spreading the cost protects your cash cushion.</li>
-              <li><strong>Pay cash</strong> only for small items where financing fees would outweigh the benefit of keeping the cash.</li>
-              <li><strong>Use a <Link to="/restaurant-cash-advance">cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link></strong> when it is an emergency repair or a mixed expense that is not a clean equipment purchase, and speed matters more than the lowest rate.</li>
-            </ul>
-            <p>Most restaurants end up using a mix: equipment financing for the big planned purchases and a working-capital cushion for the repairs and surprises that a kitchen inevitably throws at you.</p>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-    faqItems: [
-      { q: 'What is restaurant equipment financing?', a: 'It is a loan or lease used to buy or replace restaurant equipment — ovens, refrigeration, fryers, POS systems — where the equipment itself serves as collateral. Because the asset secures the debt, it usually costs less than unsecured working capital, and terms are matched to the useful life of the gear, commonly 24 to 60 months.' },
-      { q: 'What credit score do you need for restaurant equipment financing?', a: 'Equipment financing weighs credit more than a revenue-based cash advance, but the collateral makes it more forgiving than an unsecured loan. Established restaurants with steady sales get the best terms; newer owners or those with lower credit can often still qualify, sometimes with a down payment or by financing new, easily resaleable equipment.' },
-      { q: 'Can you finance used restaurant equipment?', a: 'Yes. Used equipment is financeable and cheaper up front, but lenders weigh its age and condition and may offer a shorter term or ask for a down payment. Used gear from a reputable dealer with service records finances much more easily than an as-is auction purchase.' },
-      { q: 'What are typical restaurant equipment loan rates and terms?', a: 'Terms usually run 24 to 60 months, matched to how long the equipment lasts, and the gear secures the loan so rates are lower than unsecured funding. Some lenders finance 100% of the cost while others want 10 to 20 percent down, especially on used equipment or for newer businesses. Exact pricing depends on the equipment and your business profile.' },
-      { q: 'Is it better to lease or finance restaurant equipment?', a: 'Finance gear you will keep for years — you own it at the end and build equity in the asset. Lease equipment that dates quickly, like POS and technology, or when you want lower upfront cost and the flexibility to upgrade. Many restaurants finance the big long-lived items and lease the fast-changing tech.' },
-      { q: 'How fast can restaurant equipment financing fund?', a: 'Equipment financing typically funds within a few days to two weeks, since the lender verifies the equipment and your business. That is slower than a cash advance, which can fund in 24 to 48 hours — so for a true mid-shift emergency, a cash advance often bridges the gap while the equipment loan is arranged.' },
-    ],
-  },
-  {
     path: '/bar-financing',
     title: 'Bar Financing & Loans | Fund a Bar, Brewery or Nightclub',
     description: 'Bar financing and loans explained: what you can fund (build-out, liquor license, equipment, inventory), the loan options that fit, typical rates and terms, how to qualify, and a worked example for bars, breweries, and nightclubs.',
@@ -3410,7 +3034,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
             <ul>
               <li><strong>Build-out and opening costs.</strong> Bar construction, seating, and design are a large one-time spend, often financed with a term loan or an <Link to="/sba-loans-for-restaurants">SBA loan</Link>.</li>
               <li><strong>Liquor license.</strong> In many markets a license is expensive and can be financed on its own — see <Link to="/restaurant-liquor-license-financing">liquor license financing</Link>.</li>
-              <li><strong>Equipment.</strong> Draft systems, coolers, glasswashers, and POS are an <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> decision, with the gear as collateral.</li>
+              <li><strong>Equipment.</strong> Draft systems, coolers, glasswashers, and POS are an <Link to="/restaurant-funding">equipment financing</Link> decision, with the gear as collateral.</li>
               <li><strong>Inventory and working capital.</strong> Stocking beverage inventory before a big weekend, covering payroll on a slow Tuesday, and bridging seasonal swings are jobs for <Link to="/restaurant-working-capital">working capital</Link> or a <Link to="/restaurant-cash-advance">cash advance</Link>.</li>
             </ul>
             <p>Match the product to the expense and the bar funds cleanly. Mismatch them — paying for a build-out with a short-term advance — and the cost balloons.</p>
@@ -3430,12 +3054,12 @@ export const topicPagesConfig: TopicPageConfig[] = [
                 <tbody>
                   <tr><td><Link to="/sba-loans-for-restaurants">SBA loan</Link></td><td>Buying or opening a bar; lowest cost for qualified borrowers</td><td>Weeks</td></tr>
                   <tr><td><Link to="/restaurant-term-loans">Term loan</Link></td><td>Build-out and larger one-time projects</td><td>Days to weeks</td></tr>
-                  <tr><td><Link to="/restaurant-equipment-financing-guide">Equipment financing</Link></td><td>Draft systems, coolers, and bar equipment</td><td>Days to 2 weeks</td></tr>
+                  <tr><td><Link to="/restaurant-funding">Equipment financing</Link></td><td>Draft systems, coolers, and bar equipment</td><td>Days to 2 weeks</td></tr>
                   <tr><td><Link to="/restaurant-working-capital">Working capital</Link> / <Link to="/restaurant-cash-advance">cash advance</Link></td><td>Inventory, payroll, slow-night gaps</td><td>24–48 hours</td></tr>
                 </tbody>
               </table>
             </div>
-            <p>For buying an existing bar or funding a full build-out, an SBA or term loan usually offers the lowest cost per dollar. For the day-to-day — restocking before a holiday weekend, covering a slow stretch — working capital and cash advance are faster and approve on revenue rather than a long credit process. See <Link to="/restaurant-financing-options">restaurant financing options</Link> for the full comparison.</p>
+            <p>For buying an existing bar or funding a full build-out, an SBA or term loan usually offers the lowest cost per dollar. For the day-to-day — restocking before a holiday weekend, covering a slow stretch — working capital and cash advance are faster and approve on revenue rather than a long credit process. See <Link to="/restaurant-funding">restaurant financing options</Link> for the full comparison.</p>
           </>
         ),
       },
@@ -3506,118 +3130,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
     ],
   },
   {
-    path: '/coffee-shop-financing',
-    title: 'Coffee Shop Financing & Loans | Fund or Buy a Cafe',
-    description: 'Coffee shop financing and loans explained: what you can fund (espresso machines, build-out, inventory), the loan options that fit, typical rates and terms, how to qualify, and a worked example for cafes and coffee shops.',
-    h1: 'Coffee Shop Financing: Loans to Open or Grow a Cafe',
-    lead: 'A coffee shop loan can cover the espresso machines, the build-out, the first months of beans and supplies, or the working capital that carries you between busy mornings and slow afternoons. Cafes have lower entry costs than full restaurants but lean hard on a few expensive machines. This guide breaks down what coffee shop financing covers, the loan options and typical terms, how lenders evaluate a cafe, and a worked example.',
-    datePublished: '2026-07-13',
-    dateModified: '2026-07-13',
-    sections: [
-      {
-        h2: 'What Coffee Shop Financing Covers',
-        content: (
-          <>
-            <p><strong>Coffee shop financing is funding used to open, buy, or grow a cafe or coffee shop.</strong> The capital you need depends on the stage and the expense:</p>
-            <ul>
-              <li><strong>Build-out and opening.</strong> Counter, seating, plumbing for the espresso station, and design — a one-time spend usually funded with a term loan or an <Link to="/sba-loans-for-restaurants">SBA loan</Link>.</li>
-              <li><strong>Equipment.</strong> A commercial espresso machine ($5,000–$25,000), grinders, brewers, refrigeration, and a POS — an <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> decision, with the machines as collateral.</li>
-              <li><strong>Inventory and working capital.</strong> Beans, milk, cups, and syrups, plus payroll during slow afternoons — a job for <Link to="/restaurant-working-capital">working capital</Link> or a <Link to="/restaurant-cash-advance">cash advance</Link>.</li>
-              <li><strong>Roasting equipment.</strong> If you roast in-house, a roaster is a larger equipment purchase financed on its own.</li>
-            </ul>
-            <p>Because a cafe&apos;s biggest fixed costs are a handful of machines, equipment financing tends to do more of the heavy lifting than it does for a full restaurant.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Coffee Shop Loan Options Compared',
-        content: (
-          <>
-            <p>Most cafes use one or a mix of these:</p>
-            <div className="comparison__table-wrap">
-              <table className="comparison__table">
-                <thead>
-                  <tr><th>Option</th><th>Best For</th><th>Typical Speed</th></tr>
-                </thead>
-                <tbody>
-                  <tr><td><Link to="/sba-loans-for-restaurants">SBA loan</Link></td><td>Opening or buying a cafe; lowest cost for qualified borrowers</td><td>Weeks</td></tr>
-                  <tr><td><Link to="/restaurant-equipment-financing-guide">Equipment financing</Link></td><td>Espresso machines, grinders, roasters, refrigeration</td><td>Days to 2 weeks</td></tr>
-                  <tr><td><Link to="/restaurant-term-loans">Term loan</Link></td><td>Build-out and larger one-time projects</td><td>Days to weeks</td></tr>
-                  <tr><td><Link to="/restaurant-working-capital">Working capital</Link> / <Link to="/restaurant-cash-advance">cash advance</Link></td><td>Inventory, payroll, slow-season gaps</td><td>24–48 hours</td></tr>
-                </tbody>
-              </table>
-            </div>
-            <p>For the espresso machine and major equipment, financing secured by the gear is usually the lowest-cost route. For beans, milk, and payroll between busy mornings, working capital and cash advance are faster and approve on revenue. See <Link to="/restaurant-financing-options">restaurant financing options</Link> for how they compare.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Coffee Shop Loan Rates and Terms',
-        content: (
-          <>
-            <p>Terms track the structure and the asset:</p>
-            <ul>
-              <li><strong>Equipment financing</strong> for machines runs two to five years, secured by the equipment, so it prices lower than unsecured funding — often with little or no money down on new gear.</li>
-              <li><strong>SBA and term loans</strong> offer the lowest rates and longest repayment for buying or building, in exchange for more paperwork and a longer close.</li>
-              <li><strong>Working capital and cash advance</strong> cost more per dollar but fund in a day or two and flex with your sales.</li>
-            </ul>
-            <p>A practical approach for a new cafe: finance the espresso machine and build-out over their useful life, then keep a small <Link to="/restaurant-working-capital">working capital</Link> cushion for the day-to-day. Run the numbers on the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link> first.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'How to Qualify for Coffee Shop Financing',
-        content: (
-          <>
-            <p>Qualifying depends on the product:</p>
-            <ol>
-              <li><strong>Revenue and card sales.</strong> For working capital and cash advance, lenders average your last few months of sales — steady volume matters more than perfect credit.</li>
-              <li><strong>Time in business.</strong> An operating cafe with a sales record gets the best terms; a brand-new shop leans on equipment financing (secured by the machines) or an SBA startup loan.</li>
-              <li><strong>The equipment.</strong> New, standard espresso and brewing equipment is easy to finance because it holds value as collateral.</li>
-              <li><strong>Documentation.</strong> Bank statements, the equipment quote, and basic business details — having them ready is the biggest factor in funding speed.</li>
-            </ol>
-            <CtaParagraph />
-          </>
-        ),
-      },
-      {
-        h2: 'A Real Coffee Shop Financing Example',
-        content: (
-          <>
-            <p>Say you are opening a cafe and need <strong>$45,000</strong> — a $15,000 espresso setup, $20,000 of build-out, and $10,000 of opening inventory and supplies. A common structure splits it:</p>
-            <ul>
-              <li><strong>Equipment financing</strong> covers the $15,000 espresso and brewing setup, secured by the machines over a few years.</li>
-              <li><strong>An SBA or term loan</strong> covers the $20,000 build-out on a longer schedule.</li>
-              <li><strong>A working-capital cushion</strong> covers the opening inventory and the first slow weeks until morning regulars build up.</li>
-            </ul>
-            <p>Splitting the raise this way keeps each payment matched to what it funds, and preserves cash for the ramp-up period every new cafe goes through. New owners should also review <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'New vs. Existing Coffee Shop',
-        content: (
-          <>
-            <p>Your best option shifts depending on whether you are starting or buying:</p>
-            <ul>
-              <li><strong>A new cafe</strong> with no sales history usually relies on equipment financing (secured by the machines) and an SBA startup loan, since revenue-based products want a few months of card sales first.</li>
-              <li><strong>Buying an existing coffee shop</strong> that already has revenue opens up more options — an SBA acquisition loan for the purchase, plus working capital once you take over.</li>
-            </ul>
-            <p>Either way, one application can compare coffee shop financing options across lenders so you see which structure fits your cafe and your revenue. For funding by concept, see the <Link to="/restaurant-funding-by-business-type">restaurant funding by business type</Link> hub.</p>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-    faqItems: [
-      { q: 'How do you finance a coffee shop?', a: 'Coffee shops are funded with a mix: equipment financing for the espresso machine and brewing gear, an SBA or term loan for the build-out or to buy an existing cafe, and working capital or a cash advance for beans, milk, payroll, and slow-afternoon gaps. The right mix depends on the expense and your stage.' },
-      { q: 'How much does it cost to open a coffee shop?', a: 'A small cafe can open for the low tens of thousands if you keep the build-out modest, while a larger shop with extensive seating and in-house roasting costs more. The espresso machine alone runs $5,000 to $25,000. Financing spreads these costs so you preserve cash for the ramp-up.' },
-      { q: 'Can you get a loan to open a coffee shop with no revenue?', a: 'Yes, but a brand-new cafe usually relies on equipment financing (secured by the machines) or an SBA startup loan rather than revenue-based products, which want a few months of card sales first. Once the shop is generating consistent sales, working capital and cash advance options open up.' },
-      { q: 'Can you finance an espresso machine?', a: 'Yes. A commercial espresso machine is a classic equipment-financing purchase — the machine secures the loan, terms run two to five years, and new equipment often finances with little or no money down. The same applies to grinders, brewers, and roasters.' },
-      { q: 'What credit score do you need for coffee shop financing?', a: 'Equipment financing and SBA loans weigh credit more, and generally want fair-to-good credit, while revenue-based working capital and cash advance products place more weight on consistent card sales. Because the equipment secures an equipment loan, approval is often more forgiving than for unsecured funding.' },
-    ],
-  },
-  {
     path: '/restaurant-line-of-credit',
     title: 'Restaurant Line of Credit | How It Works, Rates & How to Qualify',
     description: 'Restaurant line of credit explained: how a revolving line works, line of credit vs term loan vs cash advance, typical rates and terms, how to qualify, and when a line of credit is the right tool for a restaurant.',
@@ -3652,7 +3164,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
                 </tbody>
               </table>
             </div>
-            <p>A line of credit shines for <em>recurring</em> needs because you are not re-applying every time. For a single large purchase, a term loan is usually cheaper; for the fastest possible cash, a cash advance funds in a day or two. Weighing a line against an advance specifically? See <Link to="/restaurant-mca-vs-line-of-credit">restaurant MCA vs. line of credit</Link>, and <Link to="/restaurant-financing-options">restaurant financing options</Link> for the full picture.</p>
+            <p>A line of credit shines for <em>recurring</em> needs because you are not re-applying every time. For a single large purchase, a term loan is usually cheaper; for the fastest possible cash, a cash advance funds in a day or two. Weighing a line against an advance specifically? See <Link to="/restaurant-cash-advance">restaurant MCA vs. line of credit</Link>, and <Link to="/restaurant-funding">restaurant financing options</Link> for the full picture.</p>
           </>
         ),
       },
@@ -3696,7 +3208,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
               <li><strong>Seasonal swings.</strong> Draw to stock up before a busy stretch, pay down after — see <Link to="/restaurant-seasonal-cash-flow">restaurant seasonal cash flow</Link>.</li>
               <li><strong>Inventory timing.</strong> Bridge the gap between paying vendors and the sales those goods generate.</li>
             </ul>
-            <p>For a one-time purchase like equipment or a build-out, a <Link to="/restaurant-term-loans">term loan</Link> or <Link to="/restaurant-equipment-financing-guide">equipment financing</Link> is usually the better fit. Match the tool to whether the need repeats.</p>
+            <p>For a one-time purchase like equipment or a build-out, a <Link to="/restaurant-term-loans">term loan</Link> or <Link to="/restaurant-funding">equipment financing</Link> is usually the better fit. Match the tool to whether the need repeats.</p>
           </>
         ),
       },
@@ -3717,115 +3229,6 @@ export const topicPagesConfig: TopicPageConfig[] = [
       { q: 'Line of credit or cash advance for a restaurant?', a: 'A line of credit is better for recurring, unpredictable gaps because you draw and repay repeatedly without re-applying, and pay only for what you use. A cash advance delivers a lump sum fast, repaid as a percentage of daily card sales, and suits one-time needs where speed matters most.' },
       { q: 'How do you qualify for a restaurant line of credit?', a: 'Lenders focus on consistent card sales and bank deposits, averaged over the last few months, plus time in business and overall cash-flow health. Steady revenue matters more than perfect credit, and higher, more consistent sales support a larger limit. Newer restaurants may start with working capital or a cash advance.' },
       { q: 'What are typical restaurant line of credit rates?', a: 'Rates and limits vary by lender and your revenue, but the defining feature is that you pay interest only on what you draw, not the full limit. Because the value is flexibility for recurring needs, a line is best judged on fit rather than the headline rate alone.' },
-    ],
-  },
-  {
-    path: '/how-to-buy-a-food-truck',
-    title: 'How to Buy a Food Truck | Costs, New vs Used & Financing',
-    description: 'How to buy a food truck: what a new or used truck costs, where to buy, what to inspect, turnkey vs building your own, how to finance the purchase, and the step-by-step process to get on the road.',
-    h1: 'How to Buy a Food Truck: Costs, New vs. Used, and Financing',
-    lead: 'Buying a food truck is the biggest single decision most mobile-food owners make — a used truck with a working kitchen starts around $50,000, while a new, custom-wrapped truck can reach $175,000. This guide walks through what a food truck costs, whether to buy new or used, where to find one, what to inspect before you sign, and how to finance the purchase so the payment fits your revenue.',
-    datePublished: '2026-07-13',
-    dateModified: '2026-07-13',
-    sections: [
-      {
-        h2: 'What It Costs to Buy a Food Truck',
-        content: (
-          <>
-            <p>Food truck prices vary widely with age, condition, and how the kitchen is built out:</p>
-            <ul>
-              <li><strong>Used truck, basic kitchen:</strong> $50,000–$90,000. The fastest, lowest-cost way in if the truck and equipment are sound.</li>
-              <li><strong>Used truck, fully equipped:</strong> $80,000–$120,000. A turnkey truck you can run almost immediately.</li>
-              <li><strong>New, custom-built and wrapped:</strong> $120,000–$175,000. Built to your menu and brand, but with a long build lead time.</li>
-              <li><strong>Trailer instead of a truck:</strong> often cheaper than a self-propelled truck, though you need a vehicle to tow it.</li>
-            </ul>
-            <p>Beyond the truck itself, budget for permits, a commissary kitchen, initial inventory, and a working-capital cushion for the first slow stretch. Many buyers underestimate these, so plan for more than the sticker price alone.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Buying New vs. Used',
-        content: (
-          <>
-            <p>The new-versus-used decision shapes your cost, your timeline, and how you finance it:</p>
-            <ul>
-              <li><strong>A used food truck</strong> is cheaper and available now, but you inherit its wear — mileage, an aging kitchen, and whatever the last owner skipped on maintenance. A well-documented used truck from a reputable seller is often the smartest first-truck buy.</li>
-              <li><strong>A new, custom truck</strong> is built to your exact menu and brand with fresh equipment and a warranty, but costs the most and can take months to build. Deposits often come due long before delivery.</li>
-            </ul>
-            <p>For most first-time owners, a quality used truck balances cost and speed; established operators expanding a fleet more often justify a new build. Either way, the purchase can be financed so you are not paying the full amount in cash.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'Where to Buy a Food Truck',
-        content: (
-          <>
-            <p>Trucks come from several sources, each with trade-offs:</p>
-            <ul>
-              <li><strong>Specialized food-truck builders</strong> — new custom builds to your spec; highest cost, best fit.</li>
-              <li><strong>Used-truck dealers and marketplaces</strong> — the most common source for used trucks; inventory varies widely in condition.</li>
-              <li><strong>Direct from an owner</strong> — often the best price, but you take on more inspection risk without a dealer standing behind it.</li>
-              <li><strong>Auctions</strong> — potential bargains, but usually sold as-is with little recourse.</li>
-            </ul>
-            <p>Wherever you buy, insist on a full inspection and service history before you commit — a cheap truck that needs a new generator or kitchen is not cheap.</p>
-          </>
-        ),
-      },
-      {
-        h2: 'What to Inspect Before You Buy a Used Truck',
-        content: (
-          <>
-            <p>A used food truck is two purchases in one — a vehicle and a commercial kitchen — so check both:</p>
-            <ol>
-              <li><strong>The vehicle.</strong> Engine, transmission, mileage, brakes, tires, and rust. A truck that will not run reliably cannot earn.</li>
-              <li><strong>The generator and power.</strong> Often the most expensive component to replace; confirm it runs the full kitchen under load.</li>
-              <li><strong>Kitchen equipment.</strong> Griddles, fryers, refrigeration, and the hood/vent system — test that each works and check its age.</li>
-              <li><strong>Plumbing, propane, and electrical.</strong> Leaks and code issues here can block your permits.</li>
-              <li><strong>Permit and code compliance.</strong> Confirm the truck can pass inspection in the city where you will operate; standards differ by market.</li>
-            </ol>
-            <CtaParagraph />
-          </>
-        ),
-      },
-      {
-        h2: 'How to Finance a Food Truck Purchase',
-        content: (
-          <>
-            <p>You rarely need to pay for a truck in cash. The most common ways to finance the purchase:</p>
-            <ul>
-              <li><strong>Equipment financing</strong> — the truck and kitchen secure the loan, usually the lowest-cost route, with terms of three to seven years matched to the truck&apos;s life.</li>
-              <li><strong>An SBA loan</strong> — the lowest rates and longest terms for qualified buyers, better for a larger purchase or a startup that can wait weeks to close.</li>
-              <li><strong>Working capital</strong> — once the truck is earning, a short-term line covers inventory and slow-season gaps, separate from the purchase loan.</li>
-            </ul>
-            <p>For the full breakdown of rates, terms, and how to qualify, see our guide to <Link to="/food-truck-funding">food truck financing and loans</Link>. A brand-new truck with no sales history usually leans on equipment financing or an SBA startup loan; check <Link to="/funding-for-new-restaurants">restaurant startup funding</Link> if you are just getting going.</p>
-            <div className="callout"><p>Compare food truck financing options across lenders from one application, and see the monthly payment before you buy with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.</p></div>
-          </>
-        ),
-      },
-      {
-        h2: 'Steps to Buy a Food Truck',
-        content: (
-          <>
-            <ol>
-              <li><strong>Set your budget and financing.</strong> Know what you can put down and get pre-qualified so you can move when the right truck appears.</li>
-              <li><strong>Decide new vs. used</strong> based on your budget, timeline, and menu.</li>
-              <li><strong>Shop and shortlist</strong> trucks that fit your concept and local permit requirements.</li>
-              <li><strong>Inspect thoroughly</strong> — vehicle, generator, kitchen, and compliance.</li>
-              <li><strong>Finance and close</strong>, then handle permits, the commissary agreement, and insurance.</li>
-              <li><strong>Stock and launch</strong>, keeping a working-capital cushion for the ramp-up.</li>
-            </ol>
-            <CtaParagraph />
-          </>
-        ),
-      },
-    ],
-    faqItems: [
-      { q: 'How much does it cost to buy a food truck?', a: 'A used food truck with a working kitchen starts around $50,000, a fully equipped used truck runs $80,000 to $120,000, and a new, custom-built and wrapped truck can reach $120,000 to $175,000. Beyond the truck, budget for permits, a commissary, initial inventory, and a working-capital cushion for the first slow stretch.' },
-      { q: 'Is it better to buy a new or used food truck?', a: 'For most first-time owners, a quality used truck balances cost and speed — it is cheaper and available now, though you inherit its wear. A new custom truck is built to your menu with fresh equipment and a warranty but costs the most and takes months to build. Established operators expanding a fleet more often justify a new build.' },
-      { q: 'Can you finance buying a food truck?', a: 'Yes. Most buyers finance the purchase rather than paying cash. Equipment financing (secured by the truck) is usually the lowest-cost route, an SBA loan offers the lowest rates for qualified buyers, and working capital covers inventory and slow seasons once the truck is earning. A brand-new truck with no revenue usually relies on equipment financing or an SBA startup loan.' },
-      { q: 'What should you check before buying a used food truck?', a: 'Inspect it as both a vehicle and a commercial kitchen: engine, transmission, mileage, and brakes; the generator (often the costliest part to replace); all kitchen equipment and the hood system; plumbing, propane, and electrical; and whether the truck can pass inspection in the city where you will operate. Always get service history.' },
-      { q: 'Where is the best place to buy a food truck?', a: 'Options include specialized food-truck builders for new custom trucks, used-truck dealers and online marketplaces, buying directly from an owner, and auctions. Dealers and builders cost more but offer more recourse; direct-from-owner and auctions can be cheaper but carry more inspection risk. Insist on a full inspection wherever you buy.' },
-      { q: 'How long does it take to buy a food truck?', a: 'A used, turnkey truck can be bought and on the road in weeks once financing and permits are in place. A new custom build typically takes several months, since the truck is built to your specifications and deposits often come due before delivery.' },
     ],
   },
   {
@@ -3943,7 +3346,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Restaurant Funding & Working Capital',
         content: (
           <>
-            <p>What is restaurant working capital? Money for day-to-day operations. <Link to="/restaurant-working-capital">Working capital when you need it</Link>. <Link to="/restaurant-working-capital">Working capital for restaurants</Link> gives a focused overview. What options exist? <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> explained. <Link to="/restaurant-financing-options">Restaurant financing options</Link> compared. New owners: <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link>?</p>
+            <p>What is restaurant working capital? Money for day-to-day operations. <Link to="/restaurant-working-capital">Working capital when you need it</Link>. <Link to="/restaurant-working-capital">Working capital for restaurants</Link> gives a focused overview. What options exist? <Link to="/restaurant-funding-options">Restaurant funding options</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> explained. <Link to="/restaurant-funding">Restaurant financing options</Link> compared. New owners: <Link to="/funding-for-new-restaurants">restaurant startup funding</Link>. <Link to="/how-much-can-you-qualify-for">How much can you qualify for</Link>?</p>
           </>
         ),
       },
@@ -3951,7 +3354,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Payroll, Equipment, Seasonal',
         content: (
           <>
-            <p><Link to="/restaurant-payroll-funding">Restaurant payroll funding</Link>. <Link to="/restaurant-equipment-financing-guide">Restaurant equipment financing guide</Link>. <Link to="/restaurant-seasonal-cash-flow">Restaurant seasonal cash flow</Link>. <Link to="/restaurant-emergency-funding">Restaurant emergency funding</Link>.</p>
+            <p><Link to="/restaurant-payroll-funding">Restaurant payroll funding</Link>. <Link to="/restaurant-funding">Restaurant equipment financing guide</Link>. <Link to="/restaurant-seasonal-cash-flow">Restaurant seasonal cash flow</Link>. <Link to="/restaurant-emergency-funding">Restaurant emergency funding</Link>.</p>
             <CtaParagraph />
           </>
         ),
@@ -4214,7 +3617,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p>If lag is predictable, align funding usage to that pattern rather than treating every week as emergency. For example, use short bridge funding for specific windows while building a permanent reserve through margin improvements.</p>
             <p>When comparing offers, prioritize repayment mechanics that can tolerate occasional settlement delays without penalty stress. A slightly slower but better-structured option can outperform a headline-fast offer over multiple cycles.</p>
-            <p>Related comparisons: <Link to="/restaurant-cash-advance-vs-loan">cash advance vs loan</Link>, <Link to="/restaurant-financing-options">financing options</Link>, and <Link to="/restaurant-loan-alternatives">loan alternatives</Link>.</p>
+            <p>Related comparisons: <Link to="/restaurant-cash-advance-vs-loan">cash advance vs loan</Link>, <Link to="/restaurant-funding">financing options</Link>, and <Link to="/restaurant-funding">loan alternatives</Link>.</p>
           </>
         ),
       },
@@ -4372,7 +3775,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         content: (
           <>
             <p>If the gap repeats weekly, treat it as a system problem. Use funding as bridge support while you implement reserve, scheduling, and due-date changes. Without structural updates, weekly funding dependency can become expensive.</p>
-            <p>Evaluate options with emphasis on low-week flexibility and total stress impact, not just headline speed. See <Link to="/restaurant-working-capital">working capital</Link> and <Link to="/restaurant-loan-alternatives">loan alternatives</Link> for fit comparisons.</p>
+            <p>Evaluate options with emphasis on low-week flexibility and total stress impact, not just headline speed. See <Link to="/restaurant-working-capital">working capital</Link> and <Link to="/restaurant-funding">loan alternatives</Link> for fit comparisons.</p>
           </>
         ),
       },
@@ -5080,7 +4483,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
         h2: 'Best Uses for a Restaurant Term Loan',
         content: (
           <>
-            <p><strong>Equipment and build-out.</strong> A defined, one-time cost with lasting value is the classic fit. Compare with the <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing guide</Link>, since equipment can also be financed against the asset itself.</p>
+            <p><strong>Equipment and build-out.</strong> A defined, one-time cost with lasting value is the classic fit. Compare with the <Link to="/restaurant-funding">restaurant equipment financing guide</Link>, since equipment can also be financed against the asset itself.</p>
             <p><strong>Expansion or a second location.</strong> A larger, longer-horizon investment where predictable fixed payments help you budget. See <Link to="/opening-second-restaurant-cash-flow">opening a second restaurant</Link>.</p>
             <p><strong>Refinancing high-cost debt.</strong> Replacing a merchant cash advance or stacked advances with a lower-rate term loan can cut your effective cost and turn a daily drain into a single fixed payment. See <Link to="/merchant-cash-advance-consolidation">MCA consolidation</Link>.</p>
           </>
@@ -5092,7 +4495,7 @@ export const topicPagesConfig: TopicPageConfig[] = [
           <>
             <p><strong>Term loan:</strong> lump sum, fixed payments, lower cost per dollar, slower approval. Best for planned, one-time investments. The fixed payment doesn't shrink in a slow month, so budget for that.</p>
             <p><strong>Merchant cash advance:</strong> fast (24–48 hours), repayment flexes with daily sales, but higher cost. Best for urgent, short-term gaps. See <Link to="/restaurant-cash-advance-vs-loan">cash advance vs loan</Link> and the <Link to="/restaurant-mca-calculator">MCA calculator</Link>.</p>
-            <p><strong>Line of credit:</strong> revolving: draw and repay as needed, pay interest only on what you use. Best for recurring or unpredictable gaps. See <Link to="/restaurant-mca-vs-line-of-credit">MCA vs line of credit</Link>.</p>
+            <p><strong>Line of credit:</strong> revolving: draw and repay as needed, pay interest only on what you use. Best for recurring or unpredictable gaps. See <Link to="/restaurant-cash-advance">MCA vs line of credit</Link>.</p>
             <p>For the full side-by-side, see <Link to="/restaurant-funding-options">restaurant funding options</Link>.</p>
           </>
         ),

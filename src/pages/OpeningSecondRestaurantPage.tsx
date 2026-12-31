@@ -89,7 +89,7 @@ export function OpeningSecondRestaurantPage() {
               A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can provide the lump sum or line you need to open the second location without starving the first. Repayment tied to sales can ease the burden when the new unit is still ramping. Use funding for the expansion plan you modeled, not to cover ongoing losses at the first location.
             </p>
             <p>
-              If the first location is not solid, fixing that before expanding is usually the better move. <Link to="/restaurant-loan-alternatives">Restaurant loan alternatives</Link> and <Link to="/restaurant-funding">restaurant funding</Link> compare structures. Not all applicants qualify; terms vary by provider. The best use of expansion funding is to cover the one-time and ramp costs you planned for, not to plug ongoing gaps at either location.
+              If the first location is not solid, fixing that before expanding is usually the better move. <Link to="/restaurant-funding">Restaurant loan alternatives</Link> and <Link to="/restaurant-funding">restaurant funding</Link> compare structures. Not all applicants qualify; terms vary by provider. The best use of expansion funding is to cover the one-time and ramp costs you planned for, not to plug ongoing gaps at either location.
             </p>
           </section>
 

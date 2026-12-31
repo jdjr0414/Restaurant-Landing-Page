@@ -210,7 +210,7 @@ export function MerchantCashAdvanceForRestaurantsPage() {
               Compared with traditional loans, MCA usually emphasizes speed and revenue-linked repayment over long-term
               amortization. Compared with a line of credit, MCA can be more accessible in urgent windows for some
               profiles, especially when time is short and revenue history is strong. For a deeper side-by-side, read{' '}
-              <Link to="/restaurant-mca-vs-line-of-credit">restaurant MCA vs line of credit</Link>.
+              <Link to="/restaurant-cash-advance">restaurant MCA vs line of credit</Link>.
             </p>
             <p>
               None of these products is universally best. Matching structure to cash-cycle reality is the decision that

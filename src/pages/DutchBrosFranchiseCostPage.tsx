@@ -142,7 +142,7 @@ export function DutchBrosFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do You Pay for a Drive-Thru Coffee Shop?</h2>
             <p>
-              The build-out, espresso equipment and site work are the big costs, and drive-thru pads often need site development too. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link>, and test a payment against expected sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
+              The build-out, espresso equipment and site work are the big costs, and drive-thru pads often need site development too. See <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-funding">restaurant equipment financing</Link>, and test a payment against expected sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
             </p>
           </section>
 

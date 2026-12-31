@@ -283,7 +283,7 @@ export function CostToOpenACoffeeShopPage() {
               Bellwether's ranges line up with those prices: $5,000 to $35,000 for the espresso machine, $1,500 to $8,000 per grinder, $2,000 to $20,000 for refrigeration, $1,500 to $8,000 for an ice machine and $2,000 to $15,000 for a dishwasher.
             </p>
             <p>
-              Leasing or financing equipment spreads the cost out. Joe Coffee estimates it cuts the upfront bill by $20,000 to $40,000, in exchange for a monthly payment. Bellwether says used equipment can save 30% to 50%. See our <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing guide</Link> for how equipment loans and leases work.
+              Leasing or financing equipment spreads the cost out. Joe Coffee estimates it cuts the upfront bill by $20,000 to $40,000, in exchange for a monthly payment. Bellwether says used equipment can save 30% to 50%. See our <Link to="/restaurant-funding">restaurant equipment financing guide</Link> for how equipment loans and leases work.
             </p>
           </section>
 

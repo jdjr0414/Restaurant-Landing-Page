@@ -221,7 +221,7 @@ export function BusyButBrokeRestaurantPage() {
             </p>
             <p>
               The pages on <Link to="/restaurant-funding-options">restaurant funding options</Link> and{' '}
-              <Link to="/restaurant-loan-alternatives">loan alternatives</Link> walk through structures and tradeoffs.
+              <Link to="/restaurant-funding">loan alternatives</Link> walk through structures and tradeoffs.
               If you prefer to talk it through with someone, you can also{' '}
               <a href={FIND_MATCH_URL} target="_blank" rel={AXIANT_LINK_REL}>
                 review restaurant financing options

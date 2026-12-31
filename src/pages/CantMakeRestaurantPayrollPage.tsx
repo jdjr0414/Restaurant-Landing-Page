@@ -119,7 +119,7 @@ export function CantMakeRestaurantPayrollPage() {
               These options often fund quickly—sometimes within 24–48 hours—with repayment tied to a percentage of your
               sales. That structure can help you avoid fixed payments that are hard to meet during slow weeks. The{' '}
               <Link to="/restaurant-funding-options">restaurant funding options</Link> and{' '}
-              <Link to="/restaurant-loan-alternatives">loan alternatives</Link> pages compare structures in more detail.
+              <Link to="/restaurant-funding">loan alternatives</Link> pages compare structures in more detail.
             </p>
           </section>
 

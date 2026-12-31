@@ -47,11 +47,6 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     description:
       'Restaurant funding options for working capital, equipment, payroll gaps, and emergencies. See what restaurant owners qualify for and how fast funding can arrive.',
   },
-  '/restaurant-mca-vs-line-of-credit': {
-    title: 'Restaurant MCA vs Line of Credit | Which Option Fits Best?',
-    description:
-      'In-depth comparison of restaurant MCA vs line of credit: speed, qualification, repayment flexibility, costs, and practical scenarios so owners can choose the best fit for urgent and planned needs.',
-  },
   '/same-day-restaurant-funding': {
     title: 'Quick Restaurant Funding | Same-Day & Fast Cash in 24–48 Hours',
     description:
@@ -96,16 +91,6 @@ const STATIC_META: Record<string, Omit<PageMeta, 'canonicalPath'>> = {
     title: 'Restaurant Funding Options | Compare All Your Choices',
     description:
       'Complete comparison of restaurant funding options: cash advance vs working capital vs loans vs equipment financing. Speed, cost, qualification, and when each fits.',
-  },
-  '/restaurant-loan-alternatives': {
-    title: 'Restaurant Loan Alternatives | When Banks Say No',
-    description:
-      "Restaurant loan alternatives: cash advance, working capital, and other options when a bank loan isn't right or available.",
-  },
-  '/restaurant-equipment-financing-guide': {
-    title: 'Restaurant Equipment Financing & Loans | Rates & Terms',
-    description:
-      'Restaurant equipment financing and loans explained: what you can finance (ovens, walk-ins, fryers, POS), typical rates and terms, financing vs leasing, new vs used, how to qualify, and a worked example.',
   },
   '/restaurant-funding-by-business-type': {
     title: 'Restaurant Funding by Business Type | Food Trucks, Pizzerias, Bars & More',
@@ -531,7 +516,6 @@ export function getAllPaths(): string[] {
     '/restaurant-cash-advance',
     '/restaurant-working-capital',
     '/restaurant-funding',
-    '/restaurant-mca-vs-line-of-credit',
     '/same-day-restaurant-funding',
     '/bad-credit-restaurant-funding',
     '/restaurant-inventory-financing-fast',

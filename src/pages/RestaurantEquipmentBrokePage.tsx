@@ -70,7 +70,7 @@ export function RestaurantEquipmentBrokePage() {
               A walk-in that does not hold temperature wastes product and risks health violations. A broken oven or fryer means you cannot execute the menu. Duct tape fixes might last a week, or fail at the busiest moment. Emergency repairs often cost more than scheduled service, and lost sales during an unexpected closure can wipe out months of margin.
             </p>
             <p>
-              The real cost is not just the repair bill. It is spoiled inventory, comped meals, lost shifts, and the stress of scrambling. Understanding that helps you justify finding a way to fund the fix instead of hoping the problem goes away. The <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing guide</Link> covers loans and leases; here we focus on the “broke right now” scenario and fast options like a <Link to="/restaurant-cash-advance">restaurant cash advance</Link>.
+              The real cost is not just the repair bill. It is spoiled inventory, comped meals, lost shifts, and the stress of scrambling. Understanding that helps you justify finding a way to fund the fix instead of hoping the problem goes away. The <Link to="/restaurant-funding">restaurant equipment financing guide</Link> covers loans and leases; here we focus on the “broke right now” scenario and fast options like a <Link to="/restaurant-cash-advance">restaurant cash advance</Link>.
             </p>
           </section>
 

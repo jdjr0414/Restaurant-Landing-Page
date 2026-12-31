@@ -3,11 +3,8 @@
  * Used by App.tsx for <Route> definitions without importing the heavy topic content module.
  */
 export const TOPIC_ROUTE_PATHS: string[] = [
-  '/restaurant-equipment-financing-guide',
   '/bar-financing',
-  '/coffee-shop-financing',
   '/restaurant-line-of-credit',
-  '/how-to-buy-a-food-truck',
   '/how-to-buy-a-restaurant',
   '/restaurant-business-loan',
   '/restaurant-payroll-funding',
@@ -18,14 +15,12 @@ export const TOPIC_ROUTE_PATHS: string[] = [
   '/restaurant-inventory-funding',
   '/why-restaurants-run-out-of-cash',
   '/restaurant-cash-advance-vs-loan',
-  '/restaurant-financing-options',
   '/restaurant-expansion-funding',
   '/how-much-can-you-qualify-for',
   '/restaurant-revenue-based-financing',
   '/restaurant-grants-and-non-repayment-funding',
   '/restaurant-pos-financing',
   '/restaurant-liquor-license-financing',
-  '/restaurant-outdoor-dining-financing',
   '/restaurant-ada-compliance-funding',
   '/restaurant-tax-season-funding',
   '/restaurant-rent-increase-funding',

@@ -167,8 +167,7 @@ export function OccupancyCostCalculatorPage() {
               A high occupancy cost ratio is one of the structural reasons restaurants run short on cash even with strong
               sales, because fixed rent doesn&apos;t flex when a slow month hits. If your ratio is high, the fix is usually growing
               sales per square foot, renegotiating the lease, or bridging seasonal gaps with the right funding rather than a
-              high-cost cash advance. See our guides on{' '}
-              <a href="/blog/restaurant-occupancy-cost-ratio">restaurant occupancy cost</a> and{' '}
+              high-cost cash advance. See our guide to{' '}
               <a href="/restaurant-working-capital">restaurant working capital</a>.
             </p>
             <div id="faq">
