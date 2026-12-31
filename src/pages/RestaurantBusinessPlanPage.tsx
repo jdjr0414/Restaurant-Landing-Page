@@ -206,7 +206,7 @@ export function RestaurantBusinessPlanPage() {
           <section className="prose-block">
             <h2>What Do Lenders Look for in a Restaurant Business Plan?</h2>
             <p>
-              The SBA says your financial projections should show that the business will be stable and profitable, and that investors want to feel confident they will see a return. Its startup cost guide also notes that poor credit history is one of the main reasons small business loan applications are declined, and that an SBA-guaranteed loan can help when a regular bank loan is hard to get because the guarantee reduces the bank's risk. Read <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link>, and run your requested amount through the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link> so the loan payment in your projections is real.
+              The SBA says your financial projections should show that the business will be stable and profitable, and that investors want to feel confident they will see a return. Its startup cost guide also notes that poor credit history is one of the main reasons small business loan applications are declined, and that an SBA-guaranteed loan can help when a regular bank loan is hard to get because the guarantee reduces the bank's risk. Read <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link> and <Link to="/restaurant-funding">restaurant equipment financing</Link>, and run your requested amount through the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link> so the loan payment in your projections is real.
             </p>
           </section>
 

@@ -34,7 +34,7 @@
 /blog/restaurant-funding-minneapolis /restaurant-funding 301
 
 # Round 3 - equipment-financing topic page (duplicates the pillar)
-/restaurant-equipment-financing /restaurant-equipment-financing-guide 301
+/restaurant-equipment-financing /restaurant-funding 301
 
 # Round 3 - off-topic/deeply buried blog posts
 /blog/restaurant-profit-loss-reading /restaurant-cash-flow-guide 301
@@ -114,3 +114,77 @@
 # ROG-P001 (2026-12-13): thin duplicate stubs merged into the stronger page on the same topic
 /restaurant-startup-funding /funding-for-new-restaurants 301
 /restaurant-working-capital-guide /restaurant-working-capital 301
+
+# ROG-P002 (2026-12-31): 72 pages with 0 Google impressions in 90 days merged into the closest page on the same topic
+/blog/how-restaurant-owners-use-working-capital /restaurant-working-capital 301
+/blog/restaurant-accounts-payable-strategy /blog/restaurant-accounting-software 301
+/blog/restaurant-back-of-house-staffing /blog/restaurant-labor-cost-percentage 301
+/blog/restaurant-behind-on-rent-what-to-do /restaurant-lease-too-expensive 301
+/blog/restaurant-break-even-analysis /blog/restaurant-gross-profit-guide 301
+/blog/restaurant-breakfast-restaurant-funding /restaurant-funding-by-business-type 301
+/blog/restaurant-busy-season-preparation /restaurant-slow-season-cash-flow 301
+/blog/restaurant-calorie-labeling /blog/restaurant-zoning-permits 301
+/blog/restaurant-coffee-shop-funding /cost-to-open-a-coffee-shop 301
+/blog/restaurant-commercial-dishwasher-repair /restaurant-equipment-broke-no-money 301
+/blog/restaurant-commercial-refrigerator-cost /restaurant-equipment-broke-no-money 301
+/blog/restaurant-commercial-water-heater-repair /restaurant-equipment-broke-no-money 301
+/blog/restaurant-concept-pivot-funding /restaurant-working-capital 301
+/blog/restaurant-cooking-class-revenue /blog/restaurant-catering-revenue-stream 301
+/blog/restaurant-corporate-catering-income /blog/restaurant-catering-revenue-stream 301
+/blog/restaurant-credit-card-cash-flow-delay /restaurant-credit-card-deposit-delay-funding 301
+/blog/restaurant-cross-training-staff /blog/restaurant-labor-cost-percentage 301
+/blog/restaurant-days-cash-on-hand /restaurant-cash-flow-guide 301
+/blog/restaurant-employee-health-insurance /blog/restaurant-workers-comp-cost 301
+/blog/restaurant-event-catering-capital /restaurant-catering-funding 301
+/blog/restaurant-flood-damage-recovery /restaurant-emergency-funding 301
+/blog/restaurant-food-handler-certification /blog/restaurant-zoning-permits 301
+/blog/restaurant-fryer-replacement-cost /restaurant-equipment-broke-no-money 301
+/blog/restaurant-funding-atlanta /restaurant-funding 301
+/blog/restaurant-funding-chicago /restaurant-funding 301
+/blog/restaurant-funding-dallas /restaurant-funding 301
+/blog/restaurant-funding-los-angeles /restaurant-funding 301
+/blog/restaurant-funding-nashville /restaurant-funding 301
+/blog/restaurant-funding-new-york /restaurant-funding 301
+/blog/restaurant-funding-portland /restaurant-funding 301
+/blog/restaurant-funding-seattle /restaurant-funding 301
+/blog/restaurant-gift-card-program-strategy /blog/restaurant-catering-revenue-stream 301
+/blog/restaurant-hiring-cost /blog/restaurant-turnover-cost 301
+/blog/restaurant-ice-machine-repair-cost /restaurant-equipment-broke-no-money 301
+/blog/restaurant-italian-restaurant-funding /restaurant-funding-by-business-type 301
+/blog/restaurant-kitchen-fire-recovery /restaurant-emergency-funding 301
+/blog/restaurant-labor-shortage-funding /blog/restaurant-turnover-cost 301
+/blog/restaurant-make-payroll-friday /cant-make-restaurant-payroll 301
+/blog/restaurant-merchandise-revenue /blog/restaurant-catering-revenue-stream 301
+/blog/restaurant-mexican-restaurant-funding /restaurant-funding-by-business-type 301
+/blog/restaurant-minimum-wage-cash-flow /blog/restaurant-tip-credit-explained 301
+/blog/restaurant-occupancy-cost-ratio /restaurant-occupancy-cost-calculator 301
+/blog/restaurant-outdoor-patio-permit /blog/restaurant-zoning-permits 301
+/blog/restaurant-payroll-gap /cant-make-restaurant-payroll 301
+/blog/restaurant-pest-control-costs /blog/restaurant-health-department-failed-inspection 301
+/blog/restaurant-power-outage-loss /restaurant-emergency-funding 301
+/blog/restaurant-pre-opening-costs /blog/restaurant-opening-costs-breakdown 301
+/blog/restaurant-qr-code-menu /blog/restaurant-local-seo-guide 301
+/blog/restaurant-rent-increase /restaurant-lease-too-expensive 301
+/blog/restaurant-retention-bonus /blog/restaurant-turnover-cost 301
+/blog/restaurant-scheduling-software-guide /blog/restaurant-labor-cost-percentage 301
+/blog/restaurant-scheduling-strategy /blog/restaurant-labor-cost-percentage 301
+/blog/restaurant-seafood-restaurant-cash-flow /restaurant-funding-by-business-type 301
+/blog/restaurant-slow-season-survival /restaurant-slow-season-cash-flow 301
+/blog/restaurant-staff-training-cost /blog/restaurant-turnover-cost 301
+/blog/restaurant-steakhouse-funding /restaurant-funding-by-business-type 301
+/blog/restaurant-summer-2026-cash-flow-guide /restaurant-slow-season-cash-flow 301
+/blog/restaurant-table-turnover-strategy /blog/restaurant-kpi-guide 301
+/blog/restaurant-theft-recovery /restaurant-emergency-funding 301
+/blog/restaurant-tourism-seasonal /restaurant-slow-season-cash-flow 301
+/blog/restaurant-upselling-training /blog/restaurant-kpi-guide 301
+/blog/restaurant-vegan-plant-based-funding /restaurant-funding-by-business-type 301
+/blog/restaurant-vendor-cut-off-credit /restaurant-cash-flow-problems 301
+/blog/restaurant-walk-in-cooler-broke-what-to-do /restaurant-equipment-broke-no-money 301
+/blog/restaurant-walk-in-cooler-maintenance /restaurant-equipment-broke-no-money 301
+/coffee-shop-financing /cost-to-open-a-coffee-shop 301
+/how-to-buy-a-food-truck /food-truck-funding 301
+/restaurant-equipment-financing-guide /restaurant-funding 301
+/restaurant-financing-options /restaurant-funding 301
+/restaurant-loan-alternatives /restaurant-funding 301
+/restaurant-mca-vs-line-of-credit /restaurant-cash-advance 301
+/restaurant-outdoor-dining-financing /restaurant-working-capital 301

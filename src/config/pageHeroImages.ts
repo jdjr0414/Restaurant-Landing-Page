@@ -16,8 +16,6 @@ export const PAGE_HERO_IMAGES: Record<string, string> = {
   // Pillar pages
   '/restaurant-cash-flow-guide': `https://images.unsplash.com/photo-1758835382995-acc5e2592d6e?${Q}`,
   '/restaurant-funding-options': `https://images.unsplash.com/photo-1763994682440-6e596fce21b5?${Q}`,
-  '/restaurant-loan-alternatives': `https://images.unsplash.com/photo-1667388969250-1c7220bf3f37?${Q}`,
-  '/restaurant-equipment-financing-guide': `https://images.unsplash.com/photo-1729394405518-eaf2a0203aa7?${Q}`,
 
   // Topic pages - each unique
   '/restaurant-payroll-funding': `https://images.unsplash.com/photo-1538333581680-29dd4752ddf2?${Q}`,
@@ -28,7 +26,6 @@ export const PAGE_HERO_IMAGES: Record<string, string> = {
   '/restaurant-inventory-funding': `https://images.unsplash.com/photo-1514939771107-60b853a2ebdd?${Q}`,
   '/why-restaurants-run-out-of-cash': `https://images.unsplash.com/photo-1568901346375-23c9450c58cd?${Q}`,
   '/restaurant-cash-advance-vs-loan': `https://images.unsplash.com/photo-1414235077428-338989a2e8c0?${Q}`,
-  '/restaurant-financing-options': `https://images.unsplash.com/photo-1769208053961-567c81c9def0?${Q}`,
   '/restaurant-expansion-funding': `https://images.unsplash.com/photo-1758245475662-09d75f1f230a?${Q}`,
   '/how-much-can-you-qualify-for': `https://images.unsplash.com/photo-1494346480775-936a9f0d0877?${Q}`,
   '/food-truck-funding': `https://images.unsplash.com/photo-1526069631228-723c945bea6b?${Q}`,

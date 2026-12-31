@@ -220,7 +220,7 @@ export function DunkinFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do Dunkin' Franchisees Pay for the Build-Out?</h2>
             <p>
-              With building, site and equipment lines that can reach well over $1 million for a freestanding unit, most franchisees combine cash with a loan. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-term-loans">restaurant term loans</Link>, <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, and check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
+              With building, site and equipment lines that can reach well over $1 million for a freestanding unit, most franchisees combine cash with a loan. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-term-loans">restaurant term loans</Link>, <Link to="/restaurant-funding">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, and check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>.
             </p>
           </section>
 

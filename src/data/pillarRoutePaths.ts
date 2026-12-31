@@ -6,6 +6,5 @@ export const PILLAR_ROUTE_PATHS: string[] = [
   '/restaurant-cash-flow-problems',
   '/restaurant-cash-flow-guide',
   '/restaurant-funding-options',
-  '/restaurant-loan-alternatives',
   '/restaurant-funding-by-business-type',
 ];

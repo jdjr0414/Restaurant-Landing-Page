@@ -67,7 +67,7 @@ export function RestaurantSlowSeasonPage() {
               If you have already cut what you can and still face a gap before traffic returns, short-term funding may be appropriate. A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or other <Link to="/restaurant-funding">restaurant funding</Link> can provide funds quickly, with repayment often tied to sales—so when you are slow, payments are lower. That structure can make it easier to get through the dip without missing rent or payroll.
             </p>
             <p>
-              Use the money to cover essential costs during the slow period, not to expand or take on new debt. The goal is to reach the other side with your team and key vendor relationships intact. For more on comparing options, see <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-loan-alternatives">loan alternatives</Link>.
+              Use the money to cover essential costs during the slow period, not to expand or take on new debt. The goal is to reach the other side with your team and key vendor relationships intact. For more on comparing options, see <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-funding">loan alternatives</Link>.
             </p>
           </section>
 

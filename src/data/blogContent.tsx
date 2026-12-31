@@ -29,18 +29,18 @@ const RELATED_LINKS_POOL: { path: string; anchor: string }[] = [
   { path: '/restaurant-funding-options', anchor: 'restaurant funding options' },
   { path: '/blog/restaurant-equipment-repair-cost', anchor: 'restaurant equipment repair costs' },
   { path: '/restaurant-emergency-funding', anchor: 'restaurant emergency funding' },
-  { path: '/blog/restaurant-slow-season-survival', anchor: 'restaurant slow season survival' },
+  { path: '/restaurant-slow-season-cash-flow', anchor: 'restaurant slow season survival' },
   { path: '/restaurant-working-capital', anchor: 'restaurant working capital' },
   { path: '/restaurant-inventory-funding', anchor: 'restaurant inventory funding' },
   { path: '/blog/restaurant-refrigeration-emergency', anchor: 'restaurant refrigeration emergency' },
-  { path: '/blog/restaurant-payroll-gap', anchor: 'restaurant payroll funding' },
+  { path: '/cant-make-restaurant-payroll', anchor: 'restaurant payroll funding' },
   { path: '/restaurant-seasonal-cash-flow', anchor: 'restaurant seasonal cash flow' },
   { path: '/blog/how-restaurants-handle-seasonal-cash-flow', anchor: 'seasonal cash flow' },
   { path: '/blog/restaurant-cash-flow-mistakes', anchor: 'restaurant cash flow mistakes' },
-  { path: '/blog/restaurant-busy-season-preparation', anchor: 'busy season preparation' },
+  { path: '/restaurant-slow-season-cash-flow', anchor: 'busy season preparation' },
   { path: '/restaurant-cash-advance-vs-loan', anchor: 'restaurant cash advance vs loan' },
   { path: '/blog/restaurant-payroll-stress', anchor: 'restaurant payroll stress' },
-  { path: '/blog/restaurant-tourism-seasonal', anchor: 'restaurant tourism and seasonal traffic' },
+  { path: '/restaurant-slow-season-cash-flow', anchor: 'restaurant tourism and seasonal traffic' },
   { path: '/blog/restaurant-wine-beer-program', anchor: 'restaurant wine and beer program funding' },
   { path: '/blog/restaurant-gift-card-sales', anchor: 'restaurant gift card sales' },
   { path: '/blog/restaurant-hvac-restaurant', anchor: 'restaurant HVAC' },
@@ -224,7 +224,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
         <h3>What can restaurant working capital be used for?</h3>
         <p>Common uses include payroll, inventory, equipment, repairs, seasonal cash flow, and growth initiatives. Use is typically flexible.</p>
         <h3>Is working capital the same as a loan?</h3>
-        <p>Not always. A restaurant cash advance is one form of working capital with different qualification and repayment than a traditional loan. <Link to="/restaurant-cash-advance-vs-loan">Compare restaurant cash advance vs loan</Link> to see what fits your situation. For more on payroll and seasonal gaps, see <Link to="/blog/restaurant-payroll-gap">restaurant payroll funding</Link> and <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>.</p>
+        <p>Not always. A restaurant cash advance is one form of working capital with different qualification and repayment than a traditional loan. <Link to="/restaurant-cash-advance-vs-loan">Compare restaurant cash advance vs loan</Link> to see what fits your situation. For more on payroll and seasonal gaps, see <Link to="/cant-make-restaurant-payroll">restaurant payroll funding</Link> and <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>.</p>
         <CtaBlock />
       </>
     ),
@@ -308,7 +308,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     ),
     'how-restaurants-handle-seasonal-cash-flow': (
       <>
-        <p>Seasonal cash flow is a reality for many restaurants. Busy summers, holiday rushes, and slow winters create uneven revenue. Here's how operators handle seasonal cash flow and when funding can help. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>, <Link to="/blog/restaurant-busy-season-preparation">busy season preparation</Link>, and <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link>.</p>
+        <p>Seasonal cash flow is a reality for many restaurants. Busy summers, holiday rushes, and slow winters create uneven revenue. Here's how operators handle seasonal cash flow and when funding can help. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>, <Link to="/restaurant-slow-season-cash-flow">busy season preparation</Link>, and <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link>.</p>
         <h2>Why Restaurants Face Seasonal Swings</h2>
         <p>Weather, tourism, and holidays all affect foot traffic and sales. Fixed costs—rent, payroll, utilities—don't drop when revenue does. That gap is one of the most common restaurant cash flow problems.</p>
         <h2>Planning Ahead</h2>
@@ -333,7 +333,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
         <h2>Equipment and Build-Out Financing</h2>
         <p>Some lenders specialize in restaurant equipment financing or build-out loans. Terms and eligibility vary. It's worth comparing multiple options.</p>
         <h2>What to Prepare</h2>
-        <p>Have bank statements, sales records, and a clear picture of how you'll use the funds. Not all applicants qualify; having your information ready can speed the process. Compare with <Link to="/blog/restaurant-expansion-financing-guide">restaurant expansion financing</Link>, <Link to="/blog/restaurant-pre-opening-costs">restaurant pre-opening costs</Link>, and <Link to="/blog/restaurant-pop-up-funding">restaurant pop-up funding</Link> for temporary or mobile concepts.</p>
+        <p>Have bank statements, sales records, and a clear picture of how you'll use the funds. Not all applicants qualify; having your information ready can speed the process. Compare with <Link to="/blog/restaurant-expansion-financing-guide">restaurant expansion financing</Link>, <Link to="/blog/restaurant-opening-costs-breakdown">restaurant pre-opening costs</Link>, and <Link to="/blog/restaurant-pop-up-funding">restaurant pop-up funding</Link> for temporary or mobile concepts.</p>
         <h2>Frequently Asked Questions</h2>
         <h3>Can a new restaurant get a cash advance?</h3>
         <p>Some providers work with newer restaurants that have sufficient sales history. Requirements vary.</p>
@@ -344,13 +344,13 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     ),
     'manage-restaurant-payroll-during-slow-seasons': (
       <>
-        <p>Keeping staff paid during slow seasons is one of the biggest challenges for restaurant owners. Payroll doesn&apos;t stop when revenue drops. Here&apos;s how to manage restaurant payroll during slow seasons and when funding can help. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> and <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link> for related challenges.</p>
+        <p>Keeping staff paid during slow seasons is one of the biggest challenges for restaurant owners. Payroll doesn&apos;t stop when revenue drops. Here&apos;s how to manage restaurant payroll during slow seasons and when funding can help. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> and <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link> for related challenges.</p>
         <h2>Why Payroll Is Hard in Slow Periods</h2>
         <p>Labor is usually one of your largest costs. When traffic and sales decline, you may not have enough cash on hand to cover paychecks. Cutting hours or staff isn&apos;t always possible or desirable. The timing mismatch—revenue uneven, payday fixed—drives much of this; see <Link to="/restaurant-cash-flow-guide">restaurant cash flow timing mismatch</Link>.</p>
         <h2>Planning and Reserves</h2>
         <p>Setting aside cash during busy periods and forecasting payroll needs can help. So can adjusting schedules and labor costs where possible. Plan for seasonal swings with <Link to="/blog/restaurant-seasonal-budget-planning">restaurant seasonal budget planning</Link>. Many owners also use <Link to="/restaurant-cash-advance">restaurant payroll funding</Link> or working capital to cover payroll during dips.</p>
         <h2>Using Funding for Payroll</h2>
-        <p>A restaurant cash advance or short-term working capital product can provide funds specifically for payroll. Repayment tied to sales can make it easier to manage when revenue is lower. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> for more on bridging slow periods.</p>
+        <p>A restaurant cash advance or short-term working capital product can provide funds specifically for payroll. Repayment tied to sales can make it easier to manage when revenue is lower. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> for more on bridging slow periods.</p>
         <h2>Frequently Asked Questions</h2>
         <h3>How do restaurants pay staff during slow seasons?</h3>
         <p>Many rely on reserves, cost cuts, or short-term funding to bridge the gap until business picks up.</p>
@@ -393,66 +393,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <div className="article-cta article-cta--refrigeration">
         <p><strong>Facing a refrigeration emergency?</strong> Equipment failures can cost thousands. Before exploring external options, compare our guides on <Link to="/restaurant-cash-advance">restaurant cash advance</Link>, <Link to="/restaurant-working-capital">restaurant working capital</Link>, and <Link to="/restaurant-funding">restaurant funding options</Link> to understand what might fit your situation.</p>
       </div>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-payroll-gap': (
-    <>
-      <p>Payroll is one of the biggest fixed costs you carry. Payday is coming, and your account is short. Maybe last week was slow. Maybe a deposit hasn't landed yet, or something broke and ate the cushion. Whatever the reason, it's a real problem. Miss payroll and you lose the trust of your staff, you can run afoul of labor laws, and good people start looking elsewhere. Here's what owners actually do when the cash isn't there, and the options worth knowing.</p>
-      <h2>Why Payroll Gaps Happen</h2>
-      <p>Restaurant revenue is uneven. A slow Tuesday, a rainy weekend, a holiday that empties the dining room. Any of these can leave you short on payday. Meanwhile card deposits take 2 to 3 days to reach your account, and <Link to="/blog/restaurant-credit-card-deposits-delayed">restaurant credit card deposits delayed</Link> walks through how that lag bites. Rent, utilities, and vendor bills won't wait for it. That mismatch, money out before money in, is one of the main drivers behind <Link to="/blog/restaurant-payroll-stress">restaurant payroll stress</Link>. See <Link to="/restaurant-cash-flow-guide">restaurant cash flow timing mismatch</Link> and <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can't make payroll</Link>. Once you know why the gaps open up, you can usually keep them from turning into a disaster.</p>
-      <h3>The Payroll Calendar Trap</h3>
-      <p>Biweekly payroll runs on a fixed schedule. Your sales don't. Weekend rushes, holiday lulls, and seasonal swings make the money lumpy and hard to predict. When a big weekend lands right after payday, last week's revenue may already be gone, spent on bills. That's the gap where a lot of owners get stuck.</p>
-      <h2>What Owners Do When They Can&apos;t Make Payroll</h2>
-      <p>Some owners reach into personal savings. Some ask staff to wait a few days, which dents trust and can cross labor laws. Plenty turn to <Link to="/restaurant-working-capital">restaurant working capital</Link> or a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> to cover the gap. Those can get money in your hands fast, in days rather than weeks. If slow seasons are part of the picture, here's how restaurants survive <Link to="/blog/restaurant-slow-season-survival">slow seasons without running out of cash</Link>. For payroll specifically, look at <Link to="/restaurant-payroll-funding">restaurant payroll funding</Link> options.</p>
-      <h2>How Restaurant Funding Helps With Payroll</h2>
-      <p><Link to="/restaurant-funding">Restaurant funding options</Link> are usually flexible in how you spend them, and payroll is one of the most common reasons owners reach for them. When repayment moves with your daily sales, it tends to be easier to live with than a fixed loan payment in a month that swings. Not everyone qualifies, and terms differ from one provider to the next. Still, if payday is here and the cash isn't, it's worth seeing what's available.</p>
-      <h3>What to Look For in Payroll Funding</h3>
-      <p>Speed is the whole game when payday is days out. Look for decisions the same day or the next, with funding in 24 to 48 hours. <Link to="/blog/how-long-restaurant-funding-takes">How long restaurant funding takes</Link> breaks down the timelines. Repayment that bends with your sales eases the squeeze on a slow week. Compare providers carefully. Some work mostly with restaurants and already get that your revenue rises and falls with the season. When a slow stretch is what's driving the gap, see <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">manage restaurant payroll during slow seasons</Link>. Having an application on file before you need the money can shave days off the process later.</p>
-      <h2>Planning Ahead for Payroll</h2>
-      <p>Stashing cash during your busy stretches helps. So does a sharper forecast that shows the gaps before they arrive, which is what <Link to="/restaurant-cash-flow-guide">restaurant cash flow forecasting</Link> is for. When the reserve runs thin, knowing your funding options ahead of time lets you move fast instead of scrambling. Map out the seasonal swings with <Link to="/blog/restaurant-seasonal-budget-planning">restaurant seasonal budget planning</Link>.</p>
-      <p>Lay your payroll calendar next to your usual sales pattern. Spot a risky week early, say payday landing right after a dead stretch, and you can plan for it. Some owners line up a small <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> line ahead of the busy season so it's there if they need it. The point is simple. Don't get caught flat-footed on payday.</p>
-      <h2>Bottom Line</h2>
-      <p>Payroll gaps come down to uneven revenue meeting fixed bills. Your best defense is a forecast, a reserve, and funding options you've already scoped out. When a gap does open, <Link to="/restaurant-funding">restaurant funding</Link> can bridge it fast, often in 24 to 48 hours. Repayment that tracks your daily sales is usually gentler than a fixed loan when the month swings. Not everyone qualifies, and terms vary. But if payday is here and the money isn't, looking at your options beats waiting it out.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>What do restaurant owners do when they can&apos;t make payroll?</h3>
-      <p>Many lean on reserves, talk to staff, or pull in short-term funding like a restaurant cash advance or working capital to cover the gap until revenue shows up. Scoping out funding before a crisis hits gives you room to compare providers and have money lined up as payday nears.</p>
-      <h3>When should I explore funding for payroll?</h3>
-      <p>The moment you spot a gap coming. If your forecast says payday could be tight, whether from a slow week, a delayed deposit, or a surprise bill, start looking. Funding that takes 24 to 48 hours does you no good if you wait until the day before. Get ahead of it when you can.</p>
-      <h3>Can restaurant funding help with payroll?</h3>
-      <p>Yes. Restaurant funding and working capital products are often flexible-use and commonly used for payroll when revenue is temporarily short.</p>
-      <h3>How fast can I get funding for restaurant payroll?</h3>
-      <p>Some restaurant funding options offer same-day or next-day decisions and funds in 24–48 hours, which can help when payday is approaching.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-slow-season-survival': (
-    <>
-      <p>Traffic drops after the holidays, through a quiet summer, in a dead January. When it does, revenue can fall 30 to 50 percent or more. Rent, payroll, and utilities stay right where they were. That's where a lot of owners get into trouble. Getting through a slow season takes planning, tight cost control, and sometimes a bridge to the next rush. Here's how restaurants do it without running the account dry. See <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link>, <Link to="/blog/restaurant-tourism-seasonal">restaurant tourism and seasonal traffic</Link>, and <Link to="/blog/restaurant-busy-season-preparation">busy season preparation</Link> for the flip side.</p>
-      <h2>Why Slow Seasons Hurt Restaurants</h2>
-      <p>Fixed costs don't shrink just because sales did. Rent is still due. The lights stay on. You keep a minimum crew on the schedule. Inventory can spoil before it sells. That gap, lower revenue against expenses that won't budge, is where a lot of cash flow trouble starts. In the worst cases it ends in <Link to="/blog/restaurant-closing-due-to-cash-flow">restaurant closing due to cash flow</Link>. Surviving the slow stretch takes a mix of prep, cost control, and sometimes a bridge to the next busy run.</p>
-      <h2>Preparing Before the Slow Season</h2>
-      <p>Build a reserve while business is good. Cut the spending you don't need. Renegotiate with suppliers where you can. And know your options. <Link to="/restaurant-working-capital">Restaurant working capital</Link> and a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can bridge the gap when you need cash before the next rush. Restocking before traffic comes back takes cash too, so look at <Link to="/restaurant-inventory-funding">restaurant inventory funding</Link> and our guide to <Link to="/restaurant-seasonal-cash-flow">restaurant seasonal cash flow</Link> for more on getting through the lean weeks. When payroll lands during a dip, see <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link> and <Link to="/restaurant-cash-flow-guide">restaurant January slow</Link>.</p>
-      <h3>When to Start Preparing</h3>
-      <p>Don't wait for traffic to fall off. Pull last year's numbers and pin down your slow spots, whether that's January, the post-holiday summer, or just quiet weekdays. Start tucking cash away during your busiest months. Even a small reserve takes the edge off when sales dip. If you can see a slow period coming and the account is already thin, look at <Link to="/restaurant-funding">restaurant funding</Link> options before you actually need them.</p>
-      <h2>Using Restaurant Funding During Slow Seasons</h2>
-      <p>A lot of lenders look at several months of revenue, not just the slow weeks you're in right now. If your sales hold up steadily over time, you may still qualify for <Link to="/restaurant-funding">restaurant funding</Link> mid-dip. And because repayment moves with your sales, the payment eases when revenue is low. That's usually easier to carry than a fixed loan payment.</p>
-      <p>Some providers work mostly with restaurants and already know January or August can be slow even for a healthy spot. They read your yearly or quarterly pattern instead of judging you by one quiet month. That can open the door to <Link to="/restaurant-working-capital">working capital</Link> right when you need it, to cover rent, payroll, and utilities until traffic picks back up.</p>
-      <h2>Cutting Costs Without Cutting Quality</h2>
-      <p>Cut waste, tighten the labor schedule, drop the spending you can live without. Just don't cut so deep that you can't serve people well when they come back. The aim is to get through the slow stretch and still be ready for the next rush.</p>
-      <p>Run a few limited-time specials to pull people in on slow weeks. Happy hour, a prix fixe menu, weekday deals. Even a modest bump in traffic eases the pinch. Pair those promos with cost control and a funding plan and you've got a real slow-season approach. For seasonal budgeting, see <Link to="/blog/restaurant-seasonal-budget-planning">restaurant seasonal budget planning</Link>.</p>
-      <p>Sort out which costs are truly fixed and which you can flex. Labor usually flexes with demand. Fewer servers on a slow night, cross-training so you can run with a smaller crew. Menu engineering pushes your high-margin dishes. And when the cuts still aren't enough, a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or other funding can carry you to the next busy run.</p>
-      <h2>Bottom Line</h2>
-      <p>Slow seasons are predictable, so plan around them. Build reserves in the busy months, cut costs when traffic falls, and know your <Link to="/restaurant-funding">restaurant funding</Link> options before you need them. Plenty of providers weigh several months of revenue, so a single dip won't necessarily count you out. Repayment that flexes with your sales drops when revenue does, which is usually easier to carry than a fixed loan payment. Get through the slow stretch and be ready for the next rush.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>How do restaurants manage cash flow in slow seasons?</h3>
-      <p>Many build reserves during busy periods, trim the costs they can live without, and use restaurant working capital or funding to bridge the gap when sales fall. The key is planning ahead. Pull your slow periods from past data and have a plan in place before traffic drops.</p>
-      <h3>Can I get restaurant funding during a slow season?</h3>
-      <p>Yes. Funding options often weigh several months of revenue, not just the period you're in now. Steady sales over time can qualify you even during a slow stretch. And since repayment moves with your sales, the payment eases when revenue is low.</p>
-      <h3>What&apos;s the best way to prepare for a restaurant slow season?</h3>
-      <p>Build a cash reserve during peak months, reduce variable costs where possible, and know your options for restaurant working capital before you need it.</p>
-      <h3>How much reserve should I have for a slow season?</h3>
-      <p>Ideally enough to cover 2 to 4 weeks of fixed costs: rent, utilities, minimum payroll. If that's not realistic right now, focus on cutting variable costs and having a clear plan for when revenue dips, funding options included. A lot of owners get through on a mix of reserves and short-term funding.</p>
       <CtaBlock />
     </>
   ),
@@ -555,40 +495,9 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <CtaBlock />
     </>
   ),
-  'restaurant-busy-season-preparation': (
-    <>
-      <p>Stocking up and staffing up before the holiday rush takes cash upfront. Inventory, extra hands, marketing. All of it gets paid before the rush sends any revenue back your way. Miss the build-up window and you miss the whole opportunity. Here's how restaurants gear up for a busy season without the cash flow panic. The opposite problem, <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>, calls for different moves. See <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link> and <Link to="/blog/restaurant-holiday-rush-preparation">holiday rush preparation</Link>.</p>
-      <h2>Why Busy Season Preparation Costs Cash</h2>
-      <p>You order more food, bring on temporary staff, and sometimes spend on marketing or promotions. Every one of those bills lands before the busy period pays anything back. If a slow stretch left your account thin, you may not have the cash to prep the way you should. And missing the build-up window means missing the money. You can't catch the rush if you aren't stocked and staffed for it.</p>
-      <h3>Timing the Build-Up</h3>
-      <p>Holiday inventory often has to be ordered weeks out. Extra staff get scheduled before a dollar of that revenue shows up. Marketing and promotions cost money now. That stretch between spending and earning is where a lot of owners get stuck, and it's why a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> get used so often to fund the build-up.</p>
-      <h2>How Owners Fund the Build-Up</h2>
-      <p>Some pull from reserves they built in earlier busy periods. Others use <Link to="/restaurant-working-capital">restaurant working capital</Link> or a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> to cover inventory and labor ahead of the rush. With repayment tied to sales, your payment climbs when revenue is high, which lines up nicely with a busy season.</p>
-      <h2>Planning Your Busy Season Cash Flow</h2>
-      <p>Start planning several weeks ahead. Order inventory in stages where you can. Get staff on the schedule early. And lock in funding if you'll need it. <Link to="/restaurant-funding">Restaurant funding options</Link> can decide in a day and fund in 24 to 48 hours, which leaves you time to actually prepare.</p>
-      <p>Build a timeline. When do the big inventory orders go in? When do you add staff? Set those dates against where you expect your cash to be. If a slow period leaves the account thin right before the build-up, that's exactly when a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> earns its keep, letting you stock and staff without emptying your reserves.</p>
-      <h2>Making the Most of the Rush</h2>
-      <p>Stocked and staffed the right way, you catch more of the revenue that walks through the door. The goal is to fund the build-up without draining the account, so the place runs smoothly when traffic peaks.</p>
-      <p>Track the busy-season numbers, sales per labor hour, food cost percentage, revenue per seat. Use them to sharpen how you prep next year. Every rush teaches you something about inventory, staffing, and funding for the next one. The prep pays off when you can serve every customer who walks in instead of turning them away.</p>
-      <h2>Bottom Line</h2>
-      <p>Busy season prep takes cash upfront, before the rush brings any revenue back. Use reserves when you've got them. When you don't, <Link to="/restaurant-working-capital">restaurant working capital</Link> or a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can cover inventory and labor. Because repayment scales with sales, your payment rises when revenue is high, which fits a busy season well. <Link to="/restaurant-funding">Restaurant funding</Link> can decide in a day and fund in 24 to 48 hours. Plan and lock it in several weeks before the rush.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>How do restaurants fund busy season preparation?</h3>
-      <p>Many use reserves, a restaurant cash advance, or working capital to stock up and add staff before the rush pays anything back. Since repayment scales with sales, your payment rises when revenue is high, which suits a busy season. Plan and lock in funding several weeks before the rush.</p>
-      <h3>When should I start preparing for a busy restaurant season?</h3>
-      <p>Start planning and lining up funds several weeks before the rush so you can order inventory and schedule staff without the cash flow stress. If you need funding, apply early. Many providers fund in 24 to 48 hours, but you want the money in hand by the time it's actually go to place orders and make hires.</p>
-      <h3>Can restaurant funding help with seasonal preparation?</h3>
-      <p>Yes. Restaurant funding and working capital are commonly used to fund inventory and labor before busy periods.</p>
-      <h3>When should I secure funding for the busy season?</h3>
-      <p>Several weeks before the rush. Ordering inventory and scheduling staff takes time. If you need funding, apply early so the money is there when you place orders and make hires. Many providers fund in 24 to 48 hours, but don't leave it to the last minute.</p>
-      <h3>What if I come out of a slow period with no reserves?</h3>
-      <p>Restaurant funding can help. Many providers read several months of revenue, not just the period you're in now. Steady sales over time can qualify you even when the account is thin. Because repayment scales with sales, your payment rises once the rush arrives, which fits busy-season cash flow well. Apply several weeks ahead so the money is there when it's time to order inventory and add staff.</p>
-      <CtaBlock />
-    </>
-  ),
   'restaurant-overdraft-problems': (
     <>
-      <p>An overdraft happens when payments clear before your deposits land. For restaurant owners, that timing mismatch is common, and it's expensive. One overdraft can trigger fees, sour your banking relationship, and set off a chain of bounced payments. Here's why owners end up overdrawing the business account, and what you can do to avoid it or dig out. Overdrafts often follow <Link to="/blog/restaurant-late-vendor-payments">late vendor payments</Link> or <Link to="/blog/restaurant-credit-card-cash-flow-delay">credit card deposit delays</Link> when the cash just doesn't arrive in time.</p>
+      <p>An overdraft happens when payments clear before your deposits land. For restaurant owners, that timing mismatch is common, and it's expensive. One overdraft can trigger fees, sour your banking relationship, and set off a chain of bounced payments. Here's why owners end up overdrawing the business account, and what you can do to avoid it or dig out. Overdrafts often follow <Link to="/blog/restaurant-late-vendor-payments">late vendor payments</Link> or <Link to="/restaurant-credit-card-deposit-delay-funding">credit card deposit delays</Link> when the cash just doesn't arrive in time.</p>
       <h2>Why Restaurant Accounts Overdraw</h2>
       <p>Payroll, rent, and vendor payments fall on fixed dates. Card deposits take 2 to 3 business days. A slow week, a surprise bill, or a seasonal dip can leave you short the moment a payment clears. One overdraft tends to drag fees and a cascade of problems behind it. Knowing why these happen, and how to stop them, saves you money and keeps your bank on your side.</p>
       <h3>The Timing Trap</h3>
@@ -614,35 +523,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <p>Build a buffer. Keep a minimum balance that absorbs your usual swings. Sharpen the forecast so you know when big payments are due. See a gap coming and act before it hits, with reserves or <Link to="/restaurant-funding">restaurant funding</Link>, so you're not leaning on overdraft protection.</p>
       <h3>Can I get funding to cover a single overdraft?</h3>
       <p>Restaurant funding is usually for broader working capital needs, covering payroll, inventory, or short-term gaps. But if you keep overdrawing, a cash advance or working capital can give you a buffer so you're not leaning on overdraft protection. Use it to cover payments until deposits arrive, then focus on reserves and a sharper forecast. Many providers decide in a day and fund in 24 to 48 hours. Not everyone qualifies, and terms vary by provider.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-credit-card-cash-flow-delay': (
-    <>
-      <p>When a customer pays by card, the money doesn't show up in your account right away. It usually takes 2 to 3 business days. You made the sale, but the cash isn't yours yet. That lag causes real cash flow problems, especially when payroll or bills come due before the deposits land. When the gap leads to bounced payments, see <Link to="/blog/restaurant-overdraft-problems">restaurant overdraft problems</Link> and <Link to="/blog/restaurant-late-vendor-payments">late vendor payments</Link>.</p>
-      <h2>How the Card Deposit Delay Works</h2>
-      <p>Card processors batch up transactions and send them to your bank. Weekend sales might not arrive until Tuesday or Wednesday. Holidays can stretch it further. You made the sales, but the cash still isn't in your account. When payments come due in the meantime, that gap can leave you short. Knowing how the delay works, and what to do about it, keeps the cash flow stress down.</p>
-      <h2>Why This Hurts Restaurants</h2>
-      <p>Restaurants run on thin margins. Payroll hits every two weeks. Vendors want paying on delivery. Rent is due the first. So if a slow Monday means fewer deposits and payroll clears Tuesday, you can overdraw even after a strong weekend. The delay turns good sales into a cash crunch. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> when payday lands before the revenue does.</p>
-      <p>Card sales are often 70 percent or more of a restaurant's revenue. When most of your income is held up 2 to 3 days, the cash flow gets lumpy by default. A strong weekend can still leave you short on Monday if payroll or a big vendor payment clears before Tuesday's deposit. Once you see the pattern, you can plan around it and know when funding makes sense to smooth the gap.</p>
-      <h2>What Restaurant Owners Do About It</h2>
-      <p>Many just plan for the lag. They know deposits take 2 to 3 days and schedule payments around it. Some build reserves. When the timing still won't cooperate, <Link to="/restaurant-working-capital">restaurant working capital</Link> or a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can bridge the gap. Both can move fast when you need cash before the deposits arrive.</p>
-      <h2>Using Restaurant Funding to Bridge the Delay</h2>
-      <p><Link to="/restaurant-funding">Restaurant funding options</Link> are often built around your card sales or revenue. When you need money before deposits hit, they can fund in 24 to 48 hours. Repayment that tracks daily sales lines up with how your cash actually moves. Not everyone qualifies, and terms vary by provider.</p>
-      <p>A lot of providers look at your card processing or bank statements to size up the business, so they already get the delay you're dealing with. They fund based on your sales history, and repayment is usually a percentage of daily card sales. So when deposits are slow, your payment is lower. When business picks up, it scales right with it. The whole structure is built for the timing mismatches restaurants live with. If the deposit lag keeps leaving you short, it's worth looking at your options.</p>
-      <h2>Bottom Line</h2>
-      <p>Card sales take 2 to 3 business days to reach your account. When payroll or bills are due before then, you can run short even after strong sales. Plan for the lag, build reserves, and when the timing won't line up, <Link to="/restaurant-working-capital">restaurant working capital</Link> or a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> can bridge it. Many providers focus on restaurants and fund in 24 to 48 hours. Repayment that tracks daily sales fits how your cash moves. Know your options before the next tight week.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>How long does it take for credit card sales to hit a restaurant account?</h3>
-      <p>Usually 2 to 3 business days. Weekend sales might not arrive until Tuesday or Wednesday, and holidays can stretch it further. When payroll or bills come due before the deposits land, that gap brings on the cash flow stress. It's why a lot of owners use working capital or funding to bridge the delay.</p>
-      <h3>How does the card deposit delay affect restaurant cash flow?</h3>
-      <p>When payroll or bills are due before deposits arrive, you can run short even after strong sales. It's a common cause of cash flow stress. Weekend sales might not hit until Tuesday, so if payroll clears Monday, you can overdraw despite a great weekend. Restaurant funding can bridge that gap.</p>
-      <h3>What can restaurant owners do about the deposit delay?</h3>
-      <p>Plan for the lag, build reserves, and consider restaurant working capital or funding to bridge gaps when timing doesn&apos;t line up.</p>
-      <h3>Can I get same-day funding for the deposit delay?</h3>
-      <p>Some providers offer same-day or next-day decisions and funds in 24 to 48 hours. When payroll or a big bill is due before your weekend deposits land, that speed can make the difference. Repayment that tracks daily sales fits your cash flow, so you pay as the money comes in.</p>
-      <h3>Does the deposit delay affect my ability to get funding?</h3>
-      <p>No. Many providers use your card processing or bank statements to size up the business, and they understand the 2 to 3 day delay. They fund based on your sales history and revenue pattern. Repayment is often a percentage of daily card sales, so the structure is built for the timing mismatches restaurants face.</p>
       <CtaBlock />
     </>
   ),
@@ -679,7 +559,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h3>How to Speed Up Your Application</h3>
       <p>Have bank statements (often 3–6 months) and basic business info ready. Apply early in the business day. Respond quickly to any follow-up requests. Some providers offer same-day decisions when everything is in order.</p>
       <h2>When Same-Day Funding Makes Sense</h2>
-      <p>Payroll due tomorrow. Equipment emergency. Vendor putting you on hold. When the cost of waiting exceeds the cost of faster funding, same-day options can be worth it. Compare providers and terms—speed isn&apos;t the only factor. For more on fast funding, see <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> and <Link to="/blog/restaurant-equipment-repair-cost">restaurant equipment repair costs</Link>.</p>
+      <p>Payroll due tomorrow. Equipment emergency. Vendor putting you on hold. When the cost of waiting exceeds the cost of faster funding, same-day options can be worth it. Compare providers and terms—speed isn&apos;t the only factor. For more on fast funding, see <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> and <Link to="/blog/restaurant-equipment-repair-cost">restaurant equipment repair costs</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>Can I get restaurant funding the same day?</h3>
       <p>Some providers offer same-day decisions and funding when your application and paperwork are complete. Speed varies by provider and your situation.</p>
@@ -737,7 +617,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
         <li><strong>Coffee shop or bakery:</strong> $20,000–$50,000 (espresso equipment alone: $5,000–$25,000)</li>
         <li><strong>Bar or nightclub:</strong> $20,000–$60,000 (back bar, draft systems, glass washers)</li>
       </ul>
-      <p>Major equipment line items: commercial range/oven ($5,000–$25,000), walk-in cooler/freezer ($8,000–$20,000), prep tables and smallwares ($3,000–$10,000), dishwasher ($3,000–$15,000), POS system ($2,000–$8,000 plus monthly fees). <Link to="/restaurant-equipment-financing-guide">Restaurant equipment financing</Link> can spread these costs over 24–60 months, preserving cash for operations. For more on opening a second location vs. your first, see <Link to="/blog/restaurant-second-location-costs">restaurant second location costs</Link>.</p>
+      <p>Major equipment line items: commercial range/oven ($5,000–$25,000), walk-in cooler/freezer ($8,000–$20,000), prep tables and smallwares ($3,000–$10,000), dishwasher ($3,000–$15,000), POS system ($2,000–$8,000 plus monthly fees). <Link to="/restaurant-funding">Restaurant equipment financing</Link> can spread these costs over 24–60 months, preserving cash for operations. For more on opening a second location vs. your first, see <Link to="/blog/restaurant-second-location-costs">restaurant second location costs</Link>.</p>
 
       <h2>Permits, Licenses, and Legal Fees</h2>
       <p>Permitting costs vary dramatically by city and state. Budget more than you think:</p>
@@ -774,7 +654,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
         <li>3-month reserve: $225,000–$270,000</li>
         <li>Minimum viable 6-week reserve: $112,500–$135,000</li>
       </ul>
-      <p>This is the number that breaks most new restaurant owners who undercapitalize. Opening with a strong reserve gives you time to find your concept, fix operational issues, and build a customer base before cash pressure forces bad decisions. See <Link to="/blog/restaurant-days-cash-on-hand">days cash on hand calculation</Link> and <Link to="/blog/restaurant-financial-planning-guide">restaurant financial planning guide</Link>.</p>
+      <p>This is the number that breaks most new restaurant owners who undercapitalize. Opening with a strong reserve gives you time to find your concept, fix operational issues, and build a customer base before cash pressure forces bad decisions. See <Link to="/restaurant-cash-flow-guide">days cash on hand calculation</Link> and <Link to="/blog/restaurant-financial-planning-guide">restaurant financial planning guide</Link>.</p>
 
       <h2>Total Opening Cost Estimates by Concept</h2>
       <ul>
@@ -902,7 +782,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Using Deposits to Reduce the Gap</h2>
       <p>Requiring deposits from clients—often 25–50%—reduces upfront risk. When deposits don&apos;t cover costs, or when you have multiple events before payment arrives, funding can help. <Link to="/restaurant-funding">Restaurant funding</Link> is often flexible-use and can fund inventory, labor, and deposits for large orders.</p>
       <h2>How Owners Fund Catering Cash Flow</h2>
-      <p>Many use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or working capital to fund the build-up before the event. Repayment tied to sales can align with your revenue pattern. When you have multiple events, the cash flow can be complex—funding can smooth the gaps. <Link to="/blog/restaurant-busy-season-preparation">Restaurant busy season preparation</Link> covers similar timing challenges for inventory.</p>
+      <p>Many use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or working capital to fund the build-up before the event. Repayment tied to sales can align with your revenue pattern. When you have multiple events, the cash flow can be complex—funding can smooth the gaps. <Link to="/restaurant-slow-season-cash-flow">Restaurant busy season preparation</Link> covers similar timing challenges for inventory.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How do restaurants fund large catering orders?</h3>
       <p>Many require deposits from clients. When deposits don&apos;t cover costs, restaurant working capital or cash advance can bridge the gap until the client pays.</p>
@@ -946,7 +826,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Equipment Emergencies</h2>
       <p>Refrigeration, ovens, and HVAC failures can shut you down. Restaurant funding is typically flexible-use—you can use it for repairs or replacement. For equipment-specific guidance, see <Link to="/blog/restaurant-refrigeration-emergency">restaurant refrigeration emergency</Link> and <Link to="/blog/restaurant-equipment-repair-cost">restaurant equipment repair costs</Link>.</p>
       <h2>Payroll and Cash Flow Gaps</h2>
-      <p>When payday arrives before revenue, emergency funding can help. Many products are designed for short-term gaps—payroll, inventory, or bills due before deposits hit. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> for more.</p>
+      <p>When payday arrives before revenue, emergency funding can help. Many products are designed for short-term gaps—payroll, inventory, or bills due before deposits hit. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> for more.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>Can I get restaurant funding in 48 hours?</h3>
       <p>Yes. Many restaurant funding options provide decisions and funds within 24–48 hours when your application and documents are complete.</p>
@@ -1041,7 +921,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Managing the Impact</h2>
       <p>Some restaurants raise delivery prices on apps to offset fees. Others use delivery for incremental volume while focusing dine-in and takeout for margins. Improving your own online ordering can reduce reliance on third-party apps. See <Link to="/blog/restaurant-website-ordering">restaurant website and online ordering</Link> for options.</p>
       <h2>When Cash Flow Gets Tight</h2>
-      <p>When fees and timing create cash flow gaps—payroll due before deposits arrive—<Link to="/restaurant-cash-advance">restaurant funding</Link> can help. Many products are flexible-use and can bridge short-term gaps. See <Link to="/blog/restaurant-credit-card-cash-flow-delay">credit card deposit delay</Link> for how timing affects cash flow.</p>
+      <p>When fees and timing create cash flow gaps—payroll due before deposits arrive—<Link to="/restaurant-cash-advance">restaurant funding</Link> can help. Many products are flexible-use and can bridge short-term gaps. See <Link to="/restaurant-credit-card-deposit-delay-funding">credit card deposit delay</Link> for how timing affects cash flow.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How much do delivery apps charge restaurants?</h3>
       <p>Commission rates of 15–30% are common. Additional fees for marketing and processing may apply.</p>
@@ -1087,29 +967,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <p>Deposits, revenue consistency, and cash flow patterns. They use this to assess eligibility and amount.</p>
       <h3>Can I get restaurant funding without bank statements?</h3>
       <p>Most providers require bank statements. Having them ready speeds the process.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-funding-new-york': (
-    <>
-      <p>New York restaurants face high costs—NYC rent, labor, and competition—but also strong demand. Restaurant and food truck funding in New York works the same as elsewhere: providers focus on your revenue and sales history. Here&apos;s what New York operators should know.</p>
-      <h2>How Restaurant Funding Works in New York</h2>
-      <p>New York has no state-level restrictions on <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or merchant cash advance. Providers that serve restaurants nationwide offer the same products in New York. Funding is based on your business&apos;s revenue, bank statements, and card sales—not your state. High rent and labor costs can create cash flow pressure; funding can help bridge gaps.</p>
-      <h2>New York-Specific Considerations</h2>
-      <p>NYC and other metro areas have high rent and labor costs. Payroll due before revenue arrives, equipment emergency, or a slow month can strain cash flow. Restaurant funding can help. Upstate and suburban markets have different cost structures but face similar timing—bills due before deposits hit. Providers look at your revenue over time; consistent sales history helps.</p>
-      <h2>Food Trucks and Street Vendors</h2>
-      <p>Food trucks and mobile vendors in New York qualify the same way—revenue and card sales matter. See <Link to="/blog/restaurant-food-truck-funding">restaurant food truck funding</Link>. Permits and regulations vary by location, but funding providers focus on your business performance.</p>
-      <h2>What to Compare</h2>
-      <p>Speed, cost, and repayment structure vary by provider. Same-day or next-day decisions and funds in 24–48 hours are common. Compare <Link to="/restaurant-funding">restaurant funding options</Link>. For payroll gaps, see <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link>.</p>
-      <h2>Key Takeaways</h2>
-      <p>Restaurant funding is available in New York with no state-level barriers. High costs and timing create cash flow pressure—funding can help. Compare options before committing.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Is restaurant funding available in New York?</h3>
-      <p>Yes. Restaurant cash advance and working capital are available in New York. Providers that serve restaurants nationwide typically offer the same products.</p>
-      <h3>Can NYC restaurants get funding with high rent costs?</h3>
-      <p>Providers focus on your revenue and sales history, not your rent. If you have consistent revenue, you may qualify.</p>
-      <h3>Can New York food trucks get restaurant funding?</h3>
-      <p>Yes. Food trucks with revenue and card sales history can qualify for restaurant funding in New York.</p>
       <CtaBlock />
     </>
   ),
@@ -1499,7 +1356,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Why the Mismatch Hurts</h2>
       <p>Rent, payroll, and many costs don&apos;t flex with daily sales. When revenue drops—seasonal slump, weather, event cancellation—you still owe the same amount. See <Link to="/blog/restaurant-fixed-costs-vs-revenue">restaurant fixed costs vs variable revenue</Link> for the full picture. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps when rent is due before revenue arrives.</p>
       <h2>When Funding Helps</h2>
-      <p>Funding can cover rent during a slow month, seasonal dip, or unexpected revenue drop. It&apos;s not a long-term fix for structural rent issues—but it can bridge short-term gaps. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> and <Link to="/blog/restaurant-rent-increase">restaurant rent increase</Link> for related topics.</p>
+      <p>Funding can cover rent during a slow month, seasonal dip, or unexpected revenue drop. It&apos;s not a long-term fix for structural rent issues—but it can bridge short-term gaps. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> and <Link to="/restaurant-lease-too-expensive">restaurant rent increase</Link> for related topics.</p>
       <h2>Key Takeaways</h2>
       <p>Fixed rent + variable revenue = cash flow pressure. Funding can bridge short-term gaps. Compare options before you need them.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1594,9 +1451,9 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Card sales don&apos;t hit your account immediately—typically 2–3 business days. When payroll or bills are due before deposits arrive, that delay creates cash flow stress. Here&apos;s how it affects restaurants and what to do.</p>
       <h2>How the Delay Works</h2>
-      <p>Weekend sales may not arrive until Tuesday or Wednesday. Holiday and processing delays can add more. When you need cash Monday for payroll, but Saturday&apos;s sales aren&apos;t in yet, you can run short. See <Link to="/blog/restaurant-credit-card-cash-flow-delay">the credit card deposit delay that causes restaurant cash flow problems</Link> for a deeper look.</p>
+      <p>Weekend sales may not arrive until Tuesday or Wednesday. Holiday and processing delays can add more. When you need cash Monday for payroll, but Saturday&apos;s sales aren&apos;t in yet, you can run short. See <Link to="/restaurant-credit-card-deposit-delay-funding">the credit card deposit delay that causes restaurant cash flow problems</Link> for a deeper look.</p>
       <h2>What Restaurants Do</h2>
-      <p>Plan for the lag—don&apos;t assume same-day availability. Build reserves during busy periods. When the gap hits, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge it. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> for when payroll is due before revenue.</p>
+      <p>Plan for the lag—don&apos;t assume same-day availability. Build reserves during busy periods. When the gap hits, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge it. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> for when payroll is due before revenue.</p>
       <h2>Key Takeaways</h2>
       <p>Card deposits take 2–3 business days. Plan for the lag. Funding can bridge gaps when timing doesn&apos;t line up.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1634,7 +1491,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Food truck payroll is due on a schedule—but revenue can be uneven. When a slow week hits and payday is coming, funding can bridge the gap. Here&apos;s how food truck payroll funding works.</p>
       <h2>Why Payroll Gaps Happen</h2>
-      <p>Weather, events, and location affect daily sales. Revenue doesn&apos;t always line up with payday. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> for the same dynamic in brick-and-mortar. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can help when you have revenue history.</p>
+      <p>Weather, events, and location affect daily sales. Revenue doesn&apos;t always line up with payday. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> for the same dynamic in brick-and-mortar. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can help when you have revenue history.</p>
       <h2>How It Works</h2>
       <p>Restaurant funding is typically flexible-use—you can use it for payroll. Many offer same-day or next-day decisions and funds in 24–48 hours. See <Link to="/same-day-restaurant-funding">restaurant funding in 48 hours</Link>. Repayment tied to sales can align with uneven revenue. See <Link to="/blog/restaurant-food-truck-funding">restaurant food truck funding</Link> for an overview.</p>
       <h2>Key Takeaways</h2>
@@ -1655,7 +1512,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Why Food Truck Cash Flow Is Seasonal</h2>
       <p>Outdoor events drive summer traffic. Winter can be slow. Rain kills a day. Revenue doesn&apos;t match fixed costs—permits, insurance, truck payments. See <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link> for similar dynamics. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps when revenue drops.</p>
       <h2>Managing Seasonal Swings</h2>
-      <p>Build reserves during busy periods. Trim variable costs when possible. Know your funding options before you need them. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> and <Link to="/blog/restaurant-busy-season-preparation">restaurant busy season preparation</Link>. Repayment tied to sales can align with seasonal revenue.</p>
+      <p>Build reserves during busy periods. Trim variable costs when possible. Know your funding options before you need them. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> and <Link to="/restaurant-slow-season-cash-flow">restaurant busy season preparation</Link>. Repayment tied to sales can align with seasonal revenue.</p>
       <h2>Key Takeaways</h2>
       <p>Food truck revenue is seasonal. Build reserves. Funding can bridge slow periods. Compare options.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1693,7 +1550,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Why Cash Flow Management Matters</h2>
       <p>Revenue is uneven; rent, payroll, and vendors are due on a schedule. See <Link to="/blog/restaurant-cash-flow-problems-and-solutions">restaurant cash flow problems and solutions</Link>. The mismatch creates stress. Good forecasting and reserves help. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps when timing doesn&apos;t line up.</p>
       <h2>Key Practices</h2>
-      <p>Track weekly cash position. Build reserves during busy periods. Know your funding options before you need them. See <Link to="/restaurant-cash-flow-guide">restaurant cash flow forecasting</Link>, <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>, <Link to="/blog/restaurant-operational-finance-guide">restaurant operational finance</Link>, and <Link to="/restaurant-cash-flow-guide">restaurant cash management</Link>.</p>
+      <p>Track weekly cash position. Build reserves during busy periods. Know your funding options before you need them. See <Link to="/restaurant-cash-flow-guide">restaurant cash flow forecasting</Link>, <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>, <Link to="/blog/restaurant-operational-finance-guide">restaurant operational finance</Link>, and <Link to="/restaurant-cash-flow-guide">restaurant cash management</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How do I manage restaurant cash flow?</h3>
       <p>Track inflows and outflows, build reserves during busy periods, and know your restaurant funding options for short-term gaps.</p>
@@ -1844,7 +1701,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Payroll is often the largest restaurant expense. Managing it—scheduling, overtime, and timing—affects cash flow. Here&apos;s a practical guide.</p>
       <h2>Payroll Basics</h2>
-      <p>Track labor cost as a percentage of revenue. Schedule to match traffic. Overtime and benefits add up. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> and <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link>. When payday comes before revenue, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
+      <p>Track labor cost as a percentage of revenue. Schedule to match traffic. Overtime and benefits add up. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> and <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link>. When payday comes before revenue, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
       <h2>When Funding Helps</h2>
       <p>Payroll gaps happen when revenue is uneven. Restaurant funding is typically flexible-use and commonly used for payroll. Many offer funds in 24–48 hours. See <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1863,7 +1720,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Key Practices</h2>
       <p>Track food cost percentage. Reduce waste. Control portions. Order to match demand. See <Link to="/blog/restaurant-cost-management-guide">restaurant cost management</Link> and <Link to="/restaurant-working-capital">restaurant inventory financing</Link>. Small improvements compound. When you need to stock up before a busy period, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund inventory.</p>
       <h2>When Funding Helps</h2>
-      <p>Inventory requires upfront cash. Restaurant funding can help when you need to stock up before a rush or when cash is tight. See <Link to="/blog/restaurant-busy-season-preparation">restaurant busy season preparation</Link>.</p>
+      <p>Inventory requires upfront cash. Restaurant funding can help when you need to stock up before a rush or when cash is tight. See <Link to="/restaurant-slow-season-cash-flow">restaurant busy season preparation</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How do I control restaurant inventory cost?</h3>
       <p>Track food cost, reduce waste, control portions, and order to match demand. Review weekly.</p>
@@ -1878,7 +1735,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Financial survival in restaurants means managing through slow periods, cost spikes, and unexpected expenses. Here&apos;s how to prepare and what options exist.</p>
       <h2>Build Reserves</h2>
-      <p>Save during busy periods. Trim non-essential costs. Know your <Link to="/restaurant-funding">restaurant funding options</Link> before you need them. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> and <Link to="/blog/restaurant-cash-flow-management-guide">restaurant cash flow management</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps.</p>
+      <p>Save during busy periods. Trim non-essential costs. Know your <Link to="/restaurant-funding">restaurant funding options</Link> before you need them. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> and <Link to="/blog/restaurant-cash-flow-management-guide">restaurant cash flow management</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps.</p>
       <h2>When Funding Helps</h2>
       <p>When payroll, rent, or an emergency hits and cash is short. Funding buys time—it doesn&apos;t fix structural problems. Use it for temporary gaps. See <Link to="/blog/restaurant-emergency-funding-options">restaurant emergency funding</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1942,7 +1799,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Managing financial risk in restaurants means preparing for slow periods, cost spikes, and unexpected expenses. Here&apos;s how.</p>
       <h2>Key Risks</h2>
-      <p>Revenue drops (seasonal, weather, events), cost spikes (food, labor, utilities), and emergencies (equipment, compliance). See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> and <Link to="/blog/restaurant-emergency-funding-options">restaurant emergency funding</Link>. Build reserves. Know your <Link to="/restaurant-funding">restaurant funding options</Link>.</p>
+      <p>Revenue drops (seasonal, weather, events), cost spikes (food, labor, utilities), and emergencies (equipment, compliance). See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> and <Link to="/blog/restaurant-emergency-funding-options">restaurant emergency funding</Link>. Build reserves. Know your <Link to="/restaurant-funding">restaurant funding options</Link>.</p>
       <h2>When Funding Helps</h2>
       <p><Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps when risks materialize. They buy time—not a permanent fix. Use for temporary shortfalls. See <Link to="/blog/restaurant-financial-survival-guide">restaurant financial survival</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -1974,7 +1831,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Seasonal budget planning helps restaurants prepare for revenue swings—busy summers, slow winters, or event-driven rushes. Here&apos;s how. Plan for calendar-specific dips: <Link to="/blog/restaurant-back-to-school">restaurant back to school</Link>, <Link to="/blog/restaurant-tax-season-cash-flow">restaurant tax season cash flow</Link>, <Link to="/restaurant-cash-flow-guide">restaurant sports season</Link>, and <Link to="/blog/restaurant-weather-impact">restaurant weather impact</Link>.</p>
       <h2>Plan for Swings</h2>
-      <p>Build reserves during peak periods. Trim variable costs during slow periods. See <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link> and <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>. When you need to stock up before a rush, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund the build-up. See <Link to="/blog/restaurant-busy-season-preparation">restaurant busy season preparation</Link>.</p>
+      <p>Build reserves during peak periods. Trim variable costs during slow periods. See <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link> and <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>. When you need to stock up before a rush, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund the build-up. See <Link to="/restaurant-slow-season-cash-flow">restaurant busy season preparation</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How do I plan a seasonal restaurant budget?</h3>
       <p>Forecast revenue by season. Build reserves during peak. Plan for slow periods. Know your funding options.</p>
@@ -2066,7 +1923,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Payroll is due but your restaurant account is short. It&apos;s a common stress. Here&apos;s why it happens and what helps.</p>
       <h2>Why It Happens</h2>
-      <p>Revenue is uneven; payday is on a schedule. Weekend sales may not hit until Tuesday. Seasonal dips, slow weeks, or unexpected expenses can leave you short. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link> and <Link to="/blog/restaurant-credit-card-cash-flow-delay">credit card deposit delay</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
+      <p>Revenue is uneven; payday is on a schedule. Weekend sales may not hit until Tuesday. Seasonal dips, slow weeks, or unexpected expenses can leave you short. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link> and <Link to="/restaurant-credit-card-deposit-delay-funding">credit card deposit delay</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
       <h2>What Helps</h2>
       <p>Build reserves during busy periods. Know your funding options before you need them. Many restaurant funding options offer funds in 24–48 hours. See <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -2134,7 +1991,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Payroll stress is common for restaurant owners. Payday looms; cash is short. Here&apos;s why it happens and what helps.</p>
       <h2>Why Payroll Is Stressful</h2>
-      <p>Revenue is uneven; payday is fixed. Labor is often the largest cost. See <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link> and <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link>. When cash doesn&apos;t line up, stress spikes. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
+      <p>Revenue is uneven; payday is fixed. Labor is often the largest cost. See <Link to="/blog/why-restaurants-cant-make-payroll">why restaurants can&apos;t make payroll</Link> and <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link>. When cash doesn&apos;t line up, stress spikes. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge the gap.</p>
       <h2>What Helps</h2>
       <p>Build reserves. Know your funding options. Many restaurant funding options offer funds in 24–48 hours. See <Link to="/blog/manage-restaurant-payroll-during-slow-seasons">restaurant payroll during slow seasons</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -2153,7 +2010,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Why the Mismatch Hurts</h2>
       <p>When revenue drops—slow week, seasonal dip, weather—you still owe the same rent and payroll. See <Link to="/blog/restaurant-rent-vs-revenue">restaurant rent vs revenue</Link> and <Link to="/restaurant-cash-flow-guide">restaurant cash flow timing mismatch</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can bridge gaps when fixed costs are due before revenue arrives.</p>
       <h2>What Helps</h2>
-      <p>Build reserves during busy periods. Trim variable costs when possible. Know your funding options. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>.</p>
+      <p>Build reserves during busy periods. Trim variable costs when possible. Know your funding options. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>Why do fixed costs make restaurant cash flow difficult?</h3>
       <p>Fixed costs don&apos;t flex with revenue. When sales drop, you still owe the same amount.</p>
@@ -2219,9 +2076,9 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>When labor costs rise—minimum wage, overtime, or competition for staff—payroll squeezes margins. Here&apos;s how to manage it.</p>
       <h2>Why Labor Costs Rise</h2>
-      <p>Minimum wage increases, overtime rules, competition for workers. See <Link to="/blog/restaurant-payroll-management-guide">restaurant payroll management</Link> and <Link to="/blog/restaurant-profit-margins-falling">restaurant profit margins falling</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund payroll when revenue doesn&apos;t yet cover higher wages. See <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link>. For <Link to="/blog/restaurant-tipped-minimum">tipped minimum wage</Link> and <Link to="/restaurant-payroll-funding">benefits offering</Link>, those posts cover related labor cost topics.</p>
+      <p>Minimum wage increases, overtime rules, competition for workers. See <Link to="/blog/restaurant-payroll-management-guide">restaurant payroll management</Link> and <Link to="/blog/restaurant-profit-margins-falling">restaurant profit margins falling</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund payroll when revenue doesn&apos;t yet cover higher wages. See <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link>. For <Link to="/blog/restaurant-tipped-minimum">tipped minimum wage</Link> and <Link to="/restaurant-payroll-funding">benefits offering</Link>, those posts cover related labor cost topics.</p>
       <h2>What to Do</h2>
-      <p>Improve scheduling. Cross-train. Consider pricing. Use funding to bridge gaps during transitions. See <Link to="/blog/restaurant-labor-shortage-funding">restaurant labor shortage and funding</Link>.</p>
+      <p>Improve scheduling. Cross-train. Consider pricing. Use funding to bridge gaps during transitions. See <Link to="/blog/restaurant-turnover-cost">restaurant labor shortage and funding</Link>.</p>
       <h2>Frequently Asked Questions</h2>
       <h3>How do I fund payroll when labor costs rise?</h3>
       <p>Restaurant funding can bridge gaps when higher wages outpace revenue. Many offer funds in 24–48 hours.</p>
@@ -2319,7 +2176,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Bar inventory—liquor, beer, wine—requires upfront cash. When you need to stock up, restaurant funding can help.</p>
       <h2>Why Bar Inventory Costs Add Up</h2>
-      <p>Premium spirits and wine tie up cash. Events and busy seasons require stocking up. See <Link to="/restaurant-working-capital">restaurant inventory financing</Link> and <Link to="/blog/restaurant-busy-season-preparation">restaurant busy season preparation</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund bar inventory when you have revenue history.</p>
+      <p>Premium spirits and wine tie up cash. Events and busy seasons require stocking up. See <Link to="/restaurant-working-capital">restaurant inventory financing</Link> and <Link to="/restaurant-slow-season-cash-flow">restaurant busy season preparation</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund bar inventory when you have revenue history.</p>
       <h2>What Helps</h2>
       <p>Plan for seasonal build-up. Compare vendor terms. Many restaurant funding options offer funds in 24–48 hours. See <Link to="/restaurant-funding">restaurant funding options</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -2336,7 +2193,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Holiday rushes require stocking up and staffing up—before revenue arrives. Here&apos;s how to fund the build-up.</p>
       <h2>What Holiday Prep Costs</h2>
-      <p>Extra inventory, additional staff, sometimes overtime. Cash goes out before the rush. See <Link to="/blog/restaurant-busy-season-preparation">restaurant busy season preparation</Link> and <Link to="/restaurant-working-capital">restaurant inventory financing</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund the build-up. Repayment tied to sales can align with holiday revenue.</p>
+      <p>Extra inventory, additional staff, sometimes overtime. Cash goes out before the rush. See <Link to="/restaurant-slow-season-cash-flow">restaurant busy season preparation</Link> and <Link to="/restaurant-working-capital">restaurant inventory financing</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link> can fund the build-up. Repayment tied to sales can align with holiday revenue.</p>
       <h2>What Helps</h2>
       <p>Plan ahead. Secure funding before you need to order. Many restaurant funding options offer funds in 24–48 hours. See <Link to="/blog/restaurant-holiday-party-season">restaurant holiday party season</Link>.</p>
       <h2>Frequently Asked Questions</h2>
@@ -2393,85 +2250,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <CtaBlock />
     </>
   ),
-  'restaurant-labor-shortage-funding': (
-    <>
-      <p>When you can&apos;t find enough cooks or servers, you raise wages, offer incentives, or cut hours. The labor shortage has forced many restaurant owners to pay more—and that hits cash flow before it hits revenue. Funding higher wages and retention when hiring is tough is a real challenge. Here&apos;s what owners do and what options exist.</p>
-      <h2>Why Labor Costs Are Rising</h2>
-      <p>Minimum wage increases, competition for workers, and a smaller labor pool have pushed restaurant wages up. A line cook who made $18/hour might now command $22. Servers expect higher tips or hourly rates. Benefits and retention bonuses add cost. You can&apos;t always pass those increases to customers immediately—and you can&apos;t run without staff. The gap between higher payroll and your ability to absorb it is where many owners get stuck.</p>
-      <h3>Real Example: The Wage Bump</h3>
-      <p>A quick-service operator with 15 employees needed to raise wages 20% to retain staff. Payroll jumped $8,000 per month. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the increase for three months while they adjusted scheduling, reduced overtime, and raised prices slightly. The funding bridged the gap until revenue caught up.</p>
-      <h2>Funding Higher Payroll During a Transition</h2>
-      <p>When you raise wages to attract or retain staff, the cost hits immediately. Revenue may not follow for weeks or months. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can help. Repayment tied to sales means your payment flexes with revenue—which can align with the transition period. See <Link to="/blog/restaurant-labor-cost-increase">restaurant labor cost increase</Link> for more on funding payroll when wages rise. For <Link to="/blog/restaurant-temporary-staff">restaurant temporary staff</Link> and <Link to="/blog/restaurant-chef-recruitment">restaurant chef recruitment</Link>, those guides cover hiring strategies.</p>
-      <h2>What Providers Look For</h2>
-      <p>Restaurant funding providers typically focus on your revenue history, bank statements, and card sales. They understand that labor costs are a fixed pressure. If you have consistent sales, you may qualify even when payroll is temporarily high. Having documents ready speeds the process. Many offer funds in 24–48 hours.</p>
-      <h2>Alternatives and Complements</h2>
-      <p>Cross-train staff to reduce overtime. Improve scheduling to match traffic. Consider modest price increases. But when you need to bridge the gap between higher payroll and revenue, <Link to="/restaurant-funding">restaurant funding</Link> can help. Not all applicants qualify; terms vary by provider.</p>
-      <h2>Bottom Line</h2>
-      <p>Labor shortages force higher wages. When you need to fund that transition, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap. Repayment tied to sales can make it easier to manage than a fixed loan. Many providers fund in 24–48 hours. Know your options before the next hiring crunch.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can I use restaurant funding for higher labor costs?</h3>
-      <p>Yes. Restaurant funding is often flexible-use and commonly used for payroll when wages rise or during hiring transitions.</p>
-      <h3>How fast can I get funding for labor costs?</h3>
-      <p>Many restaurant funding options offer same-day or next-day decisions and funds in 24–48 hours when your application is complete.</p>
-      <h3>What if I need to raise wages to retain staff?</h3>
-      <p>Restaurant funding can bridge the gap between higher payroll and your ability to absorb it. Use it to cover the transition while you adjust scheduling or pricing.</p>
-      <h3>Do providers understand labor cost pressure?</h3>
-      <p>Yes. Restaurant funding providers typically focus on revenue history and understand that labor is a major cost. They use bank statements and sales data to assess your situation.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-rent-increase': (
-    <>
-      <p>Your landlord raises rent 10% at renewal. Or your lease ends and the new rate is 20% higher. Rent is fixed—it doesn&apos;t flex with a slow week. When rent goes up and cash flow is squeezed, restaurant owners often need a bridge. Here&apos;s how to cope and what funding options exist.</p>
-      <h2>Why Rent Increases Hurt</h2>
-      <p>Rent is typically a restaurant&apos;s largest fixed cost after payroll. A 10% increase on a $10,000/month lease adds $1,000—$12,000 per year. You can&apos;t always pass that to customers overnight. And you can&apos;t easily move. Many owners negotiate, but when the landlord holds firm, you need to pay. The gap between the new rent and your ability to absorb it is where funding can help.</p>
-      <h3>Real Example: The Renewal</h3>
-      <p>A full-service restaurant faced a 15% rent increase at renewal. The new lease added $1,500/month. They couldn&apos;t move—they had built a loyal clientele. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the difference for six months while they improved menu mix, adjusted pricing, and built reserves. The funding bought time to adapt without missing a rent payment.</p>
-      <h2>Negotiating Before You Pay</h2>
-      <p>Try to negotiate: a smaller increase, a longer term, or improvements in exchange. Some landlords will work with you if you have a track record. But if the increase is final, you need a plan. See <Link to="/blog/restaurant-rent-vs-revenue">restaurant rent vs revenue</Link> for more on the fixed-cost challenge.</p>
-      <h2>Using Restaurant Funding to Cover Higher Rent</h2>
-      <p><Link to="/restaurant-funding">Restaurant funding</Link> is often flexible-use. You can use it to pay rent when the increase squeezes cash flow. Repayment tied to sales means your payment flexes with revenue—which can help when you&apos;re adjusting to the higher cost. Many providers offer funds in 24–48 hours. Not all applicants qualify; terms vary.</p>
-      <h2>When Funding Makes Sense</h2>
-      <p>Funding works best when the rent increase is a one-time squeeze—not a sign that the location is unsustainable. Use it to bridge the gap while you improve operations, adjust pricing, or build reserves. If you&apos;re already struggling to pay rent, funding may only delay the problem. Address the structural issue.</p>
-      <h2>Bottom Line</h2>
-      <p>Rent increases squeeze cash flow. Negotiate when you can. When you need to bridge the gap, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can help. Repayment tied to sales can make it easier to manage. Many providers fund in 24–48 hours. Know your options before renewal.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can restaurant funding help with a rent increase?</h3>
-      <p>Yes. Restaurant funding is often flexible-use and can cover rent when an increase squeezes cash flow. Use it to bridge the gap while you adjust.</p>
-      <h3>How fast can I get funding for higher rent?</h3>
-      <p>Many restaurant funding options offer same-day or next-day decisions and funds in 24–48 hours when your application is complete.</p>
-      <h3>Should I use funding when rent goes up?</h3>
-      <p>If the increase is a temporary squeeze and you can adapt—improve operations, adjust pricing—funding can bridge the gap. If you&apos;re already struggling to pay rent, address the structural issue first.</p>
-      <h3>What if I can&apos;t afford the new rent?</h3>
-      <p>Negotiate with your landlord. Consider whether the location is sustainable. Funding can buy time, but it doesn&apos;t fix an unsustainable rent-to-revenue ratio.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-pre-opening-costs': (
-    <>
-      <p>Before your restaurant opens, you need build-out, equipment, permits, inventory, and operating cash. Pre-opening costs add up fast—and you have no revenue yet. Many new owners underestimate how much they need. Here&apos;s what to expect and how to fund the costs before your restaurant opens.</p>
-      <h2>What Pre-Opening Costs Include</h2>
-      <p>Build-out and renovations: kitchen, dining room, HVAC, plumbing. Equipment: ovens, coolers, fryers, POS. Permits and licenses. Initial inventory. Staff training. Marketing for the launch. Insurance. A modest full-service restaurant can easily spend $50,000–$150,000 before the first customer walks in. Many owners fund this with savings, investors, or <Link to="/restaurant-funding">restaurant funding</Link>—though some providers require time in business. See <Link to="/blog/funding-options-for-new-restaurants">funding options for new restaurants</Link> for the full picture.</p>
-      <h3>Real Example: The Build-Out</h3>
-      <p>A café owner budgeted $80,000 for pre-opening. Build-out ran over by $25,000. They had exhausted savings. They qualified for <Link to="/restaurant-working-capital">restaurant working capital</Link> based on their other business (a food truck) and used it to complete the build-out and cover the first month of operating expenses. The funding bridged the gap until the café generated revenue.</p>
-      <h2>Funding Options for Pre-Opening</h2>
-      <p>Traditional loans: SBA or bank loans can be slow and require strong credit. Investors: equity or debt from partners. Crowdfunding: some concepts use crowdfunding for pre-opening. Restaurant funding: some providers work with newer businesses that have revenue from another venture (e.g., a food truck or catering). <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and <Link to="/restaurant-working-capital">working capital</Link> are typically for operating businesses—but if you have revenue history from another business, you may qualify.</p>
-      <h2>Planning Your Pre-Opening Budget</h2>
-      <p>Add a buffer. Build-out often runs over. Permits can delay. Have 20–30% more than your estimate. Know your funding options before you need them. If you&apos;re opening a second location or have revenue from another venture, providers may be more flexible.</p>
-      <h2>Bottom Line</h2>
-      <p>Pre-opening costs are high and you have no revenue yet. Plan carefully, add a buffer, and know your funding options. If you have revenue history from another business, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> may help. Many providers fund in 24–48 hours. Not all applicants qualify; terms vary.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>How much do pre-opening costs typically run?</h3>
-      <p>Varies widely—from $50,000 for a modest café to $150,000+ for a full-service restaurant. Build-out, equipment, permits, and initial inventory add up.</p>
-      <h3>Can I get restaurant funding before I open?</h3>
-      <p>Some providers require time in business. Others may work with you if you have revenue from another venture (e.g., food truck, catering). Compare options.</p>
-      <h3>What if my build-out runs over budget?</h3>
-      <p>Add a buffer to your pre-opening budget. If you have revenue history, restaurant funding may help bridge the gap. Many providers fund in 24–48 hours.</p>
-      <h3>Can I use restaurant funding for equipment before opening?</h3>
-      <p>Equipment financing can be an option. Restaurant cash advance and working capital are typically for operating businesses—but if you have revenue from another venture, you may qualify.</p>
-      <CtaBlock />
-    </>
-  ),
   'restaurant-acquisition-funding': (
     <>
       <p>Buying an existing restaurant can be faster than building from scratch—you get the location, equipment, and sometimes the staff. But acquisitions require capital: the purchase price, closing costs, and often working capital for the transition. Here&apos;s how restaurant acquisition funding works and what options exist. Compare <Link to="/blog/funding-options-for-new-restaurants">funding options for new restaurants</Link> and <Link to="/blog/restaurant-expansion-financing-guide">restaurant expansion financing</Link> for related capital needs.</p>
@@ -2482,7 +2260,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <h2>Funding Options for Acquisitions</h2>
       <p>SBA loans: often used for acquisitions; can take weeks. Bank loans: similar timeline. Seller financing: the seller carries part of the note. Restaurant funding: <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the transition—payroll, inventory, marketing—after you take over. Providers typically look at revenue history. If you&apos;re buying an existing business, they may use the target&apos;s financials or your prior business history. See <Link to="/restaurant-funding">restaurant funding options</Link>.</p>
       <h2>Due Diligence Before You Buy</h2>
-      <p>Review financials. Understand why the seller is selling. Check equipment, permits, and leases. Know what you need for the transition. Have a funding plan before you close. Factor in <Link to="/blog/restaurant-second-location-costs">second location costs</Link> and <Link to="/blog/restaurant-pre-opening-costs">pre-opening costs</Link> when budgeting.</p>
+      <p>Review financials. Understand why the seller is selling. Check equipment, permits, and leases. Know what you need for the transition. Have a funding plan before you close. Factor in <Link to="/blog/restaurant-second-location-costs">second location costs</Link> and <Link to="/blog/restaurant-opening-costs-breakdown">pre-opening costs</Link> when budgeting.</p>
       <h2>Bottom Line</h2>
       <p>Acquisition funding covers the purchase and the transition. SBA and bank loans are common for the purchase. <Link to="/restaurant-funding">Restaurant funding</Link> can provide working capital for the first months. Many providers fund in 24–48 hours. Not all applicants qualify; terms vary. Plan before you close.</p>
       <h2>Frequently Asked Questions</h2>
@@ -2797,7 +2575,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Your opening was set for March. Permits drag. The contractor runs behind. It&apos;s May and you&apos;re still paying rent, maybe key staff, with no revenue. Restaurant opening delays are common—and expensive. Here&apos;s how to bridge the gap when your opening is pushed back. For reopening after a crisis—fire, flood, health closure—see <Link to="/blog/restaurant-reopen-after-crisis">restaurant reopen after crisis</Link>.</p>
       <h2>Why Openings Get Delayed</h2>
-      <p>Permit delays, contractor scheduling, material shortages, inspections, and unforeseen build-out issues. Each week of delay costs money: rent, utilities, sometimes payroll. You may have drawn down your construction loan or exhausted reserves. The gap between the delayed opening and your cash position is where funding can help. See <Link to="/blog/restaurant-pre-opening-costs">restaurant pre-opening costs</Link> and <Link to="/blog/restaurant-construction-delay">restaurant construction delay</Link>.</p>
+      <p>Permit delays, contractor scheduling, material shortages, inspections, and unforeseen build-out issues. Each week of delay costs money: rent, utilities, sometimes payroll. You may have drawn down your construction loan or exhausted reserves. The gap between the delayed opening and your cash position is where funding can help. See <Link to="/blog/restaurant-opening-costs-breakdown">restaurant pre-opening costs</Link> and <Link to="/blog/restaurant-construction-delay">restaurant construction delay</Link>.</p>
       <h3>Real Example: The Permit Hold</h3>
       <p>An operator&apos;s build-out was complete, but the health department permit took eight weeks. They paid $6,000/month rent with no revenue. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> based on their other location&apos;s revenue to cover the gap. They opened when the permit cleared.</p>
       <h2>Funding the Delay</h2>
@@ -2887,7 +2665,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Full-service restaurants face unique cash flow challenges: higher labor costs, more complex inventory, and revenue that depends on table turns and check averages. When rent, payroll, and vendors are due and revenue is uneven, here&apos;s how to manage cash flow and what funding options exist. Compare with <Link to="/blog/quick-service-restaurant-funding">quick-service restaurant funding</Link> for different concept needs.</p>
       <h2>Why Full-Service Cash Flow Is Complex</h2>
-      <p>Labor is often 30–35% of revenue. Food cost, beverage, and overhead add up. Revenue varies by daypart, day of week, and season. A slow week can leave you short before payday. See <Link to="/restaurant-cash-flow-guide">restaurant cash flow timing mismatch</Link> and <Link to="/blog/restaurant-payroll-gap">restaurant payroll gap</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge gaps when bills are due before revenue arrives.</p>
+      <p>Labor is often 30–35% of revenue. Food cost, beverage, and overhead add up. Revenue varies by daypart, day of week, and season. A slow week can leave you short before payday. See <Link to="/restaurant-cash-flow-guide">restaurant cash flow timing mismatch</Link> and <Link to="/cant-make-restaurant-payroll">restaurant payroll gap</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge gaps when bills are due before revenue arrives.</p>
       <h3>Real Example: The Slow February</h3>
       <p>A full-service bistro had a slow February. Payroll and rent were due. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the gap. Repayment tied to sales meant their payment was lower that month. March picked up; they caught up.</p>
       <h2>Funding Options for Full-Service</h2>
@@ -2994,7 +2772,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Summer can be slow for some restaurants—vacation season, fewer business lunches, or a location that thrives in cooler months. When summer is slow and you need to bridge the gap, rent and payroll don&apos;t stop. Here&apos;s how to manage the summer slump and what funding options exist.</p>
       <h2>Why Summer Slows Down</h2>
-      <p>Vacation season. Fewer business lunches. Patio competition. Some concepts—comfort food, heavy fare—see traffic drop when it&apos;s hot. Revenue falls; fixed costs don&apos;t. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link> and <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
+      <p>Vacation season. Fewer business lunches. Patio competition. Some concepts—comfort food, heavy fare—see traffic drop when it&apos;s hot. Revenue falls; fixed costs don&apos;t. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link> and <Link to="/blog/how-restaurants-handle-seasonal-cash-flow">how restaurants handle seasonal cash flow</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
       <h3>Real Example: The Downtown Lunch Drop</h3>
       <p>A downtown lunch spot saw revenue drop 25% in July and August. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover payroll and rent. Repayment tied to sales meant lower payments during the slump. September brought traffic back.</p>
       <h2>Managing the Summer Slump</h2>
@@ -3036,7 +2814,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Mondays can be dead. Weekend revenue may not hit until Tuesday. When certain days are weak and you need to manage cash flow by day of week, the gap between slow days and payday can create stress. Here&apos;s how to manage restaurant slow Monday cash flow.</p>
       <h2>Why Mondays (and Some Days) Are Slow</h2>
-      <p>People dine out more on weekends. Monday traffic drops. Card deposits from weekend sales may not hit until Tuesday. Payroll might be due Monday. The mismatch creates gaps. See <Link to="/blog/restaurant-credit-card-cash-flow-delay">credit card deposit delay</Link> and <Link to="/restaurant-cash-flow-guide">restaurant slow Tuesday</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge day-of-week gaps.</p>
+      <p>People dine out more on weekends. Monday traffic drops. Card deposits from weekend sales may not hit until Tuesday. Payroll might be due Monday. The mismatch creates gaps. See <Link to="/restaurant-credit-card-deposit-delay-funding">credit card deposit delay</Link> and <Link to="/restaurant-cash-flow-guide">restaurant slow Tuesday</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge day-of-week gaps.</p>
       <h3>Real Example: The Monday Payroll</h3>
       <p>A restaurant had payroll due Monday. Weekend sales wouldn&apos;t hit until Tuesday. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the gap. Repayment tied to sales meant they paid more when weekend revenue arrived.</p>
       <h2>Managing Day-of-Week Cash Flow</h2>
@@ -3078,7 +2856,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>When school starts, family schedules change. Lunch traffic can shift. Dinner patterns change. How the school calendar affects restaurant traffic varies by concept and location—but many owners notice the shift. Here&apos;s what to expect and how to manage it.</p>
       <h2>Why Back-to-School Affects Traffic</h2>
-      <p>Families are busy. Lunch crowds may shift. Weekend patterns may change. Some concepts see a dip; others see a pickup. Revenue can be uneven during the transition. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge short-term gaps.</p>
+      <p>Families are busy. Lunch crowds may shift. Weekend patterns may change. Some concepts see a dip; others see a pickup. Revenue can be uneven during the transition. See <Link to="/restaurant-slow-season-cash-flow">restaurant slow season survival</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge short-term gaps.</p>
       <h3>Real Example: The Family Restaurant</h3>
       <p>A family restaurant saw traffic dip in the first two weeks of school as families adjusted. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the brief gap. By October, traffic normalized.</p>
       <h2>Managing the Transition</h2>
@@ -3095,79 +2873,11 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <CtaBlock />
     </>
   ),
-  'restaurant-tourism-seasonal': (
-    <>
-      <p><strong>Quick Answer:</strong> Seasonal tourism restaurants often earn 60–80% of annual revenue in 3–4 months. The cash flow challenge isn&apos;t the peak season—it&apos;s surviving the other 8–9 months while fixed costs (rent, insurance, loan payments) continue on the same schedule. The restaurants that succeed plan their off-season funding strategy during peak, not after revenue has already dropped.</p>
-      <p>Running a restaurant in a tourism-driven market means your business operates on a fundamentally different financial calendar than year-round operations. Here&apos;s what seasonal restaurant owners actually face—and the specific strategies that work for managing the feast-or-famine cycle.</p>
-
-      <h2>The Math of Seasonal Restaurant Cash Flow</h2>
-      <p>Consider a beach town restaurant with $600,000 in annual revenue. In a typical tourism market, the breakdown looks like this:</p>
-      <ul>
-        <li><strong>Peak season (June–August):</strong> $360,000 (60% of annual revenue in 3 months)</li>
-        <li><strong>Shoulder season (May, September–October):</strong> $120,000 (20% spread over 3 months)</li>
-        <li><strong>Off-season (November–April):</strong> $120,000 (20% over 6 months — $20,000/month average)</li>
-      </ul>
-      <p>Meanwhile, fixed costs—rent, insurance, utility minimums, loan payments, manager salaries—run $25,000–$40,000/month regardless of season. In peak months, this is easy to cover. In off-season months, you may be cash-flow negative by $5,000–$20,000/month. Over 6 off-season months, the cumulative cash shortfall can reach $30,000–$120,000. See <Link to="/blog/restaurant-slow-season-survival">restaurant slow season survival strategies</Link> for a full framework on managing this cycle.</p>
-
-      <h2>Types of Seasonal Tourism Markets (and How They Differ)</h2>
-      <h3>Beach and Coastal Markets</h3>
-      <p>Summer peak, winter off-season. Revenue concentrated in Memorial Day through Labor Day. Many beach-town restaurants close completely in January–February to reduce fixed costs. Those that stay open need a plan for 4–5 months of reduced revenue. The challenge: building enough reserves during summer to fund October through April without running out.</p>
-      <h3>Ski and Mountain Markets</h3>
-      <p>Winter peak (December–March), summer shoulder, spring/fall off-season. A ski town restaurant may do 55–65% of revenue in 4 winter months. Climate change variability makes early-season and late-season revenue increasingly uncertain, making reserve-building during peak even more important.</p>
-      <h3>College Towns and University Markets</h3>
-      <p>Academic year drives revenue (September–May), with summer being the slow season. Unlike beach or ski markets, the off-season is predictable—but it comes during summer when many restaurant owners expect growth. Plan for a 30–50% revenue drop from May through August.</p>
-      <h3>Destination and Event-Driven Markets</h3>
-      <p>Cities with annual events (Mardi Gras, SXSW, local festivals) see sharp spikes rather than sustained seasons. Revenue may be intensely concentrated in 2–4 weeks per year. For event-specific planning, see <Link to="/restaurant-cash-flow-guide">restaurant festival and event funding</Link>.</p>
-
-      <h2>The Peak Season Playbook: Building Reserves That Last</h2>
-      <p>The most common mistake seasonal restaurant owners make is spending peak-season profits on immediate needs (kitchen equipment, renovations, hiring bonuses) without allocating enough to an off-season reserve. Here&apos;s a framework for peak season cash management:</p>
-      <ul>
-        <li><strong>Calculate your monthly off-season burn rate:</strong> total fixed costs + minimum variable costs (skeleton crew, reduced inventory) during your slowest months</li>
-        <li><strong>Determine your off-season funding gap:</strong> burn rate × number of off-season months, minus expected reduced revenue</li>
-        <li><strong>Set aside 20–30% of peak revenue</strong> into a dedicated off-season reserve account — treat it as untouchable during peak</li>
-        <li><strong>Time major capital purchases</strong> (equipment, renovations) to shoulder season when you can use revenue without depleting the reserve</li>
-      </ul>
-      <p>Review your <Link to="/restaurant-cash-flow-guide">annual budget template</Link> and <Link to="/blog/restaurant-days-cash-on-hand">days cash on hand calculation</Link> to determine exactly how much reserve you need to carry through the off-season.</p>
-
-      <h2>Off-Season Strategies That Actually Work</h2>
-      <h3>Reduce Fixed Costs</h3>
-      <p>Negotiate with your landlord for a seasonal lease structure—reduced rent in off-season months is more common in tourist markets than you might think. Reduce utility costs with seasonal hours. Put some equipment on maintenance programs that pause during closure. Review <Link to="/blog/restaurant-occupancy-cost-ratio">occupancy cost ratio</Link> to understand how much of your revenue should be going to fixed facility costs.</p>
-      <h3>Diversify Revenue Streams</h3>
-      <p>Catering, private events, and local delivery can generate off-season revenue from a customer base that isn&apos;t tourist-dependent. Ghost kitchen operations (using your kitchen during off-peak hours for delivery-only brands) can add $3,000–$8,000/month in revenue with minimal additional cost. See <Link to="/restaurant-cash-flow-guide">ghost kitchen revenue strategies</Link> and <Link to="/restaurant-catering-funding">catering revenue development</Link>.</p>
-      <h3>Adjust Staffing Seasonally</h3>
-      <p>Build your staffing model around the season—core full-time staff year-round, seasonal part-time or contracted staff for peak. Be transparent with staff about the seasonal nature of the business; many employees in tourism markets expect and plan for seasonal work. See <Link to="/restaurant-staff-training-funding">cross-training strategies</Link> to make your core team more flexible during slow months.</p>
-
-      <h2>Funding the Off-Season Gap</h2>
-      <p>Even the best-planned reserve may not fully cover the off-season gap—especially if peak season underperforms expectations or unexpected expenses arise. <Link to="/restaurant-funding">Restaurant funding</Link> and <Link to="/restaurant-working-capital">working capital</Link> options can bridge the gap. Key considerations for seasonal businesses seeking funding:</p>
-      <ul>
-        <li><strong>Apply before the off-season starts</strong> — lenders look at recent revenue. Your strongest application window is during or right after peak season when revenue is highest</li>
-        <li><strong>Sales-based repayment structures</strong> (like merchant cash advances) are particularly well-suited to seasonal businesses because payments scale down when revenue drops</li>
-        <li><strong>Line of credit arrangements</strong> let you draw only what you need during slow months rather than taking a lump sum you may not need</li>
-        <li><strong>12-month vs. shorter terms</strong> — for seasonal businesses, longer repayment terms that span a full annual cycle often make more sense than short-term high-payment structures</li>
-      </ul>
-      <p>Many funding providers offer fast decisions and funding in 24–48 hours. Having an option in place before you need it gives you flexibility. Compare <Link to="/restaurant-cash-advance">restaurant cash advance</Link> vs. <Link to="/restaurant-cash-advance-vs-loan">line of credit options</Link> to understand which structure fits seasonal revenue patterns best.</p>
-
-      <h2>Frequently Asked Questions</h2>
-      <h3>How do seasonal restaurants survive the off-season?</h3>
-      <p>Successful seasonal restaurants use a combination of strategies: building a cash reserve during peak season (typically 20–30% of peak revenue), reducing fixed costs where possible (seasonal staffing, negotiated rent), diversifying with catering and events that draw local customers, and having funding options in place before the slow months begin.</p>
-      <h3>What percentage of revenue should I reserve for off-season?</h3>
-      <p>Most operators in high-seasonality markets need to reserve 20–30% of peak season revenue for off-season operations. The exact amount depends on your fixed cost structure and how long your off-season lasts. Calculate your monthly cash burn during your slowest months and multiply by the number of slow months to get your target reserve.</p>
-      <h3>When should I apply for off-season restaurant funding?</h3>
-      <p>During or right after peak season, when your revenue history is strongest. Waiting until you&apos;re already in the slow months means applying with lower recent revenue, which can affect how much you qualify for and at what terms. Having a funding option in place before you need it is almost always better than scrambling once cash flow drops.</p>
-      <h3>Can restaurant funding work for seasonal businesses?</h3>
-      <p>Yes. Sales-based repayment structures (merchant cash advances) are particularly well-suited to seasonal businesses because payments automatically scale with revenue—you pay more when revenue is high, less when it&apos;s slow. This alignment with actual cash flow makes them a popular option for beach, ski, and other seasonal restaurant operators.</p>
-      <h3>Should I close my restaurant in the off-season or stay open?</h3>
-      <p>This depends on your fixed cost structure and local off-season traffic. If rent continues regardless, staying open to generate at least some revenue is often better than a full closure. But if staying open means burning through reserves faster than a closure would, partial closure (reduced hours, limited menu) or full closure can make financial sense. Run the numbers specific to your market and lease terms.</p>
-      <h3>How do tourist restaurants handle payroll during slow months?</h3>
-      <p>Most use a combination of approaches: reducing to a core skeleton crew for off-season, using accrued vacation to smooth payroll costs, and having working capital available to cover payroll when needed. See <Link to="/blog/restaurant-payroll-management-guide">restaurant payroll management guide</Link> for a full framework on managing payroll through revenue swings.</p>
-      <CtaBlock />
-    </>
-  ),
   'restaurant-brunch-cash-flow': (
     <>
       <p>When brunch and weekends drive most of your revenue, weekday cash flow can be thin. Weekend sales may not hit until Tuesday. Payroll might be due Monday. The mismatch creates stress. Here&apos;s how to manage restaurant brunch and weekend cash flow.</p>
       <h2>Why Brunch and Weekends Drive Revenue</h2>
-      <p>People dine out more on weekends. Brunch can be 40% of weekly revenue for some concepts. But weekday traffic drops. Weekend cash may not hit until Tuesday. See <Link to="/blog/restaurant-slow-monday-cash-flow">restaurant slow Monday</Link> and <Link to="/blog/restaurant-credit-card-cash-flow-delay">credit card deposit delay</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
+      <p>People dine out more on weekends. Brunch can be 40% of weekly revenue for some concepts. But weekday traffic drops. Weekend cash may not hit until Tuesday. See <Link to="/blog/restaurant-slow-monday-cash-flow">restaurant slow Monday</Link> and <Link to="/restaurant-credit-card-deposit-delay-funding">credit card deposit delay</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
       <h3>Real Example: The Brunch Spot</h3>
       <p>A brunch-focused restaurant made 60% of revenue on weekends. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover payroll and vendors when weekday revenue was thin. Repayment tied to sales meant higher payments when weekend revenue arrived.</p>
       <h2>Managing Daypart Cash Flow</h2>
@@ -3230,7 +2940,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Mobile catering and event-based food service require capital for equipment, inventory, and operating cash—often before you get paid. Funding for mobile catering and event-based food service is a common challenge. Here&apos;s what options exist.</p>
       <h2>What Mobile Catering Needs</h2>
-      <p>Equipment: trucks, trailers, or portable setups. Inventory for each event. Permits and insurance. Operating cash before deposits arrive. See <Link to="/blog/food-truck-working-capital">food truck working capital</Link> and <Link to="/blog/restaurant-event-catering-capital">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-up when you have revenue history.</p>
+      <p>Equipment: trucks, trailers, or portable setups. Inventory for each event. Permits and insurance. Operating cash before deposits arrive. See <Link to="/blog/food-truck-working-capital">food truck working capital</Link> and <Link to="/restaurant-catering-funding">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-up when you have revenue history.</p>
       <h3>Real Example: The Wedding Season</h3>
       <p>A mobile caterer had a busy wedding season. They needed $20,000 for inventory and staff before deposits arrived. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to fund it. Event revenue covered the cost within two months.</p>
       <h2>Funding Mobile Catering</h2>
@@ -3289,27 +2999,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <CtaBlock />
     </>
   ),
-  'restaurant-event-catering-capital': (
-    <>
-      <p>Large events and catering orders require significant capital upfront. Funding large events and catering orders is a common challenge—inventory, staff, and sometimes equipment before you get paid. Here&apos;s what to plan for and how to fund it.</p>
-      <h2>What Event and Catering Capital Covers</h2>
-      <p>Inventory for the event. Additional staff. Sometimes rental equipment. Deposits may cover part—but you often need more before the event. See <Link to="/blog/restaurant-catering-deposit-funding">restaurant catering deposit funding</Link>, <Link to="/blog/restaurant-holiday-party-season">restaurant holiday party season</Link>, and <Link to="/restaurant-cash-flow-guide">restaurant festival and event funding</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-up.</p>
-      <h3>Real Example: The Gala</h3>
-      <p>A restaurant catered a 500-person gala. Total cost: $45,000. Deposit: $15,000. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the $30,000 gap. Final payment arrived two weeks after the event. The funding bridged the gap.</p>
-      <h2>Funding Event and Catering</h2>
-      <p><Link to="/restaurant-funding">Restaurant funding</Link> is often flexible-use. You can use it for inventory, staff, and event costs. Repayment tied to sales can align with event revenue. Many providers fund in 24–48 hours. Plan ahead—large events require capital early.</p>
-      <h2>Bottom Line</h2>
-      <p>Event and catering require capital upfront. <Link to="/restaurant-funding">Restaurant funding</Link> can fund the build-up. Many providers fund in 24–48 hours. Plan before the season.</p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can I use restaurant funding for event catering?</h3>
-      <p>Yes. Restaurant funding is often flexible-use and can fund inventory, staff, and event costs.</p>
-      <h3>How much capital do I need for large events?</h3>
-      <p>Varies by event size. Inventory, staff, and equipment add up. Deposits help but may not cover full cost. Plan for the gap.</p>
-      <h3>When should I secure event catering funding?</h3>
-      <p>Before the event season. Having options ready lets you take on larger events without cash flow stress.</p>
-      <CtaBlock />
-    </>
-  ),
   'restaurant-bridge-loan-alternative': (
     <>
       <p>When you need short-term capital to bridge a gap—between a loan closing, a sale, or a seasonal dip—traditional bridge loans can be slow and hard to get. Cash advance and working capital as bridge financing offer a faster alternative. Here&apos;s how they work.</p>
@@ -3335,7 +3024,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Large parties and group reservations drive revenue—but they require extra inventory and staff upfront. Funding inventory and staff for big events is a common challenge. Here&apos;s what to plan for and how to fund it.</p>
       <h2>What Group Reservations Require</h2>
-      <p>Extra inventory for the party. Additional staff. Sometimes a private room or special setup. Cash goes out before the party arrives. See <Link to="/blog/restaurant-private-dining">restaurant private dining</Link> and <Link to="/blog/restaurant-event-catering-capital">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-up.</p>
+      <p>Extra inventory for the party. Additional staff. Sometimes a private room or special setup. Cash goes out before the party arrives. See <Link to="/blog/restaurant-private-dining">restaurant private dining</Link> and <Link to="/restaurant-catering-funding">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-up.</p>
       <h3>Real Example: The 50-Person Party</h3>
       <p>A restaurant had a 50-person birthday party booked. They needed $5,000 for extra inventory and staff. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to fund it. The party revenue covered the cost the same night.</p>
       <h2>Funding Group Reservations</h2>
@@ -3545,7 +3234,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>When hiring is hard, you raise pay, offer incentives, or cut hours. Funding higher pay and incentives when hiring is hard hits cash flow before it pays off in retention. Restaurant worker shortage has forced many owners to pay more. Here&apos;s what options exist.</p>
       <h2>Why the Shortage Hurts Cash Flow</h2>
-      <p>Higher wages hit immediately. Revenue may not follow for weeks. You need staff to operate—you can&apos;t wait. See <Link to="/blog/restaurant-labor-shortage-funding">restaurant labor shortage and funding</Link> and <Link to="/blog/restaurant-employee-retention-cost">restaurant employee retention cost</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
+      <p>Higher wages hit immediately. Revenue may not follow for weeks. You need staff to operate—you can&apos;t wait. See <Link to="/blog/restaurant-turnover-cost">restaurant labor shortage and funding</Link> and <Link to="/blog/restaurant-employee-retention-cost">restaurant employee retention cost</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
       <h3>Real Example: The Wage War</h3>
       <p>A quick-service operator raised wages 15% to attract cooks. Payroll jumped $4,000/month. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the increase for three months while they adjusted scheduling and pricing. The funding bridged the gap until revenue caught up.</p>
       <h2>Funding Higher Pay During a Shortage</h2>
@@ -3608,7 +3297,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>When tipped wage rules change, payroll can jump. Restaurant tipped minimum wage changes affect how you pay staff and what you owe. Here&apos;s what to expect and how to fund the transition.</p>
       <h2>Why Tipped Wage Changes Matter</h2>
-      <p>Some states have raised or eliminated the tip credit. You may owe more per hour. The change hits payroll immediately. See <Link to="/blog/restaurant-labor-cost-increase">restaurant labor cost increase</Link> and <Link to="/blog/restaurant-labor-shortage-funding">restaurant labor shortage funding</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
+      <p>Some states have raised or eliminated the tip credit. You may owe more per hour. The change hits payroll immediately. See <Link to="/blog/restaurant-labor-cost-increase">restaurant labor cost increase</Link> and <Link to="/blog/restaurant-turnover-cost">restaurant labor shortage funding</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
       <h3>Real Example: The Tip Credit Change</h3>
       <p>A restaurant in a state that raised the tipped minimum saw payroll increase $2,000/month. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to cover the transition while they adjusted scheduling and pricing.</p>
       <h2>Funding Tipped Wage Transitions</h2>
@@ -3646,70 +3335,11 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <CtaBlock />
     </>
   ),
-  'restaurant-staff-training-cost': (
-    <>
-      <p><strong>Quick Answer:</strong> Restaurant staff training costs $1,000–$5,000+ per employee when you factor in onboarding time, certifications, and lost productivity during ramp-up. ServSafe food handler certification runs $15–$150 per employee. Manager-level training programs can cost $500–$3,000 per manager. High turnover makes these costs repeat constantly—which is why training ROI matters as much as the upfront number.</p>
-      <p>Training is one of the most underestimated expenses in restaurant operations. Owners budget for food and labor but forget that every new hire represents a real dollar cost before they generate any return. Here&apos;s a realistic breakdown of what restaurant staff training actually costs—and how to fund it when cash flow is tight.</p>
-
-      <h2>What Restaurant Staff Training Actually Costs</h2>
-      <p>Training costs fall into four categories: onboarding time, certifications, ongoing development, and the hidden cost of productivity loss during ramp-up.</p>
-      <h3>Onboarding and Initial Training</h3>
-      <p>A new server or line cook typically takes 2–4 weeks to reach full productivity. During that time, you&apos;re paying them full wages while their output is 50–70% of a seasoned employee. For a full-time employee earning $15/hour, that&apos;s $600–$2,400 in above-productivity wages just in the ramp-up window. Add the cost of a trainer&apos;s time—often a senior employee pulled off productive work—and initial onboarding for one employee easily runs $1,500–$4,000.</p>
-      <h3>Required Certifications</h3>
-      <p>Food handler certifications (ServSafe, TABC, local health department cards) are legally required in most states. Costs per employee:</p>
-      <ul>
-        <li>ServSafe Food Handler certificate: $15–$45 per person</li>
-        <li>ServSafe Food Manager certification (required for at least one manager per location in many states): $35–$150 per person plus exam fees</li>
-        <li>Alcohol service certification (TIPS, TABC, RBS): $15–$75 per person</li>
-        <li>State food handler card renewals: typically every 2–3 years</li>
-      </ul>
-      <p>A restaurant with 20 staff cycling certifications annually can spend $1,500–$5,000+ just on compliance certifications. For compliance-specific costs, see <Link to="/blog/restaurant-food-handler-certification">food handler certification costs</Link> and <Link to="/restaurant-payroll-funding">minimum wage and compliance requirements</Link>.</p>
-      <h3>Management and Leadership Training</h3>
-      <p>Investing in manager development pays dividends in retention and operations quality—but it&apos;s expensive. External restaurant management programs run $500–$3,000 per manager. Online platforms like ServSuccess or National Restaurant Association training modules run $200–$800/year per user. Sending a manager to an industry conference or workshop: $500–$2,000 including travel. Many multi-unit operators budget $3,000–$8,000 per manager per year for development.</p>
-      <h3>POS and Technology Training</h3>
-      <p>Switching or upgrading your POS system means training every employee on the new software. For a 20-person staff, plan 4–8 hours of paid training time plus 1–2 weeks of reduced productivity while staff learns the system. At $15/hour average wage, that&apos;s $1,200–$2,400 in training wages alone. See <Link to="/restaurant-cash-flow-solutions">kitchen display system costs</Link> and <Link to="/restaurant-payroll-funding">scheduling software options</Link> for more on technology investment.</p>
-
-      <h2>The Real Cost: What Turnover Does to Training Spend</h2>
-      <p>The restaurant industry averages 75% annual staff turnover. That means if you have 20 employees, you&apos;re replacing 15 people per year. If each replacement costs $1,500–$4,000 to train, your annual training spend is $22,500–$60,000—and that&apos;s before any development investment. This is why <Link to="/restaurant-payroll-funding">employee retention</Link> and <Link to="/blog/restaurant-turnover-cost">turnover cost reduction</Link> are the highest-ROI investments for most restaurant operators. Spending $500 more per employee on development to reduce turnover by even 20% can save $4,500–$12,000 annually on training replacement costs.</p>
-
-      <h2>How to Calculate Your Training ROI</h2>
-      <p>Before funding training, run a quick ROI check:</p>
-      <ul>
-        <li><strong>Cost to train one employee:</strong> certification fees + trainer time + productivity ramp-up wages</li>
-        <li><strong>Annual turnover rate:</strong> how many of this role you replace per year</li>
-        <li><strong>Breakeven point:</strong> how long before this employee&apos;s output covers their training cost</li>
-        <li><strong>Development investment payback:</strong> if a $1,000 training program improves a manager&apos;s efficiency by 10%, and they manage $500,000 in labor annually, the payback is 2 months</li>
-      </ul>
-      <p>For a deeper look at restaurant financial benchmarks, see <Link to="/blog/restaurant-labor-cost-percentage">labor cost percentage guide</Link> and <Link to="/blog/restaurant-kpi-guide">restaurant KPI guide</Link>.</p>
-
-      <h2>Funding Training When Cash Flow Is Tight</h2>
-      <p>Training costs are unavoidable but timing them against cash flow is a real challenge—especially when you&apos;re replacing staff during slow seasons. <Link to="/restaurant-funding">Restaurant funding</Link> and <Link to="/restaurant-working-capital">working capital</Link> are flexible-use and can cover training costs. Many providers fund in 24–48 hours, which matters when you need a ServSafe exam booked this week or a new manager program starting next month.</p>
-      <p>Key situations where funding training makes sense: replacing a key manager mid-year, investing in a certification program before a health department inspection, or rolling out new technology that requires company-wide training. Compare funding options against the cost of NOT training—service quality issues, compliance failures, and higher turnover all have dollar costs too. See <Link to="/blog/restaurant-payroll-management-guide">payroll management guide</Link> to understand how training spend fits into your overall labor budget.</p>
-
-      <h2>Budgeting for Training Proactively</h2>
-      <p>High-performing operators build training into the annual budget rather than treating it as a surprise expense. A practical framework: allocate 1–2% of annual labor spend to training and development. On $400,000 in annual labor, that&apos;s $4,000–$8,000—enough for all required certifications, some management development, and a cushion for unexpected turnover training costs. Review your <Link to="/restaurant-cash-flow-guide">annual budget template</Link> and <Link to="/blog/restaurant-financial-planning-guide">restaurant financial planning guide</Link> for how to integrate training costs into your P&L.</p>
-
-      <h2>Frequently Asked Questions</h2>
-      <h3>How much does it cost to train a restaurant employee?</h3>
-      <p>Total cost including onboarding time, productivity ramp-up, and required certifications runs $1,000–$5,000+ per employee depending on the role. A line cook may cost $1,500–$3,000 to onboard and certify. A manager replacement often costs $3,000–$8,000 when you include development and ramp-up time.</p>
-      <h3>What certifications do restaurant staff need?</h3>
-      <p>Requirements vary by state and role. Most locations require food handler cards ($15–$45 each) for all staff handling food. Many states require a certified Food Manager on site (ServSafe Manager, $35–$150 per person). Alcohol service certification (TIPS, TABC) is required in states with dram shop liability laws. Check your state health department for specific requirements.</p>
-      <h3>How do I fund restaurant staff training?</h3>
-      <p>Restaurant working capital and cash advances are flexible-use and can cover training costs. Many providers fund in 24–48 hours. You can also budget training into your quarterly cash flow plan so certification renewals and development programs don&apos;t catch you off guard.</p>
-      <h3>Is restaurant staff training tax deductible?</h3>
-      <p>Generally yes—employee training and development costs are deductible as a business expense under IRS rules. This includes certification fees, training materials, and the wages of employees during paid training time. Consult your accountant for specifics on your situation.</p>
-      <h3>How do I reduce restaurant training costs?</h3>
-      <p>Build internal training systems (documented SOPs, training checklists) so experienced staff can onboard new hires efficiently. Cross-train employees so fewer people need to be replaced for any given role. Invest in retention to reduce turnover—every employee you keep is one fewer training cycle you pay for.</p>
-      <h3>What is a realistic annual training budget for a restaurant?</h3>
-      <p>Most operators should budget 1–2% of annual labor spend for training and development. On a $300,000–$500,000 annual labor budget, that&apos;s $3,000–$10,000 per year. High-turnover concepts may need to budget higher; well-staffed operations with strong retention can often manage at the lower end.</p>
-      <CtaBlock />
-    </>
-  ),
   'restaurant-soft-opening': (
     <>
       <p>Soft openings bring in some revenue—but often not enough to cover full costs. Managing cash flow during a soft opening period is a common challenge. Here&apos;s what to expect and how to fund it.</p>
       <h2>Why Soft Openings Strain Cash Flow</h2>
-      <p>Limited hours or capacity. Revenue is partial. Rent, utilities, and payroll are full. The gap can last weeks. See <Link to="/blog/restaurant-opening-delayed">restaurant opening delayed</Link>, <Link to="/blog/restaurant-pre-opening-costs">restaurant pre-opening costs</Link>, and <Link to="/blog/restaurant-pop-up-funding">restaurant pop-up funding</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
+      <p>Limited hours or capacity. Revenue is partial. Rent, utilities, and payroll are full. The gap can last weeks. See <Link to="/blog/restaurant-opening-delayed">restaurant opening delayed</Link>, <Link to="/blog/restaurant-opening-costs-breakdown">restaurant pre-opening costs</Link>, and <Link to="/blog/restaurant-pop-up-funding">restaurant pop-up funding</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can bridge the gap.</p>
       <h3>Real Example: The Two-Week Soft</h3>
       <p>A restaurant did a two-week soft opening at 50% capacity. Revenue was thin; costs were full. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> based on their other location to cover the gap. Grand opening brought full revenue.</p>
       <h2>Funding Soft Openings</h2>
@@ -3835,7 +3465,7 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
     <>
       <p>Private dining and event space can drive revenue—but they require investment. Funding private dining or event space upgrades is a common challenge. Here&apos;s what to consider.</p>
       <h2>What Private Dining Costs</h2>
-      <p>Space build-out, furniture, AV, sometimes a separate entrance. Costs vary—from thousands to tens of thousands. See <Link to="/blog/restaurant-group-reservations">restaurant group reservations</Link> and <Link to="/blog/restaurant-event-catering-capital">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-out.</p>
+      <p>Space build-out, furniture, AV, sometimes a separate entrance. Costs vary—from thousands to tens of thousands. See <Link to="/blog/restaurant-group-reservations">restaurant group reservations</Link> and <Link to="/restaurant-catering-funding">restaurant event and catering capital</Link>. <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can fund the build-out.</p>
       <h3>Real Example: The Private Room</h3>
       <p>A restaurant added a private dining room. Cost: $25,000. They used <Link to="/restaurant-working-capital">restaurant working capital</Link> to fund it. Private events paid for the room within a year.</p>
       <h2>Funding Private Dining</h2>
@@ -4293,330 +3923,6 @@ export function getBlogContent(slug: string, meta: BlogPostMeta): ReactNode {
       <p>Yes. Restaurant funding can fund portioning tools, training, or bridge gaps when food cost spikes.</p>
       <h3>What tools help with portion control?</h3>
       <p>Scales, scoops, portion bags, and standardized recipes. Train staff and audit periodically.</p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-vendor-cut-off-credit': (
-    <>
-      <p>
-        When a vendor puts your account on hold, you do not have weeks to think. You have a short window before it hits your menu, your prep, your staff&apos;s morale, and your ability to open tomorrow the way you planned. If you are reading this late at night, breathe once, then work the list. Experienced operators do not ignore the problem—they call, they confirm numbers, and they line up cash the same day if needed. For the full picture of how payroll and vendor deadlines collide, see{' '}
-        <Link to="/restaurant-vendor-bill-due-payroll-coming">restaurant vendor bill due with payroll coming</Link>. For a broader comparison of products, see <Link to="/restaurant-funding">restaurant funding</Link> options.
-      </p>
-      <h2>Why vendors cut off credit</h2>
-      <p>
-        Broadline and specialty suppliers are not charities. They extend net-15 or net-30 terms because they expect predictable payment. When you miss invoices, pay chronically late, or bounce a check, you signal risk. Slow pay is the most common trigger—cash did not clear before their cutoff. NSF checks are worse: they can flip you to COD overnight. Some distributors also tighten terms when your volume drops, your account ages, or corporate risk scores your business higher. None of that requires a lecture at 11pm—just know they are protecting their own cash flow, and your job is to make them whole or negotiate a path that keeps product moving.
-      </p>
-      <p>
-        If you are behind, assume the worst vendor is the one you need tomorrow morning. Protein, dairy, and broadline are often non-negotiable for service. Address them first.
-      </p>
-      <p>
-        Operators sometimes try to &quot;juggle&quot;—pay the loudest caller while the quiet account goes another week. That works until the quiet account is your produce house on a Saturday morning. If you are juggling, write the order of operations on paper: who can shut you down, who will negotiate, and who will take a card payment for today&apos;s drop only. That list is your triage sheet. If you are embarrassed, get over it fast; the vendor has heard every story. What they have not heard enough of is a calm voice, a verified balance, and a payment timestamp they can log.
-      </p>
-      <p>
-        Also check whether the hold is <strong>company-wide policy</strong> or <strong>rep-level discretion</strong>. A relationship manager sometimes has authority to release a one-time delivery if you push a partial payment or corporate card while the rest is pending. Ask directly: &quot;What exact amount moves this account off hold for tomorrow&apos;s truck?&quot; Binary questions get binary answers.
-      </p>
-      <h2>The first 24 hours: what to do in order</h2>
-      <p>
-        <strong>Call the vendor today.</strong> Email alone is weak when trucks stop. Ask for the exact past-due balance, any late fees, and whether deliveries are already COD. Get a name and direct line. <strong>Do not argue about old disputes on the first call</strong>—confirm the number, pay or commit, then dispute line items after you are not dead in the water.
-      </p>
-      <p>
-        <strong>Get the balance in writing.</strong> An updated statement, screenshot of the portal, or email confirmation protects you when you wire or ACH. <strong>Ask about a short catch-up plan.</strong> Some houses will split arrears over a week or two if you put skin in the game now. If they agree, follow up with an email recap: amounts, dates, method of payment.
-      </p>
-      <p>
-        If you cannot cover the full amount from the register, stop hoping the weekend will save you—move to funding options in parallel (below). Time is what you are trading, and you are already short.
-      </p>
-      <h2>If you wait: COD, missed drops, and the competitor who paid</h2>
-      <p>
-        When credit is gone, you are often on COD or prepay. That means every delivery needs cash before the truck leaves—while you are still catching up on yesterday. Miss a drop and you run out of key SKU on a Friday night. Meanwhile your competitor two blocks away gets full service because their account is clean. Vendors also talk; small markets are tight. The reputational hit lasts longer than one rough week.
-      </p>
-      <p>
-        Worst case, legal demand letters and liens can enter the picture when balances get large. You do not need that noise while you are trying to plate food. Fix the balance or negotiate before it escalates.
-      </p>
-      <h2>How owners get current fast</h2>
-      <p>
-        When operations cannot close the gap in time, many owners use <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">restaurant working capital</Link>—flexible-use products that look at recent revenue and bank activity. Decision is often same day or next day; funds frequently hit in about <strong>24–48 hours</strong> via ACH when paperwork is complete. You use the lump sum to pay the vendor, attach the confirmation to your account rep, and ask when terms can resume.
-      </p>
-      <p>
-        This is not magic—it is timing. You are buying a bridge so the walk-in stays full and the distributor picks up the phone. Compare total cost vs. the cost of running out of product during service. For a panic scenario where vendor deadlines and payroll land together, our guide on{' '}
-        <Link to="/restaurant-vendor-bill-due-payroll-coming">vendor bills due with payroll coming</Link> walks through prioritization.
-      </p>
-      <p>
-        When you speak with underwriting, have three months of bank statements saved as PDFs, not photos of crumpled paper. Know your approximate weekly card volume and your average daily balance trend. If you just made a large deposit that has not cleared, say so—ACH timing matters to how they size an offer. If you have multiple locations, clarify which entity is applying. Confusion delays approval; clarity speeds it.
-      </p>
-      <p>
-        After funding hits, pay the vendor the way <em>they</em> want to be paid—ACH, wire, or card—because &quot;paid&quot; means &quot;cleared,&quot; not &quot;I initiated.&quot; Forward the confirmation to your rep and ask for written acknowledgment that the account is active for terms again. If they require a short COD period, calendar the exact dates you must graduate back to net terms. Miss one and you reset the clock.
-      </p>
-      <h2>Preventing the next cutoff</h2>
-      <p>
-        After you stabilize: run a rolling 13-week cash forecast—even a simple spreadsheet. Pay critical vendors first. Build a small supplier reserve during strong weeks. If you know a slow stretch is coming, line up <Link to="/restaurant-funding">restaurant funding</Link> before you are underwater, not after the hold notice.
-      </p>
-      <p>
-        Operationally, tighten ordering so you are not sitting on excess spoilage while invoices age. Negotiate where you can—case breaks, delivery days, minimums—but do not negotiate yourself into stockouts. If your menu depends on a specialty importer, treat that relationship like oxygen: fewer SKUs, more consistent payment, better communication. Prevention is boring; it is also what keeps you from reading articles like this at midnight again.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can I get my vendor credit restored?</h3>
-      <p>
-        Often yes, after you pay what you owe or honor a written plan. Expect stricter terms temporarily—shorter nets or COD windows—until you rebuild trust with on-time payments.
-      </p>
-      <h3>How fast can I get funding to pay a vendor?</h3>
-      <p>
-        Many providers decision quickly and fund in about 24–48 hours. Have PDF bank statements, ID, and voided check or banking details ready before you apply.
-      </p>
-      <h3>What if I have multiple vendors behind?</h3>
-      <p>
-        Triage: who can stop service first? Pay them or negotiate hardest. One infusion of capital can clear the worst balance and stop a cascade—then fix the underlying cash timing.
-      </p>
-      <p>
-        When you are ready to compare a match to your situation:{' '}
-        <a href={FIND_MATCH_URL} target="_blank" rel={AXIANT_LINK_REL}>
-          See What Restaurant Funding Options May Be Available
-        </a>
-        . Not all applicants qualify; terms vary by provider.
-      </p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-make-payroll-friday': (
-    <>
-      <p>
-        This is one of the most stressful situations a restaurant owner faces. Payroll is fixed. Revenue is not. When Friday is coming and the math does not work, you need a sequence—not a panic spiral. Here is what experienced operators do: they face the number, they pick the fastest legitimate fix, and they communicate with people who depend on them. For context on payroll pressure specifically, read <Link to="/cant-make-restaurant-payroll">can&apos;t make restaurant payroll</Link> and our topic on <Link to="/restaurant-payroll-funding">restaurant payroll funding</Link>.
-      </p>
-      <h2>Why good restaurants still hit this wall</h2>
-      <p>
-        You are not &quot;bad at business&quot; because a Friday is tight. Restaurants run on thin cash buffers, card deposits that land 2–3 business days later, and weekends that make or break the week. Sunday brunch money may not clear before payroll pulls. A vendor auto-pull, rent, or a tax debit can clear the account the same morning payroll tries to run. That is a <strong>timing mismatch</strong>, not necessarily a broken model—though repeated misses mean you must fix forecasting and pricing, not only borrow.
-      </p>
-      <p>
-        Add tip pooling, catering deposits, and third-party delivery payouts to the mess: money shows up in your P&amp;L psychology before it shows up spendable in payroll. Owners staring at a POS summary think they are flush; the bank account says otherwise until batches settle. If you run multiple entities or use personal cards for small buys, the picture gets worse. The point is not guilt—the point is clarity. Write down the exact payroll amount including taxes and tips-out, then compare to cleared bank cash, not &quot;expected&quot; sales.
-      </p>
-      <p>
-        If you are behind on sales tax or payroll taxes, separate that problem immediately—government obligations carry penalties and personal exposure that unsecured vendors do not. This article is about hourly triage; a tax problem may need a parallel call to your accountant or the agency. Do not fund payroll by silently skipping a trust tax deposit.
-      </p>
-      <h2>What not to do</h2>
-      <p>
-        <strong>Do not ghost your team.</strong> Silence reads as disrespect or insolvency. <strong>Do not knowingly float payroll you cannot cover</strong>—NSF payroll is a trust killer and can trigger penalties. <strong>Do not max out personal cards at 29% APR</strong> without at least comparing revenue-based options that may be structured for your sales pattern. And do not &quot;borrow&quot; sales tax or trust deposits— that is a legal and ethical trap.
-      </p>
-      <h2>Options by speed (realistic order)</h2>
-      <p>
-        <strong>1) Restaurant cash advance or working capital.</strong> With complete bank statements, many providers decision same day or next day and fund in about <strong>24–48 hours</strong>. These are common tools for payroll gaps when you have consistent card and deposit history. See <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and <Link to="/restaurant-working-capital">restaurant working capital</Link>.
-      </p>
-      <p>
-        <strong>2) Processor advance against settlements.</strong> Ask your card processor if they offer an advance on pending batch settlements. Fees matter—do the math vs. missing payroll.
-      </p>
-      <p>
-        <strong>3) A vendor you trust.</strong> Sometimes you can move a non-critical invoice a few days—not payroll, not tax—to free cash. Be upfront.
-      </p>
-      <p>
-        <strong>4) Personal funds—last resort.</strong> If you inject personal money, document it as a loan or capital contribution with your accountant so books stay clean.
-      </p>
-      <h2>How the funding process actually works</h2>
-      <p>
-        Most applications start online. You upload recent business bank statements, provide ownership details, and sometimes card processing summaries. Underwriting focuses on cash flow more than a perfect credit file. If approved, you receive a contract with factor rate or fees and a daily or weekly remittance structure tied to sales. Funds usually arrive by ACH—same-day wires exist in some cases but are not guaranteed. The point is to get payroll covered, then adjust operations so you are not repeating the cycle weekly.
-      </p>
-      <p>
-        Read the contract like an adult: daily remittance as a percent of card sales feels painless until Tuesday is slow and Thursday is rent. Model two slow weeks in a row. If the product still beats the alternative—losing staff, NSF fees, or legal exposure—proceed. If it does not, you need a different lever: labor hours, menu price, or purchasing. Funding is oxygen; it is not a substitute for air quality.
-      </p>
-      <p>
-        Keep a simple paper trail: screenshot the approval, save the funding agreement PDF, note the effective ACH arrival date, and immediately schedule payroll once funds clear. Banks sometimes hold large incoming wires or ACHs for risk review on new relationships—ask your rep if any holds apply so you do not promise staff a date you cannot hit.
-      </p>
-      <h2>What to tell your staff if Friday is too close</h2>
-      <p>
-        If you cannot hit the exact pay date, say so early with a <strong>specific make-good date</strong> and how you will communicate updates. Partial payment on time beats silence. Staff remember how you handled it—panic is human; evasion is what burns bridges. Then fix the cause: slower days, theft, pricing, or vendor terms. Use <Link to="/restaurant-payroll-funding">restaurant payroll funding</Link> guides alongside <Link to="/cant-make-restaurant-payroll">this payroll crisis page</Link> if you need a checklist.
-      </p>
-      <p>
-        Legally and culturally, wage rules vary by state—this is not legal advice—but ethically your people planned their lives around a date. If you are cutting hours next week to stabilize, say that too. Consistency beats surprise. After the crisis passes, post-mortem with your manager or bookkeeper: what would have warned you five days earlier? Usually it is a daily cash position report, not a monthly P&amp;L.
-      </p>
-      <p>
-        If you run tipped payroll, remember charge tips and pooled payouts add complexity—cash due to staff may not match the simple hourly total. Verify your payroll provider&apos;s pull schedule. If you use multiple systems for scheduling and payroll, reconcile early in the week. Friday morning surprises are almost always visible by Tuesday if someone is looking. Assign a single owner to cash position every morning—no owner, no accountability. That discipline is free; use it before you pay for capital.
-      </p>
-      <p>
-        Finally, separate drama from math. List every cash inflow before Friday: cleared card batches, expected deposits, catering checks that actually cleared, and any personal buffer you are willing to deploy. List every outflow: payroll taxes, vendor pulls, loan payments, rent. If the gap is real after honest accounting, you are not failing—you are in a timing problem that capital or operational cuts can address. If the gap persists after funding, you have a margin problem: pricing, theft, overstaffing, or menu cost. Fix both tracks in parallel so this Friday is not Groundhog Day. That is how you turn a crisis into a one-time story instead of a monthly habit.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can I get restaurant payroll funding in 24 hours?</h3>
-      <p>
-        Sometimes decisions come that fast; funding to your bank often still takes about 24–48 hours. Start the application immediately and upload clean PDFs—no screenshots if you can avoid them.
-      </p>
-      <h3>What do I need to apply?</h3>
-      <p>
-        Typically several months of business bank statements, business EIN and address, owner ID, and sometimes processing statements. Incomplete files are the main delay.
-      </p>
-      <h3>Will this hurt my credit?</h3>
-      <p>
-        Depends on the product and whether a hard pull is used. Ask before you authorize. Many products emphasize business revenue over personal score, but read what you sign.
-      </p>
-      <h3>What if I have missed payroll before?</h3>
-      <p>
-        Own it with staff and fix the schedule. Funding can bridge once; it cannot replace profit. Pair capital with a weekly cash forecast starting Monday.
-      </p>
-      <p>
-        Ready to see matches?{' '}
-        <a href={FIND_MATCH_URL} target="_blank" rel={AXIANT_LINK_REL}>
-          See What Restaurant Funding Options May Be Available
-        </a>
-        . Not all applicants qualify; terms vary by provider.
-      </p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-walk-in-cooler-broke-what-to-do': (
-    <>
-      <p>
-        The first two hours matter most. When your walk-in cooler or freezer stops holding temp, you are racing food safety, customer trust, and money on the line. This is the order operators use: secure product, call a commercial tech, document for insurance, and line up cash if the quote outruns your checking account. For equipment-focused financing context, see <Link to="/restaurant-refrigeration-financing">restaurant refrigeration financing</Link>; for a deep dive on immediate failure modes, read{' '}
-        <Link to="/blog/restaurant-refrigeration-emergency">restaurant refrigeration emergency</Link>.
-      </p>
-      <h2>Two-hour emergency checklist</h2>
-      <p>
-        <strong>1) Read the thermometer—twice.</strong> Log the time and temperature. If the unit is cycling warm, you need decisions now. <strong>2) Move product.</strong> Shift salvageable cold food to any working cooler, freezer, or ice-down bins. Label what moved when. <strong>3) Call a commercial refrigeration company</strong>—not residential HVAC. Ask for emergency service and ETA. <strong>4) Ask repair vs. replace.</strong> If the unit is old and leaking refrigerant yearly, replacement math may beat another bandage.         <strong>5) Get a rental or loaner quote</strong> if repairs cannot happen same day—temporary walk-ins exist in many markets for a weekly fee that beats throwing out ten thousand in protein.
-      </p>
-      <p>
-        In those two hours, assign roles: one person owns the thermometer log, one owns vendor calls, one owns moving product. If you are short-staffed, pause non-essential prep and pull a manager off the floor—this is a code-red moment, not a &quot;we will figure it out&quot; moment. If health inspectors are active in your city on weekends, know their after-hours line. Being proactive beats being defensive when a customer posts a photo of warm chicken.
-      </p>
-      <p>
-        If the failure is electrical, flip breakers once safely—then stop amateur heroics. Commercial refrigeration on bad power can burn compressors or start fires. If you smell burning oil or see repeated trips, kill power per tech guidance and get a licensed electrician in the same sentence as the refrigeration tech. Your goal is not a cheap patch; your goal is a verified safe box that holds 34°F steady on a Friday night.
-      </p>
-      <h2>Food safety rules in plain English</h2>
-      <p>
-        Cold holding for refrigerated TCS foods is typically <strong>41°F or below</strong> (confirm your local code). When you cannot verify safe cold holding, you treat product as compromised. The &quot;two-hour rule&quot; for the danger zone is a general FDA guideline for exposure—not a license to gamble when a cooler is drifting warm. If product has sat above safe temps, you may need to discard. <strong>Document everything:</strong> photos of the thermometer, the work order, spoiled inventory lists—your insurer and your accountant will ask. When in doubt, call your local health department hotline for guidance; staying open illegally is more expensive than a dark night.
-      </p>
-      <p>
-        Train your team now—before the next emergency—on where backup storage lives, how to stage ice baths safely, and how to label discarded product. In a panic, untrained staff will try to &quot;save&quot; food because food cost hurts; your job is to protect customers and your license. Write a one-page SOP and stick it on the walk-in door. That page is worth more than another special on the menu.
-      </p>
-      <p>
-        If you donate or destroy inventory, keep counts. Some insurers cover spoilage with proof; some do not. Either way, your books need a clean story—waste logs, photos, and line items—so your CPA can treat the loss correctly at tax time. A chaotic cooler failure is expensive; a chaotic paper trail makes it worse.
-      </p>
-      <h2>What emergency repairs cost</h2>
-      <p>
-        Compressor or major sealed-system work often lands around <strong>$1,500–$4,000</strong> depending on parts and access. Electrical gremlins, door gaskets, or fans may be hundreds. Full replacement of a walk-in commonly runs <strong>roughly $15,000–$60,000+</strong> installed—size, insulation, refrigeration load, and local code drive the spread. Get two quotes when time allows; get one quote fast when it does not.
-      </p>
-      <h2>Funding when you need money before the tech leaves</h2>
-      <p>
-        <Link to="/restaurant-working-capital">Restaurant working capital</Link> and <Link to="/restaurant-cash-advance">restaurant cash advance</Link> are frequently used for equipment emergencies because they are flexible-use and can decision fast. Many fund in about <strong>24–48 hours</strong> with complete bank statements. Tell the truth on the application: &quot;walk-in refrigeration failure—repair or replacement quote attached.&quot; Underwriters have seen it before. Also revisit <Link to="/blog/restaurant-refrigeration-emergency">restaurant refrigeration emergency</Link> for parallel steps on product salvage.
-      </p>
-      <h2>If you cannot afford it tonight</h2>
-      <p>
-        Rental cold storage, ice, and simplified menus buy time. Some repair shops offer payment plans—read fees carefully. Short-term funding may still be cheaper than losing a weekend of sales or a health violation for improper cooling. Link the operational plan with dollars: what you save by staying open vs. what capital costs.
-      </p>
-      <p>
-        Communicate with guests if the menu shrinks: &quot;limited menu tonight due to equipment service&quot; beats mystery quality issues. If you close for safety, post on your door and your channels—clarity reduces refund demands and review bombs. Then reopen clean with temps logged and staff briefed. A bad night handled honestly often costs less than a month of bad reviews from people who got sick.
-      </p>
-      <p>
-        Think about redundancy for next time: a small reach-in backup for high-risk items, a service contract with a real SLA, or a relationship with a rental house before you need them. None of that helps tonight—but if you survive tonight, schedule the post-mortem while memory is fresh. Restaurants that survive equipment shocks build capital access and maintenance discipline before the next heat wave.
-      </p>
-      <p>
-        If you are considering used equipment to save money, factor install, refrigerant, warranty, and code compliance—cheap boxes get expensive fast when they fail in July. If replacement is the right call, size the unit correctly for your menu and peak volume—not just the sticker price. A funded replacement that holds temp beats a bargain that fails twice.
-      </p>
-      <p>
-        Night-shift discipline matters: verify door seals and hinges weekly, keep condenser coils clean per manufacturer spec, and train staff not to block fans with sheet pans. Many &quot;sudden&quot; failures are cumulative neglect that finally trips a high-pressure switch. You cannot maintain your way out of a dead compressor—but you can buy months of warning with basic care. Log maintenance like you log temps; inspectors and insurers both love paper when things go wrong.
-      </p>
-      <p>
-        If your walk-in shares controls with other kitchen loads, ask your tech whether electrical upgrades are needed before you throw good money at a third compressor on an undersized circuit. Voltage drops and nuisance trips masquerade as mystery failures. A proper load calculation costs less than another spoiled weekend. Tie electrical findings back to funding requests—underwriters understand capital repairs better than vague &quot;cash tight&quot; stories without scope.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>How long can food stay safe in a broken walk-in?</h3>
-      <p>
-        Safe time depends on temperature, not hope. Above safe cold holding, risk climbs quickly—act and document temps; discard unsafe product per your plan.
-      </p>
-      <h3>How much does emergency walk-in repair cost?</h3>
-      <p>
-        Minor fixes may be hundreds; major work often lands in the low thousands; replacement can be tens of thousands. Always get a written quote.
-      </p>
-      <h3>Can I get same-day funding for refrigeration emergencies?</h3>
-      <p>
-        Same-day decisions happen; bank funding usually follows in about 24–48 hours. Apply immediately if you need a lump sum.
-      </p>
-      <h3>Does insurance cover walk-in cooler failures?</h3>
-      <p>
-        Maybe—equipment breakdown or property policies differ. File fast, document the loss, and do not assume coverage timing matches the repair schedule.
-      </p>
-      <p>
-        Explore options when time matters:{' '}
-        <a href={FIND_MATCH_URL} target="_blank" rel={AXIANT_LINK_REL}>
-          See What Restaurant Funding Options May Be Available
-        </a>
-        . Not all applicants qualify; terms vary by provider.
-      </p>
-      <CtaBlock />
-    </>
-  ),
-  'restaurant-behind-on-rent-what-to-do': (
-    <>
-      <p>
-        Being late on rent is more common than most owners admit in public. What matters is what you do before the next business day opens. Landlords generally prefer a paying tenant over vacancy—even when they are frustrated—until frustration turns into nonpayment with no plan. Here is how notices usually progress, how to talk like a partner, and how restaurants use short-term capital to get current. For rent pressure tied to increases, see <Link to="/restaurant-rent-increase-funding">restaurant rent increase funding</Link>; for occupancy cost strategy broadly, read <Link to="/restaurant-lease-too-expensive">restaurant lease too expensive</Link>.
-      </p>
-      <h2>What landlords typically do (before eviction)</h2>
-      <p>
-        Most commercial leases include a grace period and late-fee language. After that, you may see a formal notice, a demand letter, and eventually a conversation about cure periods. <strong>Eviction is a process, not a same-day event</strong>—but timelines vary wildly by state, county, and lease. Some jurisdictions move faster than others. Do not treat &quot;they have not filed yet&quot; as permission to ignore the problem. The landlord is watching bank deposits through your rent pattern just like you watch covers.
-      </p>
-      <p>
-        In many cases, a landlord who believes you will pay will work with a written schedule. The ones who escalate fastest are the ones who get silence, bounced payments, or repeated broken promises.
-      </p>
-      <p>
-        Commercial tenants sometimes assume residential-style protections—do not. Your lease may accelerate rent, charge default interest, or bill legal fees after a notice. Read the default section tonight, not after a process server arrives. If you have a personal guaranty, understand what that means for your home and savings. Fear is useless; facts are leverage. Write down the exact monthly base rent, CAM, taxes, and insurance pass-throughs so you are not negotiating the wrong number under stress.
-      </p>
-      <p>
-        If your restaurant is in a center with co-tenancy clauses or percentage rent, a slow plaza can hurt you while the landlord still expects full rent—document traffic changes if you are renegotiating, but bring data, not vibes. Sales reports from your POS beat anecdotes. A landlord who sees a real plan and a real partial payment often prefers you solvent over empty space they must remarket.
-      </p>
-      <h2>How to talk to your landlord tonight or tomorrow morning</h2>
-      <p>
-        Call before they call you. Lead with accountability: &quot;We are short this week. Here is what we can wire today, and here is the date for the remainder.&quot; Ask for confirmation in email. If you can only make a partial payment, propose it—partial beats zero. If you need two weeks to catch up, say exactly which dates money moves. Bring a real number you can hit, not theater.
-      </p>
-      <h2>When danger gets real</h2>
-      <p>
-        Risk jumps when you are <strong>multiple months behind</strong>, when you have missed multiple plans, or when you stop responding. At that point legal fees appear in their ledger too—they will be less flexible. If you are already in that zone, you need a lump-sum strategy or a lawyer-reviewed agreement, not another verbal promise you cannot keep.
-      </p>
-      <h2>Getting current with funding</h2>
-      <p>
-        If sales timing—not laziness—is the issue, <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> can deliver flexible-use funds many owners apply to rent arrearage after approval. Decisions are often fast; funds frequently land in about <strong>24–48 hours</strong>. Use the money exactly for the landlord demand you confirmed in writing. Then rebuild a small rent reserve during better weeks. Continue operational work with <Link to="/restaurant-lease-too-expensive">lease cost guidance</Link> and <Link to="/restaurant-rent-increase-funding">rent increase funding</Link> topics as you stabilize.
-      </p>
-      <h2>Preventing the next late month</h2>
-      <p>
-        Build a rent cushion—even one week of rent in a separate account changes your psychology. Map slow seasons. Negotiate CAM and true-up timing when possible. Know <Link to="/restaurant-funding">restaurant funding</Link> exists before you need it so you are not learning terms during a crisis.
-      </p>
-      <p>
-        After you are current, automate: calendar reminders five days before rent, weekly cash position reviews, and a hard rule that owner draws happen last—not first. Many rent crises are owner-draw crises wearing a landlord mask. If you must use short-term capital, pair it with one operational change—cut a low-margin shift, trim a menu line, renegotiate a supplier—to prove next month differs from last month.
-      </p>
-      <p>
-        If you are exploring lease modification, come with trade value: extended term, removal of personal guaranty over time, or TI for minor improvements that raise asset value. Landlords respond to economics, not sob stories. If you truly cannot make the space work at current rent, know your exit costs—lease termination, removal of fixtures, and timing—before you sign anything emotional at 2am. A bridge to renegotiate beats a bridge to nowhere.
-      </p>
-      <p>
-        Keep a simple rolling calendar of rent, CAM reconciliations, and option notice dates. Many operators miss non-rent deadlines because they live in the kitchen. A single calendar owned by the GM or CFO saves more money than a clever special. Pair that discipline with the <Link to="/restaurant-lease-too-expensive">lease cost guide</Link> when you need strategic language, not just panic cash.
-      </p>
-      <p>
-        When sales are volatile, some owners negotiate percentage rent or rent abatement during build-out or disasters—those are structural conversations, not Friday-night band-aids. Document everything: emails confirming forbearance, payment receipts, and any amendments. If you later sell the business, clean rent history is an asset. If you later need funding, underwriters like coherent stories: one rough month with a documented plan reads better than six unexplained lates.
-      </p>
-      <p>
-        If you are considering moving, weigh relocation costs against staying—moving is not cheap, and downtime kills cash. Sometimes the right answer is funding to cure default and buy six months to fix operations; sometimes the answer is an exit. Either way, decide with numbers, not pride. Landlords have seen every flavor of restaurant drama; professionalism moves the needle.
-      </p>
-      <p>
-        If your lease includes personal guarantees or confessions of judgment in some jurisdictions, do not sign anything new under pressure without counsel. If you are offered forbearance, read whether it waives defaults or resets timelines. A short email recap after verbal agreements saves relationships when memories diverge. Keep copies of every rent receipt and wire confirmation—if you ever need to show a judge or a funder a clean payment history, PDFs beat stories.         When in doubt, over-document: dates, amounts, methods, and names. Clarity is leverage when cash is tight.
-      </p>
-      <p>
-        If you sublease part of your space or run events, ensure your landlord approves uses in writing—unauthorized subtenants can violate your lease and complicate a workout. If you receive rent relief during emergencies, track whether it is a loan, abatement, or deferral; each has different accounting and future payment implications. None of that is exciting at 11pm, but it is what keeps a short-term fix from becoming a long-term lawsuit.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can a restaurant be evicted for one late rent payment?</h3>
-      <p>
-        Usually not instantly—leases and laws matter—but one late payment without communication can start a clock you do not want. Treat every notice seriously.
-      </p>
-      <h3>How fast can I get funding to pay rent?</h3>
-      <p>
-        Many alternative products fund in about 24–48 hours after approval. Have statements ready and know the exact amount your landlord will accept to cure default.
-      </p>
-      <h3>Should I tell my landlord I am struggling?</h3>
-      <p>
-        Yes—with a plan. Landlords hear excuses daily; they respond to dates and dollars.
-      </p>
-      <h3>What if I am already two months behind?</h3>
-      <p>
-        Prioritize a lump sum or signed workout you can perform. Combine immediate capital with real operational changes—pricing, labor, menu—so month three is not another crisis.
-      </p>
-      <p>
-        If you need a match tonight:{' '}
-        <a href={FIND_MATCH_URL} target="_blank" rel={AXIANT_LINK_REL}>
-          See What Restaurant Funding Options May Be Available
-        </a>
-        . Not all applicants qualify; terms vary by provider.
-      </p>
       <CtaBlock />
     </>
   ),

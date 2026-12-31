@@ -176,7 +176,7 @@ export function WarImpactRestaurantFinancingPage() {
               </li>
             </ul>
             <p>
-              See the full side-by-side in <Link to="/restaurant-mca-vs-line-of-credit">restaurant MCA vs line of credit</Link>.
+              See the full side-by-side in <Link to="/restaurant-cash-advance">restaurant MCA vs line of credit</Link>.
             </p>
           </section>
 

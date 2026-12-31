@@ -56,7 +56,7 @@ export function RestaurantFundingPage() {
 
           <section className="prose-block">
             <p>
-              <strong>Quick answer:</strong> Restaurants can fund payroll, inventory, equipment, and seasonal gaps through a few main paths. A <Link to="/restaurant-cash-advance">cash advance or working capital</Link> is the fastest (24–48 hours, repaid as a percentage of daily sales), but the most expensive. A <Link to="/restaurant-term-loans">term loan</Link> or <Link to="/sba-loans-for-restaurants">SBA loan</Link> costs less per dollar with fixed monthly payments, but is slower and credit-dependent. <Link to="/restaurant-equipment-financing-guide">Equipment financing</Link> is secured by the asset itself. The fast options trade higher cost for speed; the low-cost options need stronger credit and more time.
+              <strong>Quick answer:</strong> Restaurants can fund payroll, inventory, equipment, and seasonal gaps through a few main paths. A <Link to="/restaurant-cash-advance">cash advance or working capital</Link> is the fastest (24–48 hours, repaid as a percentage of daily sales), but the most expensive. A <Link to="/restaurant-term-loans">term loan</Link> or <Link to="/sba-loans-for-restaurants">SBA loan</Link> costs less per dollar with fixed monthly payments, but is slower and credit-dependent. Equipment financing is secured by the asset itself. The fast options trade higher cost for speed; the low-cost options need stronger credit and more time.
             </p>
           </section>
 
@@ -131,7 +131,7 @@ export function RestaurantFundingPage() {
 
           <section className="prose-block">
             <h2>Restaurant Equipment Financing</h2>
-            <p>Equipment financing is geared toward purchasing or leasing ovens, refrigeration, point-of-sale systems, and other gear. The equipment often secures the financing, which can make it easier to qualify for than unsecured funding. This is a good fit when you need to buy or replace specific assets and want to spread the cost over time—see the <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing guide</Link>. For faster, more flexible funding you can use for equipment or anything else, a restaurant cash advance is another option.</p>
+            <p>Equipment financing is geared toward purchasing or leasing ovens, refrigeration, point-of-sale systems, and other gear. The equipment often secures the financing, which can make it easier to qualify for than unsecured funding. This is a good fit when you need to buy or replace specific assets and want to spread the cost over time. For faster, more flexible funding you can use for equipment or anything else, a restaurant cash advance is another option.</p>
           </section>
 
           <section className="prose-block">

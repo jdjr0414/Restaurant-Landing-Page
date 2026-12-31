@@ -60,7 +60,7 @@ export function MaxedOutCreditCardsRestaurantPage() {
               Adding more high-interest card debt is rarely a good long-term fix. A <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or <Link to="/restaurant-working-capital">working capital</Link> product has a different structure: you get a lump sum and repay it as a percentage of sales. That can ease the pressure of fixed minimum payments when revenue is uneven. It is not free—there is a cost—but for many owners it is a better fit than another card when they need to cover a gap or consolidate.
             </p>
             <p>
-              Compare the total cost and repayment structure before you commit. The <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-loan-alternatives">loan alternatives</Link> pages break down how these products work. Use funding to get through a crunch and then fix the underlying cash flow so you do not refill the cards again.
+              Compare the total cost and repayment structure before you commit. The <Link to="/restaurant-funding-options">restaurant funding options</Link> and <Link to="/restaurant-funding">loan alternatives</Link> pages break down how these products work. Use funding to get through a crunch and then fix the underlying cash flow so you do not refill the cards again.
             </p>
           </section>
 

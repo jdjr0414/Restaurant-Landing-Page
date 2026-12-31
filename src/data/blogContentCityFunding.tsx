@@ -61,90 +61,6 @@ export const cityFundingPostsContent: Record<string, ReactNode> = {
       {CtaMatch}
     </>
   ),
-  'restaurant-funding-chicago': (
-    <>
-      <p>
-        Chicago is one of the deepest restaurant cities in the country—River North steakhouses, West Loop &quot;Restaurant Row&quot; on Randolph, Wicker Park and Logan Square indies, Pilsen taquerías, Chinatown dim sum, Lincoln Park neighborhood spots, and suburban satellites that still compete for the same labor pool. If you are looking for <strong>restaurant funding in Chicago</strong>, you are usually trying to survive a brutal winter dip, fix HVAC when both heat and AC matter, or cover payroll when corporate catering pays net-30 and your staff gets paid Friday.
-      </p>
-      <h2>The Chicago restaurant map (and why it matters for cash)</h2>
-      <p>
-        Downtown and River North see tourists, hotels, and office lunch—until a January freeze empties sidewalks. The West Loop built a national reputation; rents reflect it. Wicker Park and Logan trade on nightlife and walk-ins. Pilsen and Chinatown carry their own traffic patterns and price expectations. Cubs and Sox neighborhoods spike on game days; the rest of the week may feel ordinary. That uneven rhythm is exactly why operators need flexible capital: your P&amp;L might look fine quarterly while your checking account is empty Tuesday.
-      </p>
-      <h2>Challenges that hit different here</h2>
-      <p>
-        <strong>Winter:</strong> January and February can shave foot traffic hard—40% swings are not gossip, they are text threads between owners. <strong>Property tax pass-through:</strong> Chicago commercial leases often bury real estate tax escalations that show up as rent shocks. <strong>Outdoor season:</strong> Patios print money May–October; you still owe winter rent when the patio is snowed in. <strong>Catering net-30:</strong> Corporate drop-off and event business can be margin-strong—and cash-late. <strong>Illinois disclosures:</strong> Legitimate providers comply with state rules on commercial financing—ask what documents you are signing and what the true cost is.
-      </p>
-      <h2>How funding actually works (same city, different deposits)</h2>
-      <p>
-        Alternative products like a <Link to="/restaurant-cash-advance">restaurant cash advance</Link> typically look at trailing revenue and card sales—not your concept pitch. Many decisions land same day or next day; funds often arrive in about <strong>24–48 hours</strong>. That is the window that matters when your walk-in compressor fails during a polar vortex or payroll pulls before your weekend Amex batches settle. For urgent context, read <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link>, then walk through specifics on <Link to="/consultation">consultation</Link> if you want a guided conversation.
-      </p>
-      <h2>When Chicago owners use working capital most</h2>
-      <p>
-        Bridging February to March, funding HVAC and make-up air repairs, buying inventory before festival season, and covering payroll when catering receivables lag. Sports bars might staff heavy for playoffs; cafes might chase patio build-outs in spring. Each choice has a cash timestamp—fund the gap, then fix the underlying forecast.
-      </p>
-      <h2>Illinois-wide context</h2>
-      <p>
-        See <Link to="/restaurant-funding">restaurant funding in Illinois</Link> for statewide framing—then return here for how Chicago&apos;s weather and corporate catering mix show up in bank statements.
-      </p>
-      <p>
-        Operators along Randolph and Fulton Market built brands on reservation demand and influencer traffic—both can move faster than your payroll schedule. Neighborhood spots far from the L may trade lower rent for lower walk-in velocity, which changes how much cash you keep on hand for repairs. Wherever you sit, the underwriting question is the same: do recent deposits support the remittance you are agreeing to? Answer that honestly before you sign.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can Chicago restaurants get funding in 24 hours?</h3>
-      <p>
-        Decisions can be that fast; ACH funding usually follows within about 24–48 hours. Winter emergencies do not pause for underwriting delays—upload clean PDFs early.
-      </p>
-      <h3>Do Chicago winters affect restaurant funding eligibility?</h3>
-      <p>
-        They affect your deposits—not automatically your eligibility. Strong history across seasons helps; thin files make underwriting harder.
-      </p>
-      <h3>What is the most common reason Chicago restaurant owners seek working capital?</h3>
-      <p>
-        Bridging slow winter weeks, HVAC emergencies, and payroll timing against net-30 catering clients.
-      </p>
-      {CtaMatch}
-    </>
-  ),
-  'restaurant-funding-los-angeles': (
-    <>
-      <p>
-        Los Angeles is not one restaurant market—it is a dozen. WeHo dining rooms, Silver Lake wine bars, Los Feliz neighborhood joints, Downtown LA lunch towers, Venice walk-in traffic, Culver City creative offices, Koreatown 24-hour energy, and East LA family concepts all share one problem: cash timing. If you need <strong>restaurant funding in Los Angeles</strong>, you are often juggling California-level labor costs, sky-high occupancy, and health department rigor that can force a five-figure repair on short notice.
-      </p>
-      <h2>Neighborhoods, price points, pressure</h2>
-      <p>
-        West Hollywood and Beverly Hills carry premium rents and labor expectations. Silver Lake and Los Feliz reward identity and consistency. DTLA mixes office, sports, and loft residents with wildly different weeknight curves. Venice and beach cities spike on tourists and weekend warriors. Koreatown never sleeps—staffing and utility loads reflect it. Each pocket has different peak hours, delivery mix, and rent per square foot, but your lender still reads the same bank PDFs.
-      </p>
-      <h2>California realities that show up in your checking account</h2>
-      <p>
-        <strong>Minimum wage:</strong> State and local floors keep climbing—labor is often the largest line item and the hardest to flex day-to-day. <strong>Rent:</strong> LA County has some of the priciest commercial space in the U.S.; percentage-rent deals help some operators but not everyone. <strong>Health inspections:</strong> LA County Environmental Health is strict—repairs for refrigeration, grease, or plumbing can be non-negotiable and fast. <strong>Insurance:</strong> Earthquake and wildfire risk can raise property and business policy costs that landlords pass through. <strong>Disclosures:</strong> California commercial financing laws (including SB 1235 rules for covered transactions) require specific consumer-style disclosures for certain small-business financing offers—work with providers who document clearly.
-      </p>
-      <h2>How LA operators use fast funding</h2>
-      <p>
-        Payroll before batches clear, walk-in repairs during heat waves, hood and fire suppression work after inspections, and inventory builds before awards-season crowds or big catering weekends. Products like <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or working capital are often structured from card and bank data—collateral is usually not the focus. Many providers fund in about <strong>24–48 hours</strong> when files are complete. Pair reading with <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link> and a conversation on <Link to="/consultation">consultation</Link> if you want help sorting speed versus cost.
-      </p>
-      <h2>Statewide California guide</h2>
-      <p>
-        For broader context outside LA County quirks, read <Link to="/restaurant-funding">restaurant funding in California</Link>—then come back here for how coastal rent and labor interact in practice.
-      </p>
-      <p>
-        Event-driven traffic—from premiers to conventions—can spike revenue without warning; wildfire smoke or heat waves can crater patio covers overnight. That volatility is why operators keep short-term options on speed dial—not because they are &quot;bad at business,&quot; but because LA punishes slow cash responses.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Does California law affect restaurant funding in LA?</h3>
-      <p>
-        Covered financing offers must include required disclosures; legitimate providers comply. Your eligibility still depends on revenue and repayment capacity.
-      </p>
-      <h3>Can LA restaurants with high labor costs still qualify?</h3>
-      <p>
-        Yes—high payroll is a cost problem everyone here shares; underwriters look at whether deposits support remittance.
-      </p>
-      <h3>How fast can LA restaurants get working capital?</h3>
-      <p>
-        Many products decision in a day or two and fund in about 24–48 hours with complete statements.
-      </p>
-      {CtaMatch}
-    </>
-  ),
   'restaurant-funding-houston': (
     <>
       <p>
@@ -217,82 +133,6 @@ export const cityFundingPostsContent: Record<string, ReactNode> = {
       {CtaMatch}
     </>
   ),
-  'restaurant-funding-atlanta': (
-    <>
-      <p>
-        Atlanta&apos;s dining map keeps growing—Buckhead steakhouses, Midtown office lunch, Old Fourth Ward nightlife, Ponce City Market crowds, Inman Park date nights, and West Midtown patios. It is one of the fastest-evolving restaurant markets in the South, which means independents fight chains for labor and attention. <strong>Restaurant funding in Atlanta</strong> is often about bridging payroll when film shoots wrap, fixing equipment during humid summers, or running a marketing push when a new chain opens two lights away.
-      </p>
-      <h2>Traffic, film shoots, and &quot;two miles&quot; distance</h2>
-      <p>
-        Atlanta traffic makes site selection brutal—a concept two miles off Peachtree can feel invisible. Catering tied to production companies and conventions can spike revenue, then vanish when stages go dark. That unevenness shows up in deposits before it shows up in your mood.
-      </p>
-      <h2>How funding works here</h2>
-      <p>
-        Providers still anchor on bank and card data for products like <Link to="/restaurant-cash-advance">restaurant cash advance</Link> and working capital—often with decisions in a day or two and funds in about <strong>24–48 hours</strong>. Use <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link> resources if you are mid-crisis, and <Link to="/consultation">consultation</Link> if you want help comparing remittance structures.
-      </p>
-      <h2>Georgia statewide</h2>
-      <p>
-        See <Link to="/restaurant-funding">restaurant funding in Georgia</Link> for the big picture—then use this page for how Atlanta&apos;s sprawl and production-adjacent catering change weekly cash.
-      </p>
-      <p>
-        Chains negotiate media and supply advantages; indies respond with experience and speed—sometimes speed requires capital when the market moves faster than your rainy-day fund.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can Atlanta restaurants get same-day funding?</h3>
-      <p>
-        Decisions can be same-day; funds usually land in about 24–48 hours. Upload statements before convention week—not after payroll bounces.
-      </p>
-      <h3>Does the film industry boom in Atlanta affect restaurant cash flow?</h3>
-      <p>
-        Yes—catering and crew-rush revenue can distort weekly deposits if you do not plan for wrap-day drop-offs.
-      </p>
-      <h3>What do Atlanta restaurant owners need working capital for most?</h3>
-      <p>
-        Marketing against new competition, summer equipment failures, and payroll timing against traffic volatility.
-      </p>
-      {CtaMatch}
-    </>
-  ),
-  'restaurant-funding-dallas': (
-    <>
-      <p>
-        Dallas–Fort Worth is a metro of many cities—Deep Ellum music and patios, Uptown expense accounts, Bishop Arts indies, Knox-Henderson date nights, Plano and Frisco suburban growth, Fort Worth&apos;s Near Southside. Sprawl is the default: cars rule, and &quot;just down the road&quot; can be twenty minutes. <strong>Restaurant funding in Dallas</strong> often shows up when summer heat fries HVAC, when travel patterns swing DFW airport traffic, or when payroll hits before your catering clients pay.
-      </p>
-      <h2>Texas costs without income tax</h2>
-      <p>
-        No state income tax helps owners personally, but property taxes and insurance still bite. Summer heat is extreme—roof units and make-up air work harder than in mild climates. Corporate dining near legacy energy and growing tech offices can swing with hiring freezes and booms.
-      </p>
-      <h2>DFW airport and hotel demand</h2>
-      <p>
-        Travelers fill hotels and conference centers—great when fly-in weeks are packed, quieter when airlines cut routes or conventions pause. Your deposits tell that story before your general manager does.
-      </p>
-      <h2>Funding mechanics</h2>
-      <p>
-        <Link to="/restaurant-cash-advance">Restaurant cash advance</Link> and working capital offers still tie to revenue. Expect many providers to move in <strong>24–48 hours</strong> after approval. For emergencies, read <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link>; for human guidance, use <Link to="/consultation">consultation</Link>.
-      </p>
-      <h2>Texas guide</h2>
-      <p>
-        See <Link to="/restaurant-funding">restaurant funding in Texas</Link>—we link Houston and Dallas operators to the same statewide resource because eligibility rules do not change at city limits, even when heat and rent do.
-      </p>
-      <p>
-        Whether you are in Frisco or Fort Worth, the underwriting question stays: can recent deposits support the repayment rhythm you are signing up for?
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can Dallas restaurants get funding in 24 hours?</h3>
-      <p>
-        You may get a decision that fast; funds typically still take about 24–48 hours to clear.
-      </p>
-      <h3>Does the DFW market affect restaurant funding eligibility?</h3>
-      <p>
-        Your corridor shapes sales—not a secret deny list for certain suburbs. Deposits matter most.
-      </p>
-      <h3>What is unique about restaurant cash flow in Texas?</h3>
-      <p>
-        Heat-driven utility spikes, property-tax-heavy rents, and car-based traffic patterns that differ from walking cities.
-      </p>
-      {CtaMatch}
-    </>
-  ),
   'restaurant-funding-denver': (
     <>
       <p>
@@ -342,55 +182,6 @@ export const cityFundingPostsContent: Record<string, ReactNode> = {
       {CtaMatch}
     </>
   ),
-  'restaurant-funding-seattle': (
-    <>
-      <p>
-        Seattle eats seriously—and pays seriously to do it. Capitol Hill packs late-night energy; Ballard mixes seafood traditions with beer culture; Fremont keeps its neighborhood weird in the best way; South Lake Union became shorthand for tech-adjacent lunch and happy hour; Pioneer Square anchors stadium nights; the International District carries generations of depth from dim sum to hot pot to pho blocks. If you are searching for <strong>restaurant funding in Seattle</strong>, you are usually staring at payroll in a city where minimum wages rank among the nation&apos;s highest, commercial rents in core neighborhoods rival Manhattan-style headlines, and nine months of drizzle can erase patio turns while your lease and insurance do not flinch.
-      </p>
-      <h2>The Seattle map: tech money, tourist peaks, and neighborhood loyalty</h2>
-      <p>
-        South Lake Union and parts of downtown baked in assumptions about office towers and Amazon-adjacent foot traffic. Remote and hybrid work did not &quot;kill&quot; dining— but they rewired lunch cadence, happy-hour density, and which blocks feel busy on a random Tuesday. Ballard and Fremont lean on locals who tolerate weather; patios matter in July and August in ways that feel unfairly short. Capitol Hill still runs nightlife, but staffing costs and safety-perception swings can move covers faster than a Yelp update. Pioneer Square spikes around Seahawks and Mariners calendars—great when games land, uneven when they do not. The International District competes on value, authenticity, and late-night volume with razor-thin error tolerance. None of that is abstract when you are scheduling labor against a $20-ish wage floor and watching overtime creep.
-      </p>
-      <h2>Labor, B&amp;O, and the compliance stack</h2>
-      <p>
-        Seattle&apos;s large-employer minimum wage has sat near the top of U.S. metros—think roughly <strong>$19.97/hour in 2024</strong> for many covered large employers, with annual adjustments. Even if your concept is small, Washington&apos;s statewide rate and local rules still push payroll to the front of every P&amp;L conversation. Then add Washington State&apos;s business and occupation (B&amp;O) tax on gross receipts for many businesses—restaurants feel it as another line item layered on top of federal payroll taxes, workers&apos; comp, and local fees. That stack does not mean you cannot access capital; it means underwriters look at whether your <em>deposits</em> support any remittance rhythm you accept. Products often grouped under <Link to="/restaurant-cash-advance">restaurant cash advance</Link> or working capital typically size from recent bank and card history—not from a moral judgment about your concept.
-      </p>
-      <h2>Rain, patios, and the short Seattle summer</h2>
-      <p>
-        Nine months of gray is not poetic—it is cover-count reality. Patio seating that prints in Los Angeles year-round is a bonus round here: you might get a glorious eight weeks, or you might get smoke days that clear reservations overnight. Indoor dining has to carry the model, which pushes HVAC, ventilation, and seating efficiency. When equipment fails—ice machines in August, exhaust fans during rush—the timing is never convenient. Read <Link to="/restaurant-emergency-funding">restaurant emergency funding</Link> if you are deciding between payroll and a repair this week, then talk through fit on <Link to="/consultation">consultation</Link> if you want a human walkthrough before you sign.
-      </p>
-      <h2>How funding actually works for Seattle operators</h2>
-      <p>
-        Most alternative restaurant products focus on revenue velocity: trailing months of deposits, chargeback rates, seasonality patterns, and consistency. Many providers can return decisions quickly and fund in about <strong>24–48 hours</strong> after approval when statements are complete. High labor costs are a market condition here, not a scarlet letter—what matters is whether your cash-in pattern supports the repayment structure you are offered. Ask blunt questions about true cost, daily or weekly remittance, and what happens if sales dip for two slow Seattle weeks in February when everyone stays home and DoorDash competes for the same covers.
-      </p>
-      <h2>Washington state resource in our blog library</h2>
-      <p>
-        For statewide wage rules, B&amp;O tax context, and how Seattle compares to Spokane and Tacoma, read <Link to="/restaurant-funding">restaurant funding in Washington State</Link>. You can also cross-check nationwide patterns in <Link to="/blog/restaurant-funding-all-states">restaurant funding in all 50 states</Link>—then apply Seattle&apos;s labor, rent, and weather realities as the local layer. Your underwriting story will still be your deposits, your lease timing, and your seasonality.
-      </p>
-      <h2>Common uses we hear in King County</h2>
-      <p>
-        Payroll timing when batches settle after weekend service, short-summer equipment pushes (extra cold storage, patio heaters, seating), bridging Q1 when January feels hollow after a holiday gift-card spike, and catching up vendors when net-30 catering invoices lag behind Friday payroll. Use capital as a bridge while you tighten scheduling and menu engineering—not as permanent oxygen for a broken model.
-      </p>
-      <h2>Delivery, third-party fees, and the Seattle guest</h2>
-      <p>
-        Seattle diners are savvy about quality and ethics—local sourcing, wage fairness, and sustainability show up in marketing because they show up in expectations. That often means higher prime costs alongside third-party delivery marketplaces that skim margin while pushing discount expectations. When DoorDash promos train guests to wait for deals, your in-house sales can swing even if your kitchen is consistent. Combine that with overtime from call-outs on rainy nights and you get deposit volatility that has nothing to do with your talent. Owners sometimes use short-term tools to survive a bad month while renegotiating platforms, tightening hours, or rebalancing labor—again with eyes open about true cost. Cross-check any offer against your last ninety days of deposits, not your best Saturday in August.         The goal is not to borrow your way out of margin problems—it is to buy time while you fix the underlying levers. Keep your bank PDFs organized; messy files slow approvals more than neighborhood ever will.
-      </p>
-      <h2>Frequently Asked Questions</h2>
-      <h3>Can Seattle restaurants get funding despite Washington&apos;s high minimum wage costs?</h3>
-      <p>
-        Yes—Seattle&apos;s wage floor is a baseline expense, not an automatic decline. Providers evaluate recent sales, deposit consistency, and whether proposed remittance fits your cash-in pattern.
-      </p>
-      <h3>How does Seattle&apos;s rain season affect restaurant cash flow?</h3>
-      <p>
-        Patio revenue compresses for long stretches while rent and labor remain fixed—creating predictable shoulder-season gaps that show up in weekly deposits before they show up in your mood.
-      </p>
-      <h3>What do Seattle restaurant owners use working capital for most?</h3>
-      <p>
-        Payroll against high wages and overtime, equipment repairs before peak summer weekends, and bridging slow winter weeks when tech traffic and tourism soften simultaneously.
-      </p>
-      {CtaMatch}
-    </>
-  ),
   'restaurant-funding-boston': (
     <>
       <p>
@@ -414,7 +205,7 @@ export const cityFundingPostsContent: Record<string, ReactNode> = {
       </p>
       <h2>Northeast and national context</h2>
       <p>
-        For Massachusetts-wide licensing, college-town seasonality, and how Boston compares to Worcester and Springfield, read <Link to="/restaurant-funding">restaurant funding in Massachusetts</Link>. For regional parallels on other high-rent coastal markets, see <Link to="/blog/restaurant-funding-new-york">restaurant funding in New York</Link>. You can also cross-check <Link to="/blog/restaurant-funding-all-states">restaurant funding in all 50 states</Link> for nationwide eligibility patterns, then apply Boston&apos;s academic calendar and winter severity as your local filter.
+        For Massachusetts-wide licensing, college-town seasonality, and how Boston compares to Worcester and Springfield, read <Link to="/restaurant-funding">restaurant funding in Massachusetts</Link>. For regional parallels on other high-rent coastal markets, see <Link to="/restaurant-funding">restaurant funding in New York</Link>. You can also cross-check <Link to="/blog/restaurant-funding-all-states">restaurant funding in all 50 states</Link> for nationwide eligibility patterns, then apply Boston&apos;s academic calendar and winter severity as your local filter.
       </p>
       <h2>Winter operations: heat, salt, and the hidden bills</h2>
       <p>

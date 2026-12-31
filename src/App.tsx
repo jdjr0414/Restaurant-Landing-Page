@@ -65,11 +65,6 @@ const RestaurantTaxBillCantPayPage = lazy(() =>
 const OpeningSecondRestaurantPage = lazy(() =>
   import('./pages/OpeningSecondRestaurantPage').then((m) => ({ default: m.OpeningSecondRestaurantPage }))
 );
-const RestaurantMcaVsLineOfCreditPage = lazy(() =>
-  import('./pages/RestaurantMcaVsLineOfCreditPage').then((m) => ({
-    default: m.RestaurantMcaVsLineOfCreditPage,
-  }))
-);
 const RestaurantMcaDebtHelpPage = lazy(() =>
   import('./pages/RestaurantMcaDebtHelpPage').then((m) => ({ default: m.RestaurantMcaDebtHelpPage }))
 );
@@ -318,7 +313,6 @@ function App() {
             <Route path="/restaurant-bar-profitable-restaurant-not" element={<RestaurantBarProfitableNotPage />} />
             <Route path="/restaurant-tax-bill-cant-pay" element={<RestaurantTaxBillCantPayPage />} />
             <Route path="/opening-second-restaurant-cash-flow" element={<OpeningSecondRestaurantPage />} />
-            <Route path="/restaurant-mca-vs-line-of-credit" element={<RestaurantMcaVsLineOfCreditPage />} />
             <Route path="/restaurant-mca-debt-help" element={<RestaurantMcaDebtHelpPage />} />
             <Route path="/cant-pay-restaurant-mca" element={<CantPayRestaurantMcaPage />} />
             <Route path="/restaurant-mca-default" element={<RestaurantMcaDefaultPage />} />

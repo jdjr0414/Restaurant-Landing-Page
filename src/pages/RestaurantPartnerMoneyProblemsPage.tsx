@@ -70,7 +70,7 @@ export function RestaurantPartnerMoneyProblemsPage() {
               If you are stuck, consider a neutral third party—an accountant, consultant, or mediator—who can help you both see the tradeoffs. Sometimes the issue is not the numbers but different risk tolerance or personal financial pressure. Acknowledging that can make it easier to find a compromise (e.g., smaller draws for six months, or funding with a clear exit plan).
             </p>
             <p>
-              In some cases, the only path forward is to agree to disagree on the ideal outcome but agree on a process: “We will try your approach for 90 days and reassess,” or “We will get a third-party opinion and both abide by it.” For more on cash flow and options, see <Link to="/restaurant-cash-flow-guide">restaurant cash flow guide</Link> and <Link to="/restaurant-loan-alternatives">loan alternatives</Link>.
+              In some cases, the only path forward is to agree to disagree on the ideal outcome but agree on a process: “We will try your approach for 90 days and reassess,” or “We will get a third-party opinion and both abide by it.” For more on cash flow and options, see <Link to="/restaurant-cash-flow-guide">restaurant cash flow guide</Link> and <Link to="/restaurant-funding">loan alternatives</Link>.
             </p>
           </section>
 

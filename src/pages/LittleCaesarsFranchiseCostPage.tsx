@@ -222,7 +222,7 @@ export function LittleCaesarsFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do Little Caesars Franchisees Pay for It?</h2>
             <p>
-              With $200,000 in required liquid capital, a buyer at the minimum would still need about $176,500 more at the low end of the range and up to about $1,569,200 at the high end. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, and check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>. To compare brands, see the <Link to="/dunkin-franchise-cost">Dunkin' franchise cost</Link> and <Link to="/mcdonalds-franchise-cost">McDonald's franchise cost</Link>.
+              With $200,000 in required liquid capital, a buyer at the minimum would still need about $176,500 more at the low end of the range and up to about $1,569,200 at the high end. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-funding">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, and check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>. To compare brands, see the <Link to="/dunkin-franchise-cost">Dunkin' franchise cost</Link> and <Link to="/mcdonalds-franchise-cost">McDonald's franchise cost</Link>.
             </p>
           </section>
 

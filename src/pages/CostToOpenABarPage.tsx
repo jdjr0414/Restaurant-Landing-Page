@@ -247,7 +247,7 @@ export function CostToOpenABarPage() {
               </table>
             </div>
             <p>
-              Homebase says buying used equipment can save $15,000 to $40,000. Leasing or financing spreads the cost over time in exchange for a monthly payment. See our <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing guide</Link> for how equipment loans and leases work.
+              Homebase says buying used equipment can save $15,000 to $40,000. Leasing or financing spreads the cost over time in exchange for a monthly payment. See our <Link to="/restaurant-funding">restaurant equipment financing guide</Link> for how equipment loans and leases work.
             </p>
           </section>
 

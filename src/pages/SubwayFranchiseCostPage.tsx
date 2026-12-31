@@ -191,7 +191,7 @@ export function SubwayFranchiseCostPage() {
           <section className="prose-block">
             <h2>How Do Subway Franchisees Pay for It?</h2>
             <p>
-              With $100,000 in required liquid assets and a high-end estimate of $536,745, a buyer at the minimum could be looking at roughly $436,745 to finance or raise from partners for one high-end unit. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-equipment-financing-guide">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, then check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>. To compare brands, see the <Link to="/dunkin-franchise-cost">Dunkin' franchise cost</Link> and <Link to="/mcdonalds-franchise-cost">McDonald's franchise cost</Link>.
+              With $100,000 in required liquid assets and a high-end estimate of $536,745, a buyer at the minimum could be looking at roughly $436,745 to finance or raise from partners for one high-end unit. Compare <Link to="/sba-loans-for-restaurants">SBA loans for restaurants</Link>, <Link to="/restaurant-funding">restaurant equipment financing</Link> and <Link to="/restaurant-franchise-financing">restaurant franchise financing</Link>, then check the payment against weekly sales with the <Link to="/restaurant-loan-calculator">restaurant loan calculator</Link>. To compare brands, see the <Link to="/dunkin-franchise-cost">Dunkin' franchise cost</Link> and <Link to="/mcdonalds-franchise-cost">McDonald's franchise cost</Link>.
             </p>
           </section>
 
